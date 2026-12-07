@@ -1,3 +1,57 @@
+## Kelas 2 - Matematika: Petualangan Seru Menghitung Kembalian di Warung Nenek
+*Diproduksi otomatis pada: 08-12-2026 01:54 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261208_0154_Kelas_2_Matematika_Petualangan_Seru_Menghitung_Kem.mp4`](./video_siap_download/20261208_0154_Kelas_2_Matematika_Petualangan_Seru_Menghitung_Kem.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Hari ini kita mau berpetualang seru membantu Nenek menjaga warung. Bayangkan kalian membeli permen seharga dua ribu rupiah dengan selembar uang lima ribuan. Berapa ya kembalian yang harus Nenek berikan? Caranya gampang banget. Kita tinggal menghitung mundur atau menguranginya. Lima ribu dikurangi dua ribu, hasilnya adalah tiga ribu rupiah. Jadi, uang kembalian yang kalian terima adalah tiga lembar uang seribuan. Wah, asyik ya, belanja di warung jadi makin pintar menghitung. Sampai jumpa di petualangan matematika seru berikutnya!
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu! Berikut adalah draf pertanyaan kuis dan ide kegiatan praktik untuk video pembelajaran **"Petualangan Seru Menghitung Kembalian di Warung Nenek" (Matematika Kelas 2)**:
+
+---
+
+### 1. Pertanyaan Kuis Interaktif (Untuk Deskripsi YouTube / Grup WhatsApp)
+
+> **Tantangan Berhitung Nenek! 🛒✨**
+> 
+> Halo Adik-adik hebat! Setelah menonton video petualangan di warung Nenek, coba jawab pertanyaan ini yuk:
+> 
+> *"Budi membeli 1 bungkus biskuit seharga **Rp3.000** dan 1 buah es teh seharga **Rp2.000**. Budi membayar kepada Nenek dengan selembar uang **Rp10.000**. Berapa uang kembalian yang harus diterima Budi?"*
+> 
+> A. Rp3.000  
+> B. Rp4.000  
+> C. Rp5.000  
+> 
+> Tulis jawaban kamu (A, B, atau C) di kolom komentar atau grup WhatsApp ya! 👇😊
+> 
+> **Kunci Jawaban:** 
+> **C. Rp5.000**  
+> *Penjelasan:* Total belanjaan Budi adalah Rp3.000 + Rp2.000 = Rp5.000. Uang yang dibayarkan Rp10.000. Jadi, kembaliannya adalah Rp10.000 - Rp5.000 = Rp5.000.
+
+---
+
+### 2. Ide Kegiatan Praktik Sederhana (Untuk Orang Tua & Guru)
+
+#### **Ide 1: "Warung Kejujuran" di Rumah / Kelas (Role-Play)**
+* **Alat & Bahan:** 
+  * Mainan, buku, atau makanan ringan sungguhan.
+  * Uang mainan (atau kertas yang diberi nominal angka seperti Rp1.000, Rp2.000, Rp5.000, Rp10.000).
+* **Cara Melakukan:**
+  1. Atur meja menjadi "Warung" dan letakkan barang-barang dagangan dengan label harga di atasnya (misal: Buku tulis Rp4.000, Pensil Rp2.000).
+  2. Perankan peran secara bergantian: Anak menjadi pembeli, orang tua/guru menjadi penjaga warung (atau sebaliknya).
+  3. Anak memilih barang, menyerahkan uang dengan nominal lebih besar dari harga barang, lalu berlatih menghitung kembaliannya sendiri dengan bantuan benda konkret.
+
+#### **Ide 2: "Berburu Kembalian" Saat Belanja Asli (Real-World Application)**
+* **Alat & Bahan:** 
+  * Saat berbelanja ke warung kelontong terdekat atau supermarket.
+* **Cara Melakukan:**
+  1. Sebelum pergi ke kasir, berikan tanggung jawab kecil kepada anak (misalnya, anak yang memegang uang untuk membayar).
+  2. Bisiki atau ajak anak menebak harga belanjaan secara kasar, lalu minta mereka menghitung perkiraan uang kembalian yang akan diterima sebelum kasir menyerahkannya.
+  3. Setelah menerima uang kembalian dari kasir, minta anak untuk *mencocokkan* (menghitung ulang) uang kembalian tersebut bersama orang tua begitu keluar dari toko. Ini melatih keterampilan matematika fungsional sekaligus kewaspadaan.
+
+---
+
 ## Kelas 5 - IPAS: Petualangan Menjelajah Rantai Makanan di Hutan Ajaib
 *Diproduksi otomatis pada: 07-12-2026 22:54 WIB*
 
