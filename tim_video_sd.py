@@ -1,18 +1,25 @@
 import os
 import json
 import urllib.request
+import urllib.error
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 
-API_KEY = os.environ.get("GEMINI_API_KEY")
+API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 FILE_ARSIP = "BANK_VIDEO_EDUKASI_SD.md"
 
 def tanya_gemini(prompt):
-    # Mendukung baik kunci AI Studio (AIzaSy...) maupun kunci Cloud/Express (AQ.Ab8...)
-    if API_KEY and API_KEY.startswith("AQ."):
-        url = f"https://googleapis.com{API_KEY}"
+    if not API_KEY:
+        raise RuntimeError("GEMINI_API_KEY kosong atau belum terbaca!")
+
+    if API_KEY.startswith("AQ."):
+        host = "https://googleapis.com"
+        path = "/v1/publishers/google/models/gemini-2.5-flash:generateContent"
+        url = f"{host}{path}?key={API_KEY}"
     else:
-        url = f"https://googleapis.com{API_KEY}"
+        host = "https://googleapis.com"
+        path = "/v1beta/models/gemini-2.5-flash:generateContent"
+        url = f"{host}{path}?key={API_KEY}"
         
     data = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}]}).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
@@ -21,9 +28,11 @@ def tanya_gemini(prompt):
         with urllib.request.urlopen(req) as response:
             hasil = json.loads(response.read().decode("utf-8"))
             return hasil["candidates"][0]["content"]["parts"][0]["text"].strip()
+    except urllib.error.HTTPError as e:
+        pesan_error = e.read().decode("utf-8")
+        raise RuntimeError(f"HTTP {e.code}: {pesan_error}")
     except Exception as e:
-        print(f"Error API: {e}")
-        return None
+        raise RuntimeError(f"Error Koneksi: {e}")
 
 def cek_judul_lama():
     if not os.path.exists(FILE_ARSIP):
@@ -44,8 +53,7 @@ def jalankan_tim_video():
 
     hasil_1 = tanya_gemini(prompt_1)
     if not hasil_1 or "|" not in hasil_1:
-        print("Gagal menentukan topik video.")
-        return
+        raise RuntimeError(f"Agen 1 gagal menghasilkan format topik. Respon: {hasil_1}")
 
     kelas_mapel, judul_video = [x.strip() for x in hasil_1.split("|", 1)]
 
