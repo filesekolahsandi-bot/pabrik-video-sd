@@ -11,7 +11,7 @@ client = genai.Client(api_key=API_KEY)
 
 def tanya_gemini(prompt):
     response = client.models.generate_content(
-        model="gemini-2.5-flash-lite",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
     )
     return response.text.strip()
