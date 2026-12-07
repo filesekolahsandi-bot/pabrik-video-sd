@@ -1,0 +1,35 @@
+name: Pabrik Video Edukasi SD 24 Jam
+
+on:
+  schedule:
+    # Berjalan otomatis setiap 3 jam sekali (8 konsep video baru per hari)
+    - cron: '0 */3 * * *'
+  workflow_dispatch: # Agar bisa dites manual kapan saja
+
+permissions:
+  contents: write
+
+jobs:
+  buat-paket-video:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil isi repository
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Jalankan Tim AI Video
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tim_video_sd.py
+
+      - name: Simpan hasil ke GitHub
+        run: |
+          git config --local user.email "bot@github.com"
+          git config --local user.name "Tim AI Video SD"
+          git add BANK_VIDEO_EDUKASI_SD.md
+          git commit -m "Tambah paket video edukasi SD otomatis" || exit 0
+          git push
