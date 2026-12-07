@@ -12,14 +12,9 @@ def tanya_gemini(prompt):
     if not API_KEY:
         raise RuntimeError("GEMINI_API_KEY kosong atau belum terbaca!")
 
-    if API_KEY.startswith("AQ."):
-        host = "https://googleapis.com"
-        path = "/v1/publishers/google/models/gemini-2.5-flash:generateContent"
-        url = f"{host}{path}?key={API_KEY}"
-    else:
-        host = "https://googleapis.com"
-        path = "/v1beta/models/gemini-2.5-flash:generateContent"
-        url = f"{host}{path}?key={API_KEY}"
+    host = "https://googleapis.com"
+    path = "/v1beta/models/gemini-2.5-flash:generateContent"
+    url = f"{host}{path}?key={API_KEY}"
         
     data = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}]}).encode("utf-8")
     req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
