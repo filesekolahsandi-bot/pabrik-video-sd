@@ -1,3 +1,59 @@
+## Kelas 5 - IPAS: Petualangan Menjelajah Rantai Makanan di Hutan Ajaib
+*Diproduksi otomatis pada: 07-12-2026 22:54 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261207_2254_Kelas_5_IPAS_Petualangan_Menjelajah_Rantai_Makanan.mp4`](./video_siap_download/20261207_2254_Kelas_5_IPAS_Petualangan_Menjelajah_Rantai_Makanan.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Selamat datang di petualangan seru Hutan Ajaib. Hari ini kita akan menjelajahi rantai makanan yang keren sekali. Bayangkan rumput hijau yang tumbuh subur di halaman rumahmu. Rumput itu memproduksi makanannya sendiri menggunakan cahaya matahari. Wah hebat ya. Nah rumput lezat itu lalu dimakan oleh belalang kecil yang kelaparan. Belalang bertindak sebagai konsumen tingkat pertama. Selanjutnya, si katak melompat dan menyantap belalang untuk mendapat energi. Terakhir, ular yang mengintai datang memangsa katak. Begitulah siklus makan dan dimakan yang menjaga keseimbangan alam tetap seru. Sampai jumpa di petualangan ilmu pengetahuan berikutnya ya.
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu, ini adalah draf pertanyaan kuis interaktif dan ide kegiatan praktik untuk video **"Petualangan Menjelajah Rantai Makanan di Hutan Ajaib"** (Kelas 5 - IPAS):
+
+### 1. Pertanyaan Kuis Interaktif
+*(Cocok untuk disematkan di kolom komentar YouTube, deskripsi video, atau dikirim ke Grup WhatsApp Orang Tua/Siswa)*
+
+> **Tantangan Hutan Ajaib! 🌲✨**
+> Di Hutan Ajaib, kelinci memakan rumput segar, lalu kelinci tersebut dimangsa oleh seekor musang. Tidak lama kemudian, musang menjadi mangsa bagi burung hantu. 
+> 
+> *Pertanyaan:* Berdasarkan cerita di atas, apa peran **musang** dalam rantai makanan tersebut?
+> A. Produsen
+> B. Konsumen I (Pertama)
+> C. Konsumen II (Kedua)
+> D. Pengurai
+> 
+> **Kunci Jawaban:** **C. Konsumen II (Kedua)**
+> *Penjelasan:* Rumput adalah Produsen $\rightarrow$ Kelinci memakan rumput (Konsumen I) $\rightarrow$ Musang memakan kelinci (Konsumen II) $\rightarrow$ Burung hantu memakan musang (Konsumen III/Puncak).
+
+---
+
+### 2. Ide Kegiatan Praktik Sederhana
+
+Berikut adalah dua kegiatan interaktif yang bisa dilakukan di rumah (didampingi orang tua) atau di kelas (didampingi guru):
+
+#### Ide 1: "Benang Kusut Rantai Makanan" (Praktik Kelompok / Kelas)
+* **Tujuan:** Memahami bagaimana makhluk hidup saling bergantung dan dampak jika salah satu punah.
+* **Alat & Bahan:** 
+  * Kertas kartu yang diberi gambar/nama komponen rantai makanan (Contoh: Rumput, Belalang, Katak, Ular, Elang).
+  * Benang wol atau tali rafia gulung.
+* **Langkah-langkah:**
+  1. Minta 5 anak (atau anggota keluarga) berdiri membentuk lingkaran. Masing-masing memegang kartu peran (Rumput, Belalang, Katak, Ular, Elang).
+  2. Anak yang memegang "Rumput" memegang ujung gulungan benang, lalu melemparkan gulungan ke anak yang memegang "Belalang" (karena belalang makan rumput), sambil memegang sisa benang di tangan.
+  3. Dari "Belalang", lempar benang ke "Katak", lalu ke "Ular", dan terakhir ke "Elang", membentuk jaring-jaring benang yang saling terhubung.
+  4. **Uji Coba "Bencana Alam":** Guru/Orang tua lalu berkata, *"Musim kemarau panjang datang, rumput mati!"*. Anak yang memegang kartu rumput harus melepaskan semua benang yang ia pegang. 
+  5. **Diskusi:** Lihat siapa saja yang ikut merasakan tarikan benangnya. Anak-anak akan melihat bahwa matinya rumput membuat belalang ikut kehilangan pegangan (kelaparan), dan seterusnya. Ini mengajarkan konsep keseimbangan ekosistem.
+
+#### Ide 2: "Komik Rantai Makanan Dapur" (Praktik Mandiri di Rumah bersama Orang Tua)
+* **Tujuan:** Mengidentifikasi rantai makanan di lingkungan sekitar/sehari-hari melalui kreativitas seni.
+* **Alat & Bahan:** Kertas HVS/buku gambar, pensil warna/crayon.
+* **Langkah-langkah:**
+  1. Bersama orang tua, anak diajak mengamati lingkungan sekitar rumah (kebun, pot tanaman, atau bahkan bahan makanan di dapur seperti beras, sayuran, ayam).
+  2. Anak diminta membuat komik strip 4 kotak (panel) sederhana yang menggambarkan rantai makanan. 
+     * *Contoh:* Kotak 1: Tanaman cabai di pot $\rightarrow$ Kotak 2: Ulat memakan daun cabai $\rightarrow$ Kotak 3: Burung kecil memakan ulat $\rightarrow$ Kotak 4: Kucing memakan burung kecil (atau pengurai di dalam tanah).
+  3. Anak mewarnai dan memberi dialog lucu pada hewan-hewan tersebut (misal: Ulat berkata "Nyem nyem, daunnya enak!", Burung berkata "Wah, mangsa empuk!").
+  4. Orang tua dapat mengapresiasi karya anak dan menempelkannya di kulkas atau mading kamar.
+
+---
+
 ## Kelas 3 - Matematika: Berburu Harta Karun Pecahan Pizza di Ulang Tahun Siti
 *Diproduksi otomatis pada: 07-12-2026 19:52 WIB*
 
