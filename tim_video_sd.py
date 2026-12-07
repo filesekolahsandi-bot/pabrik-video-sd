@@ -12,12 +12,17 @@ def tanya_gemini(prompt):
     if not API_KEY:
         raise RuntimeError("GEMINI_API_KEY kosong atau belum terbaca!")
 
-    host = "https://googleapis.com"
-    path = "/v1beta/models/gemini-2.5-flash:generateContent"
-    url = f"{host}{path}?key={API_KEY}"
-        
-    data = json.dumps({"contents": [{"role": "user", "parts": [{"text": prompt}]}]}).encode("utf-8")
-    req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+    # Kunci AQ. wajib dikirim melalui header x-goog-api-key (bukan ?key= di URL)
+    url = "https://googleapis.com"
+    headers = {
+        "Content-Type": "application/json",
+        "x-goog-api-key": API_KEY
+    }
+    data = json.dumps({
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}]
+    }).encode("utf-8")
+    
+    req = urllib.request.Request(url, data=data, headers=headers)
     
     try:
         with urllib.request.urlopen(req) as response:
