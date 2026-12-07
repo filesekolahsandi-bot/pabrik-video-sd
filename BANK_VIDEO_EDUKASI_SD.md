@@ -1,3 +1,62 @@
+## Kelas 3 - Matematika: Berburu Harta Karun Pecahan Pizza di Ulang Tahun Siti
+*Diproduksi otomatis pada: 07-12-2026 19:52 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261207_1952_Kelas_3_Matematika_Berburu_Harta_Karun_Pecahan_Piz.mp4`](./video_siap_download/20261207_1952_Kelas_3_Matematika_Berburu_Harta_Karun_Pecahan_Piz.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Selamat datang di petualangan matematika yang seru. Hari ini kita akan berburu harta karun di pesta ulang tahun Siti. Lihat, ada satu loyang pizza yang sangat lezat di atas meja. Pizza ini kita potong menjadi empat bagian yang sama besar. Nah, kalau Siti memakan satu bagian, berarti Siti makan satu per empat bagian pizza. Angka satu di atas disebut pembilang, dan angka empat di bawah disebut penyebut. Mudah sekali kan belajar pecahan di rumah. Yuk terus semangat berlatih matematika bersama kami. Sampai jumpa di petualangan seru selanjutnya ya.
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu! Berikut adalah draf pertanyaan kuis interaktif dan ide kegiatan praktik untuk video **"Berburu Harta Karun Pecahan Pizza di Ulang Tahun Siti"** (Matematika Kelas 3 - Pecahan):
+
+---
+
+### 1. Pertanyaan Kuis Interaktif
+*(Cocok dibagikan di Grup WhatsApp Orang Tua/Siswa atau di kolom komentar deskripsi video)*
+
+**Pertanyaan:**
+"Di pesta ulang tahun Siti, sebuah pizza dibagi rata menjadi **8 bagian**. Siti sudah memakan **3 bagian** dari pizza tersebut. 
+Berapa bagian sisa pizza yang belum dimakan? Dan bagaimana cara menulisnya dalam bentuk pecahan?"
+
+* **Pilihan Ganda (Opsional untuk di WA):**
+  A. 3/8
+  B. 5/8
+  C. 8/5
+  D. 3/5
+
+**Jawaban & Pembahasan:**
+* **Jawaban:** **B. 5/8**
+* **Pembahasan:** 
+  * Total seluruh bagian pizza (penyebut) = 8
+  * Bagian yang dimakan Siti = 3
+  * Sisa pizza = Total bagian - Bagian yang dimakan = $8 - 3 = 5$ bagian.
+  * Jadi, sisa pizza ditulis dalam pecahan **$\frac{5}{8}$** (lima per delapan).
+
+---
+
+### 2. Dua Ide Kegiatan Praktik Sederhana
+
+Untuk membantu anak memahami konsep pecahan secara konkret, orang tua dan guru dapat melakukan aktivitas menyenangkan berikut di rumah atau di kelas:
+
+#### **Ide 1: "Pizzaku Hari Ini" (Membuat Pecahan dari Makanan Nyata)**
+* **Bahan:** 1 buah roti tawar, martabak manis, pizza mini, atau selembar kertas lingkaran, serta pisau plastik (aman untuk anak).
+* **Cara Melakukan:**
+  1. Minta anak memotong makanan/kertas lingkaran tersebut menjadi beberapa bagian sama besar (misalnya: 4 bagian atau 6 bagian).
+  2. Orang tua/guru memberikan tantangan cerita, *“Coba ambil 2 bagian untuk diberikan kepada Ibu/Teman.”*
+  3. Ajak anak menyebutkan pecahan dari bagian yang diambil (misal: $\frac{2}{4}$) dan bagian yang tersisa (misal: $\frac{2}{4}$).
+* **Tujuan:** Anak memahami konsep pembagian yang sama rata, pembilang (bagian yang diambil), dan penyebut (total seluruh bagian).
+
+#### **Ide 2: "Berburu Pecahan di Kotak Pensil" (Eksplorasi Benda Sekitar)**
+* **Bahan:** Alat tulis anak (pensil, penghapus, penggaris, krayon).
+* **Cara Melakukan:**
+  1. Minta anak mengumpulkan total 10 buah alat tulis di atas meja (misalnya: 4 pensil, 3 penghapus, dan 3 penggaris).
+  2. Ajukan pertanyaan berbasis pecahan, seperti:
+     * *"Dari seluruh alat tulis ini, berapa bagian pecahan untuk pensil?"* (Jawab: $\frac{4}{10}$).
+     * *"Berapa bagian pecahan untuk benda yang bukan pensil?"* (Jawab: $\frac{6}{10}$).
+* **Tujuan:** Menunjukkan kepada anak bahwa pecahan tidak hanya ada pada makanan (seperti pizza), tetapi juga bisa digunakan untuk menghitung kelompok benda sehari-hari.
+
+---
+
 ## Kelas 4 - IPAS: Misteri Wujud Benda: Kenapa Es Bisa Menghilang?
 *Diproduksi otomatis pada: 07-12-2026 18:38 WIB*
 
