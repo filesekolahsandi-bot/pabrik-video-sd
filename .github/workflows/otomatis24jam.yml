@@ -20,18 +20,18 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Pasang library resmi Google GenAI
-        run: pip install google-genai
+      - name: Pasang alat AI, Suara, dan Render Video
+        run: pip install google-genai gTTS moviepy Pillow
 
-      - name: Jalankan Tim AI Video
+      - name: Jalankan Tim AI & Render Video MP4
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python tim_video_sd.py
 
-      - name: Simpan hasil ke GitHub
+      - name: Simpan Video MP4 dan Arsip ke GitHub
         run: |
           git config --local user.email "bot@github.com"
           git config --local user.name "Tim AI Video SD"
-          git add BANK_VIDEO_EDUKASI_SD.md
-          git commit -m "Tambah paket video edukasi SD otomatis" || exit 0
+          git add BANK_VIDEO_EDUKASI_SD.md video_siap_download/
+          git commit -m "Tambah video pembelajaran SD (.mp4) otomatis" || exit 0
           git push
