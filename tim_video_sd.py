@@ -1,38 +1,20 @@
 import os
-import json
-import urllib.request
-import urllib.error
 import urllib.parse
 from datetime import datetime, timezone, timedelta
+from google import genai
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 FILE_ARSIP = "BANK_VIDEO_EDUKASI_SD.md"
 
-def tanya_gemini(prompt):
-    if not API_KEY:
-        raise RuntimeError("GEMINI_API_KEY kosong atau belum terbaca!")
+# Menggunakan SDK resmi Google GenAI yang otomatis mendukung kunci format AQ. maupun AIzaSy
+client = genai.Client(api_key=API_KEY)
 
-    # Kunci AQ. wajib dikirim melalui header x-goog-api-key (bukan ?key= di URL)
-    url = "https://googleapis.com"
-    headers = {
-        "Content-Type": "application/json",
-        "x-goog-api-key": API_KEY
-    }
-    data = json.dumps({
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}]
-    }).encode("utf-8")
-    
-    req = urllib.request.Request(url, data=data, headers=headers)
-    
-    try:
-        with urllib.request.urlopen(req) as response:
-            hasil = json.loads(response.read().decode("utf-8"))
-            return hasil["candidates"][0]["content"]["parts"][0]["text"].strip()
-    except urllib.error.HTTPError as e:
-        pesan_error = e.read().decode("utf-8")
-        raise RuntimeError(f"HTTP {e.code}: {pesan_error}")
-    except Exception as e:
-        raise RuntimeError(f"Error Koneksi: {e}")
+def tanya_gemini(prompt):
+    response = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt,
+    )
+    return response.text.strip()
 
 def cek_judul_lama():
     if not os.path.exists(FILE_ARSIP):
