@@ -2,9 +2,8 @@ name: Pabrik Video Edukasi SD 24 Jam
 
 on:
   schedule:
-    # Berjalan otomatis setiap 3 jam sekali (8 konsep video baru per hari)
     - cron: '0 */3 * * *'
-  workflow_dispatch: # Agar bisa dites manual kapan saja
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -20,6 +19,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Pasang library resmi Google GenAI
+        run: pip install google-genai
 
       - name: Jalankan Tim AI Video
         env:
