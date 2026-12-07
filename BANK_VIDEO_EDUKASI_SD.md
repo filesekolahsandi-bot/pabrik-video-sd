@@ -1,3 +1,45 @@
+## Kelas 6 - Pendidikan Pancasila: Aksi Cilik Pahlawan Demokrasi: Serunya Pemilihan Ketua Kelas Rasa Pemilu Nasional
+*Diproduksi otomatis pada: 08-12-2026 04:47 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261208_0447_Kelas_6_Pendidikan_Pancasila_Aksi_Cilik_Pahlawan_D.mp4`](./video_siap_download/20261208_0447_Kelas_6_Pendidikan_Pancasila_Aksi_Cilik_Pahlawan_D.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Siapa di sini yang pernah ikut pemilihan ketua kelas? Wah, seru banget ya! Tahukah kalian, kegiatan itu mirip sekali loh dengan pemilu nasional untuk memilih pemimpin negara kita. Semuanya punya hak suara yang sama dan bebas menentukan pilihan tanpa paksaan. Contoh serunya juga bisa kita lihat di rumah saat berdiskusi menentukan tujuan liburan keluarga. Walau pilihan kita berbeda dengan kakak atau adik, kita tetap harus saling menghargai ya. Itulah cerminan sikap demokrasi yang hebat. Sampai jumpa di petualangan seru berikutnya!
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu, ini dia rancangan kuis interaktif dan ide kegiatan pendukung untuk video tersebut:
+
+### 1. Pertanyaan Kuis Interaktif (Untuk Deskripsi YouTube / Grup WhatsApp)
+
+**Pertanyaan:**
+> "Sebelum mencoblos di bilik suara, apa nama daftar resmi yang harus dicek oleh pemilih untuk memastikan namanya terdaftar sebagai pemilih yang sah?"
+> 
+> **A.** DPT (Daftar Pemilih Tetap)
+> **B.** KTP (Kartu Tanda Penduduk)
+> **C.** 
+> 
+> *Ketik jawabanmu (A atau B) di kolom komentar/grup ya!*
+
+**Jawaban:**
+> **A. DPT (Daftar Pemilih Tetap)**
+> *Penjelasan:* DPT adalah daftar nama WNI yang sudah memenuhi syarat sebagai pemilih dalam pemilu. Di sekolah, daftar ini mirip seperti presensi atau daftar hadir siswa di kelas!
+
+---
+
+### 2. Ide Kegiatan Praktik Sederhana (Pendampingan Orang Tua & Guru)
+
+**Ide 1 untuk Guru (Di Kelas): "Debat Visi-Misi 1 Menit & Kampanye Damai"**
+*   **Nama Kegiatan:** *“Janji Manisku untuk Kelas”*
+*   **Cara Melakukan:** Sebelum pemilihan ketua kelas, berikan waktu 1-2 menit kepada setiap kandidat untuk menyampaikan 3 program kerja utama mereka (contoh: piket lebih seru, membuat pojok baca). Kandidat lain dilarang mencela. 
+*   **Tujuan Pembelajaran:** Melatih anak berpublic speaking, menyampaikan gagasan secara rasional, serta belajar mendengarkan pendapat orang lain dengan sportif (menghargai perbedaan pilihan).
+
+**Ide 2 untuk Orang Tua (Di Rumah): "Simulasi Pemilu Keluarga: Menentukan Menu Liburan"**
+*   **Nama Kegiatan:** *“Kotak Suara Akhir Pekan”*
+*   **Cara Melakukan:** Saat keluarga akan merencanakan liburan atau menu makan akhir pekan, buat pemilu kecil-kecilan. Siapkan kertas suara kecil berisi 3 pilihan (contoh: A. Pergi ke taman, B. Masak bersama di rumah, C. Nonton bioskop). Masing-masing anggota keluarga (termasuk anak) menulis pilihan, melipatnya, dan memasukkannya ke dalam "kotak suara" (bisa pakai kotak sepatu bekas). Hitung bersama-sama.
+*   **Tujuan Pembelajaran:** Anak merasakan langsung pengalaman bahwa setiap suara (termasuk suara anak-anak) itu berharga, dan belajar menerima keputusan bersama (mayoritas) meskipun pilihan mereka mungkin kalah.
+
+---
+
 ## Kelas 2 - Matematika: Petualangan Seru Menghitung Kembalian di Warung Nenek
 *Diproduksi otomatis pada: 08-12-2026 01:54 WIB*
 
