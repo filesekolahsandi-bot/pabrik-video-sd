@@ -1,8 +1,9 @@
+```yaml
 name: Pabrik Video Edukasi SD 24 Jam
 
 on:
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: '0 */4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,18 +21,18 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Pasang alat AI, Suara, dan Render Video
-        run: pip install google-genai gTTS moviepy Pillow
+      - name: Pasang alat AI, Suara Manusia (Edge-TTS), dan Render Video
+        run: pip install google-genai edge-tts moviepy Pillow
 
-      - name: Jalankan Tim AI & Render Video MP4
+      - name: Jalankan Tim AI & Render Video YouTube (5-10 Menit)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python tim_video_sd.py
 
-      - name: Simpan Video MP4 dan Arsip ke GitHub
+      - name: Simpan Video YouTube HD dan Arsip ke GitHub
         run: |
           git config --local user.email "bot@github.com"
           git config --local user.name "Tim AI Video SD"
-          git add BANK_VIDEO_EDUKASI_SD.md video_siap_download/
-          git commit -m "Tambah video pembelajaran SD (.mp4) otomatis" || exit 0
+          git add BANK_VIDEO_EDUKASI_SD.md video_youtube_hd/
+          git commit -m "Tambah video pembelajaran SD YouTube HD (5-10 menit)" || exit 0
           git push
