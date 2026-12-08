@@ -1,3 +1,57 @@
+## Kelas 1 - Matematika: Petualangan Menghitung Kancing Baju Ajaib di Lemari Nenek
+*Diproduksi otomatis pada: 08-12-2026 13:56 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261208_1356_Kelas_1_Matematika_Petualangan_Menghitung_Kancing_.mp4`](./video_siap_download/20261208_1356_Kelas_1_Matematika_Petualangan_Menghitung_Kancing_.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Hari ini kita berpetualang di lemari nenek dan menemukan stoples ajaib berisi kancing baju. Coba lihat, ada satu kancing merah yang menggemaskan. Kalau nenek memasukkan lagi dua kancing biru, sekarang ada berapa semuanya? Wah, kita hitung bersama ya. Satu, dua, tiga. Hebat! Ada tiga kancing di tangan kita. Sekarang, bayangkan kalau kita pakai dua kancing untuk baju astronot mainan kita, sisa berapa ya kancingnya? Betul, sisa satu. Belajar matematika di rumah ternyata seru dan gampang kan. Sampai jumpa di petualangan seru berikutnya!
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu, ini adalah draf kuis dan ide kegiatan pendukung untuk video **"Petualangan Menghitung Kancing Baju Ajaib di Lemari Nenek"** (Matematika Kelas 1):
+
+---
+
+### 1. Pertanyaan Kuis Interaktif
+*(Cocok untuk disematkan di deskripsi video YouTube atau dibagikan di Grup WhatsApp Orang Tua/Siswa)*
+
+**Pertanyaan:**
+> "Halo, Petualang Cilik! 🕵️‍♂️✨ Di lemari ajaib Nenek tadi, kita menemukan 3 kancing merah berkilau di kantong kiri dan 4 kancing biru ajaib di kantong kanan. 
+> 
+> Kalau semua kancing itu digabungkan di dalam genggaman tangan Nenek, **berapa jumlah total kancing ajaib Nenek semuanya?** 
+> 
+> A. 5 kancing
+> B. 6 kancing
+> C. 7 kancing
+> 
+> Yuk, tulis jawabanmu di kolom komentar (atau balas pesan ini) beserta nama lengkapmu ya! 👕🔢"
+
+**Jawaban Benar:** 
+**C. 7 kancing** *(Penjelasan: 3 + 4 = 7)*.
+
+---
+
+### 2. Dua Ide Kegiatan Praktik Sederhana
+
+Untuk membantu anak memahami konsep penjumlahan (bilangan 1–10) secara konkrit melalui benda-benda di sekitar rumah atau kelas:
+
+#### **Ide 1: "Butik Kancing Si Kecil" (Peran & Berhitung)**
+*   **Media:** Kancing baju berbagai ukuran/warna (bisa diganti koin mainan, tutup botol, atau lego), selembar kertas yang digambar bentuk baju/kaus, dan lem/double tape (opsional).
+*   **Cara Bermain:**
+    1. Orang tua/guru berperan sebagai "Pelanggan" yang memesan baju baru di butik anak.
+    2. Pelanggan memesan: *"Tolong buatkan baju dengan 2 kancing merah di bagian kerah dan 3 kancing kuning di bagian tengah."*
+    3. Anak mengambil kancing sesuai pesanan, meletakkannya di atas gambar baju, lalu menghitung total keseluruhan kancing yang dipasang.
+    4. *Tujuan:* Melatih anak menterjemahkan kalimat cerita matematika ke dalam tindakan nyata (penjumlahan).
+
+#### **Ide 2: "Berburu Harta Karun Saku Baju" (Eksplorasi Gerak & Sensorik)**
+*   **Media:** Beberapa pakaian (jaket, kemeja, celana) milik anggota keluarga yang memiliki saku.
+*   **Cara Bermain:**
+    1. Sembunyikan beberapa kancing (atau benda kecil aman lainnya) di dalam saku-saku pakaian yang digantung.
+    2. Minta anak berpetualang mencari "harta karun" dengan memeriksa saku pakaian.
+    3. Contoh instruksi: *"Cari kancing di saku jaket ayah! Dapat berapa? Oh, ada 2. Sekarang cari lagi di saku baju kakak! Dapat 3. Kalau 2 kancing ayah digabung dengan 3 kancing kakak, jadi berapa semuanya?"*
+    4. *Tujuan:* Membuat belajar matematika terasa seperti permainan petualangan fisik yang menyenangkan dan tidak abstrak.
+
+---
+
 ## Kelas 5 - Bahasa Indonesia: Detektif Fakta dan Opini: Menemukan Rahasia di Balik Berita Utama
 *Diproduksi otomatis pada: 08-12-2026 10:51 WIB*
 
