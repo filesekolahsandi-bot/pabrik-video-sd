@@ -1,3 +1,60 @@
+## Kelas 5 - Bahasa Indonesia: Detektif Fakta dan Opini: Menemukan Rahasia di Balik Berita Utama
+*Diproduksi otomatis pada: 08-12-2026 10:51 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261208_1051_Kelas_5_Bahasa_Indonesia_Detektif_Fakta_dan_Opini_.mp4`](./video_siap_download/20261208_1051_Kelas_5_Bahasa_Indonesia_Detektif_Fakta_dan_Opini_.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Selamat datang di kelas bahasa Indonesia yang seru. Pernahkah kalian membaca berita di koran atau internet dan bingung mana yang benar terjadi dan mana yang hanya pendapat seseorang. Hari ini kita akan menjadi detektif fakta dan opini. Fakta adalah hal yang benar benar terjadi dan bisa dibuktikan kebenarannya. Contohnya, ibu memasak nasi di dapur dengan kompor. Itu fakta karena nyata. Sedangkan opini adalah pendapat atau perasaan seseorang. Contohnya, nasi buatan ibu adalah yang paling enak di dunia. Rasa enak tentu berbeda beda bagi setiap orang bukan. Nah sekarang kalian sudah tahu kan bedanya. Selamat mencoba menjadi detektif fakta dan opini di rumah ya.
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu! Berikut adalah materi pendukung untuk video **"Detektif Fakta dan Opini: Menemukan Rahasia di Balik Berita Utama" (Kelas 5 - Bahasa Indonesia)**:
+
+### 1. Pertanyaan Kuis Interaktif (Untuk Deskripsi / Grup WhatsApp)
+*(Format ini dirancang untuk menarik perhatian dan memicu balasan dari siswa/orang tua)*
+
+> **🔍 Tantangan Mini Detektif Fakta & Opini!** 
+> Halo, Detektif Muda! Coba baca kalimat di bawah ini dan tentukan, termasuk **Fakta** atau **Opini**?
+> 
+> *"Menurutku, es krim rasa cokelat adalah makanan paling enak di dunia dan bisa membuat semua orang langsung ceria!"*
+> 
+> A. Fakta (Bisa dibuktikan kebenarannya)
+> B. Opini (Pendapat atau perasaan pribadi)
+> 
+> Ketik **A** atau **B** di kolom komentar/grup WhatsApp beserta alasannya ya! 👇
+> 
+> **Kunci Jawaban:** 
+> **B. Opini.** 
+> *Alasan:* Kata *"Menurutku"* dan *"paling enak"* menunjukkan itu adalah selera dan pendapat pribadi sang penulis, bukan data yang bisa dibuktikan secara ilmiah untuk semua orang.
+
+---
+
+### 2. Ide Kegiatan Praktik Sederhana (Pendampingan Orang Tua & Guru)
+
+Berikut adalah dua kegiatan interaktif yang mudah dilakukan di rumah atau di kelas:
+
+#### **Ide 1: "Berburu Berita" dari Koran/Majalah Bekas atau Internet**
+*   **Peran Pendamping:** Orang tua atau guru.
+*   **Alat & Bahan:** Koran bekas, majalah anak, atau cetakan artikel berita dari internet, dua wadah/piring berlabel **"Zona Fakta"** dan **"Zona Opini"**, serta spidol warna.
+*   **Cara Bermain:**
+    1. Berikan satu atau dua halaman berita kepada anak.
+    2. Minta anak untuk menggarisbawahi kalimat **fakta** dengan warna Biru dan kalimat **opini** dengan warna Merah.
+    3. Ajak anak memotong kalimat-kalimat tersebut dan memasukkannya ke dalam wadah yang tepat ("Zona Fakta" atau "Zona Opini").
+    4. **Diskusi singkat:** Tanyakan pada anak, *"Kenapa kamu memasukkan kalimat ini ke Zona Fakta? Apa buktinya?"*
+*   **Tujuan:** Melatih ketelitian anak membedakan informasi objektif (data/angka/peristiwa nyata) dan subjektif (pendapat/asumsi).
+
+#### **Ide 2: "Jurnalis Sehari: Laporan Cuaca & Perasaan"**
+*   **Peran Pendamping:** Guru di kelas (dibuat kelompok) atau Orang tua (bermain bersama anak di rumah).
+*   **Alat & Bahan:** Buku catatan dan pensil.
+*   **Cara Bermain:**
+    1. Minta anak berperan sebagai seorang jurnalis televisi atau podcaster cilik.
+    2. Tantang mereka untuk membuat 2 kalimat laporan tentang suasana hari ini (misal: cuaca, kegiatan di rumah/sekolah). 
+    3. Kalimat 1 harus berupa **Fakta** (contoh: *"Hari ini hari Selasa, suhu udara tercatat 30 derajat Celsius, dan hujan turun pukul 14.00."*).
+    4. Kalimat 2 harus berupa **Opini** (contoh: *"Menurutku, cuaca hujan hari ini sangat membosankan dan paling enak dipakai tidur siang."*).
+    5. Minta anak membacakan laporan tersebut di depan kelas atau di hadapan anggota keluarga dengan gaya reporter sungguhan.
+*   **Tujuan:** Membantu anak tidak hanya bisa *mengenali*, tetapi juga *memproduksi* kalimat fakta dan opini dengan tepat dalam konteks nyata.
+
+---
+
 ## Kelas 4 - Bahasa Indonesia: Petualangan Kalimat Perintah dan Petunjuk Rahasia di Peta Harta Karun
 *Diproduksi otomatis pada: 08-12-2026 07:47 WIB*
 
