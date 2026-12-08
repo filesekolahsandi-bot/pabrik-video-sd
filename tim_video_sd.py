@@ -1,5 +1,6 @@
 import os
 import re
+import time
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone, timedelta
@@ -15,11 +16,22 @@ FOLDER_VIDEO = "video_siap_download"
 client = genai.Client(api_key=API_KEY)
 
 def tanya_gemini(prompt):
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-    )
-    return response.text.strip()
+    # Mencoba ulang otomatis hingga 5 kali jika server Google sedang penuh (503)
+    daftar_model = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash"]
+    
+    for percobaan in range(5):
+        model_pilihan = daftar_model[percobaan % len(daftar_model)]
+        try:
+            response = client.models.generate_content(
+                model=model_pilihan,
+                contents=prompt,
+            )
+            return response.text.strip()
+        except Exception as e:
+            print(f"Percobaan {percobaan + 1} ({model_pilihan}) tertunda: {e}")
+            time.sleep(8) # Tunggu 8 detik lalu coba lagi otomatis
+            
+    raise RuntimeError("Server AI sedang sangat sibuk setelah 5 kali percobaan. Akan dicoba otomatis pada jadwal berikutnya.")
 
 def cek_judul_lama():
     if not os.path.exists(FILE_ARSIP):
@@ -36,7 +48,6 @@ def unduh_atau_buat_gambar(prompt_en, nama_file):
         with urllib.request.urlopen(req, timeout=45) as resp:
             with open(nama_file, "wb") as f:
                 f.write(resp.read())
-        # Pastikan gambar valid dan ukurannya seragam 1080x1920
         img = Image.open(nama_file).convert("RGB").resize((1080, 1920))
         img.save(nama_file, "JPEG")
         return True
@@ -129,7 +140,6 @@ def jalankan_tim_video():
         logger=None
     )
 
-    # Bersihkan file sementara
     klip_audio.close()
     video_final.close()
     if os.path.exists(file_audio):
@@ -138,7 +148,6 @@ def jalankan_tim_video():
         if os.path.exists(img):
             os.remove(img)
 
-    # SIMPAN CATATAN & TAUTAN DOWNLOAD KE ARSIP MARKDOWN
     konten_baru = f"""## {kelas_mapel}: {judul_video}
 *Diproduksi otomatis pada: {waktu_baca}*
 
