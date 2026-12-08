@@ -1,3 +1,69 @@
+## Kelas 3 - Bahasa Indonesia: Misteri Kalimat Tanya: Menjadi Detektif Cilik di Kebun Binatang
+*Diproduksi otomatis pada: 08-12-2026 14:06 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261208_1406_Kelas_3_Bahasa_Indonesia_Misteri_Kalimat_Tanya_Men.mp4`](./video_siap_download/20261208_1406_Kelas_3_Bahasa_Indonesia_Misteri_Kalimat_Tanya_Men.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Selamat datang di petualangan seru hari ini. Kita akan menjadi detektif cilik di kebun binatang untuk memecahkan misteri kalimat tanya. Pernahkah kalian bertanya siapa penjaga kebun binatang itu, atau berapa banyak monyet yang ada di sana? Nah, kata siapa dan berapa adalah kunci utama detektif untuk mencari tahu. Di rumah, kalian juga bisa menggunakannya. Misalnya saat bertanya kepada ibu, mengapa kue cokelat ini sangat lezat? Atau, di mana ayah meletakkan kunci sepeda? Mudah kan? Yuk, terus berlatih merangkai kalimat tanya agar kalian menjadi detektif bahasa yang hebat. Sampai jumpa di misi berikutnya!
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu! Berikut adalah kuis interaktif dan ide kegiatan praktik untuk mendampingi anak-anak belajar kalimat tanya melalui video "Misteri Kalimat Tanya: Menjadi Detektif Cilik di Kebun Binatang" (Kelas 3 SD).
+
+---
+
+### 1. Pertanyaan Kuis Interaktif (Untuk Deskripsi YouTube / Grup WhatsApp)
+
+**Teks Kuis:**
+> 🦁 **Kuis Detektif Cilik!** 🦒
+> Halo Detektif! Tadi di kebun binatang, si Jerapah bingung karena ada kalimat tanya yang salah tempat. 
+> 
+> Coba bantu jawab pertanyaan ini di kolom komentar/grup ya:
+> *"Hewan apa yang lehernya sangat panjang, dan kata tanya apa yang tepat untuk menanyakan di mana dia tinggal?"*
+> 
+> A. Gajah - *Siapa*  
+> B. Jerapah - *Di mana*  
+> C. Singa - *Kapan*  
+> 
+> Ketik jawabanmu (A, B, atau C) beserta alasannya ya, Detektif! 🕵️‍♂️🔍
+
+**Jawaban Benar:**
+> **B. Jerapah - *Di mana***
+> *(Alasan: Hewan berleher panjang adalah Jerapah, dan untuk menanyakan tempat tinggal/habitat menggunakan kata tanya "Di mana".)*
+
+---
+
+### 2. Dua Ide Kegiatan Praktik Sederhana
+
+Kedua kegiatan ini dirancang agar anak bisa belajar sambil bermain peran (role-play) layaknya detektif sungguhan.
+
+#### Ide 1: "Misi Rahasia: Wawancara Boneka Hewan" (Cocok untuk di Rumah)
+*   **Media:** Boneka binatang milik anak (atau gambar hewan yang dicetak).
+*   **Peran:** Orang tua bertindak sebagai asisten detektif, anak bertindak sebagai Detektif Cilik.
+*   **Cara Bermain:**
+    1.  Minta anak memilih satu boneka hewan (misalnya: Boneka Beruang).
+    2.  Berikan "Misi Rahasia" kepada anak: *“Detektif, selidiki boneka beruang ini menggunakan 3 kalimat tanya (Apa, Di mana, Mengapa)!”*
+    3.  Anak harus membuat kalimat tanya dan pura-pura mewawancarai boneka tersebut (orang tua membantu menjawab dengan suara diubah-ubah).
+    4.  *Contoh:* 
+        *   Anak: *"**Apa** makanan kesukaanmu, Tuan Beruang?"* 
+        *   Orang Tua (suara beruang): *"Aku suka madu!"*
+        *   Anak: *"**Di mana** biasanya kamu tidur?"* dan seterusnya.
+*   **Tujuan:** Melatih anak merumuskan ragam kata tanya (Adik Simba: Apa, Di mana, Kapan, Siapa, Mengapa, Bagaimana) secara lisan dalam konteks bermain.
+
+#### Ide 2: "Detektif Benda Misterius" (Cocok untuk di Kelas/Kelompok)
+*   **Media:** Sebuah kotak tertutup berisi satu benda acak (misalnya: buah jeruk, penghapus bentuk hewan, atau mainan mobil-mobilan).
+*   **Peran:** Guru/Orang tua memegang kotak, anak-anak menjadi tim detektif.
+*   **Cara Bermain:**
+    1.  Guru menunjukkan kotak tertutup. *“Anak-anak, di dalam kotak ini ada sebuah benda misterius. Tugas kalian adalah menebak benda apa di dalamnya dengan mengajukan maksimal 5 kalimat tanya.”*
+    2.  Anak-anak harus bergantian bertanya menggunakan kata tanya yang tepat. Guru hanya boleh menjawab **"Ya"** atau **"Tidak"**.
+    3.  *Contoh pertanyaan anak:*
+        *   *"**Apakah** benda ini bisa dimakan?"* (Jawab: Tidak)
+        *   *"**Di mana** biasanya benda ini ditemukan?"* (Jawab: Di tempat pensil)
+        *   *"**Benda apa** warna benda ini?"* (Guru meluruskan: *"Wah, itu kalimat tanya yang bagus, warnanya merah!"*)
+    4.  Anak menebak benda setelah 5 pertanyaan.
+*   **Tujuan:** Melatih anak membedakan fungsi kata tanya dan melatih berpikir kritis dalam memecahkan masalah.
+
+---
+
 ## Kelas 1 - Matematika: Petualangan Menghitung Kancing Baju Ajaib di Lemari Nenek
 *Diproduksi otomatis pada: 08-12-2026 13:56 WIB*
 
