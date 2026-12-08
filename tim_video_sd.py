@@ -45,7 +45,6 @@ def bersihkan_teks_vo(teks):
     return teks.strip()
 
 async def buat_suara_manusia(teks, output_mp3):
-    # Suara neural Bahasa Indonesia "id-ID-GadisNeural" yang natural seperti manusia
     communicate = edge_tts.Communicate(teks, "id-ID-GadisNeural", rate="-5%", pitch="+2Hz")
     await communicate.save(output_mp3)
 
@@ -64,7 +63,6 @@ def buat_slide_pembelajaran(nomor_bab, judul_video, judul_bab, poin_layar, promp
     kanvas = Image.new("RGB", (lebar, tinggi), color=(245, 250, 255))
     draw = ImageDraw.Draw(kanvas)
 
-    # Header Papan Tulis Edukasi
     draw.rectangle([0, 0, lebar, 95], fill=(25, 118, 210))
     font_judul_atas = muat_font(28)
     font_bab = muat_font(36)
@@ -72,7 +70,6 @@ def buat_slide_pembelajaran(nomor_bab, judul_video, judul_bab, poin_layar, promp
 
     draw.text((40, 30), f"BELAJAR SERU SD  |  {judul_video[:55]}", fill=(255, 255, 255), font=font_judul_atas)
 
-    # Kotak Materi di Sisi Kiri
     draw.rounded_rectangle([40, 125, 760, 680], radius=20, fill=(255, 255, 255), outline=(180, 210, 240), width=4)
     draw.text((70, 150), f"Bagian {nomor_bab}: {judul_bab}", fill=(21, 101, 192), font=font_bab)
     draw.line([70, 205, 730, 205], fill=(255, 193, 7), width=5)
@@ -89,7 +86,6 @@ def buat_slide_pembelajaran(nomor_bab, judul_video, judul_bab, poin_layar, promp
                 posisi_y += 38
         posisi_y += 12
 
-    # Kotak Ilustrasi Gambar di Sisi Kanan
     p = urllib.parse.quote(f"cute 2d educational kids cartoon vector illustration, bright cheerful colors, {prompt_gambar_en}")
     seed = nomor_bab * 137
     url_img = f"https://pollinations.ai{p}?width=512&height=512&seed={seed}&nologo=true"
@@ -123,7 +119,6 @@ def jalankan_tim_video():
     os.makedirs(FOLDER_VIDEO, exist_ok=True)
     judul_lama = cek_judul_lama()
 
-    # AGEN 1: SUTRADARA KURIKULUM & MERANCANG 5 BAB VIDEO YOUTUBE (5-10 MENIT)
     prompt_1 = f"""Kamu adalah Sutradara Konten Video Edukasi YouTube untuk siswa SD di Indonesia (Kurikulum Merdeka).
     Pilih 1 jenjang kelas (Kelas 1 sampai 6 SD), 1 mata pelajaran (Matematika, IPAS, Bahasa Indonesia, atau Pendidikan Pancasila), dan 1 topik mendalam yang cocok dibahas selama 6 sampai 8 menit.
     HINDARI topik berikut: [{judul_lama}].
@@ -204,3 +199,7 @@ def jalankan_tim_video():
 
     wib = timezone(timedelta(hours=7))
     waktu_str = datetime.now(wib).strftime("%Y%m%d_%H%M")
+    waktu_baca = datetime.now(wib).strftime("%d-%m-%Y %H:%M WIB")
+    
+    judul_bersih = re.sub(r'[^a-zA-Z0-9]+', '_', f"{kelas_mapel}_{judul_video}").strip('_')[:55]
+    nama_file_mp4 = f"{waktu_str}_{judul_bersih}.mp4"
