@@ -1,3 +1,62 @@
+## Kelas 4 - Bahasa Indonesia: Petualangan Kalimat Perintah dan Petunjuk Rahasia di Peta Harta Karun
+*Diproduksi otomatis pada: 08-12-2026 07:47 WIB*
+
+* 🎬 **File Video Siap Download:** [`20261208_0747_Kelas_4_Bahasa_Indonesia_Petualangan_Kalimat_Perin.mp4`](./video_siap_download/20261208_0747_Kelas_4_Bahasa_Indonesia_Petualangan_Kalimat_Perin.mp4)
+
+### 🎙️ Naskah Suara (Voice Over)
+Halo adik-adik! Selamat datang di petualangan seru bahasa Indonesia. Hari ini kita akan memecahkan petunjuk rahasia di peta harta karun menggunakan kalimat perintah. Kalimat perintah adalah kalimat yang meminta seseorang melakukan sesuatu. Ciri khasnya selalu diakhiri tanda seru di akhir kalimat. Contohnya sangat mudah ditemukan di rumah. Saat ibu berkata tolong ambilkan piring itu di dapur atau ketika kakak berpesan tutup pintu kamar dengan rapat. Keduanya adalah kalimat perintah karena meminta kita melakukan suatu tindakan. Nah sekarang giliran kalian temukan kalimat perintah lain di rumah ya. Sampai jumpa di petualangan berikutnya.
+
+### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
+Tentu! Berikut adalah kuis interaktif dan ide kegiatan pendampingan untuk video **"Petualangan Kalimat Perintah dan Petunjuk Rahasia di Peta Harta Karun"** (Kelas 4 - Bahasa Indonesia):
+
+---
+
+### 1. Pertanyaan Kuis Interaktif (Untuk Deskripsi YouTube / Grup WhatsApp)
+
+*Gunakan format ini untuk mengajak penonton/murid berinteraksi:*
+
+> **🏴‍☠️ KUIS KILAT HARTA KARUN! 🏴‍☠️**
+> 
+> "Kapten, kita hampir menemukan peti harta karun! Tapi gerbangnya terkunci. Bantu Kapten menjawab teka-teki ini untuk membukanya:
+> 
+> *Manakah di bawah ini yang merupakan contoh **kalimat petunjuk** yang benar untuk membuat secangkir teh hangat?*
+> A. Tolongambilkan teh di dapur!
+> B. Masukkan kantong teh celup ke dalam cangkir, lalu tuangkan air panas.
+> C. Jangan lupa minum teh setiap hari!
+> 
+> Tulis jawabanmu (A, B, atau C) di kolom komentar/grup WhatsApp ya! 💬👇"
+
+* **Jawaban yang benar:** **B** (Karena menjelaskan langkah-langkah atau cara melakukan sesuatu secara berurutan, yang merupakan ciri kalimat petunjuk).
+
+---
+
+### 2. Dua Ide Kegiatan Praktik Sederhana
+
+Kegiatan ini dirancang agar anak bisa mempraktikkan langsung perbedaan kalimat perintah dan kalimat petunjuk melalui benda-benda di sekitar rumah atau kelas.
+
+#### Ide 1: "Berburu Harta Karun di Rumah/Kelas" (Fokus: Kalimat Perintah & Petunjuk Arah)
+* **Untuk:** Orang Tua (di rumah) / Guru (di kelas)
+* **Media:** Kertas kecil berisi petunjuk dan benda kecil (hadiah/mainan) sebagai harta karun.
+* **Cara Melakukan:**
+  1. Orang tua/guru menyembunyikan "harta karun" di suatu tempat.
+  2. Buat 3-4 lembar kertas petunjuk jalan menggunakan **kalimat perintah** dan **kalimat petunjuk arah**. 
+     * *Contoh Petunjuk 1 (Perintah):* "Berdirilah di depan pintu kamar tidur!"
+     * *Contoh Petunjuk 2 (Petunjuk):* "Langkah sebanyak 5 langkah ke depan, lalu beloklah ke kanan menuju meja belajar."
+     * *Contoh Petunjuk 3 (Perintah):* "Bukalah laci meja paling bawah untuk menemukan kuncinya!"
+  3. Minta anak membaca petunjuk tersebut secara bergiliran dan mengikuti langkah-langkahnya hingga menemukan harta karun.
+* **Tujuan Pembelajaran:** Anak memahami bagaimana kalimat perintah dan petunjuk digunakan untuk mengarahkan seseorang melakukan sesuatu secara runtut.
+
+#### Ide 2: "Koki Cilik: Resep Rahasia" (Fokus: Kalimat Petunjuk Pembuatan)
+* **Untuk:** Orang Tua (di dapur) / Guru (di kelas saat jam keterampilan)
+* **Media:** Bahan-bahan membuat makanan/minuman sederhana yang aman (misal: membuat sandwich roti tawar, es teh manis, atau menghias biskuit).
+* **Cara Melakukan:**
+  1. Ajak anak membuat suatu makanan/minuman sederhana.
+  2. Alih-alih langsung membuat, minta anak yang **membuat dan menuliskan** kalimat petunjuknya terlebih dahulu di kertas (misal: 1. Oleskan mentega pada roti. 2. Letakkan keju di atasnya).
+  3. Orang tua/guru bertindak sebagai "robot" yang hanya mau bergerak jika anak membacakan kalimat petunjuk dengan tepat dan berurutan. Jika urutannya salah, "robot" (orang tua/guru) akan melakukan kesalahan lucu (misal: menaruh keju sebelum mentega dibuka).
+* **Tujuan Pembelajaran:** Anak belajar menyusun kalimat petunjuk secara logis, runtut, dan mudah dipahami oleh orang lain.
+
+---
+
 ## Kelas 6 - Pendidikan Pancasila: Aksi Cilik Pahlawan Demokrasi: Serunya Pemilihan Ketua Kelas Rasa Pemilu Nasional
 *Diproduksi otomatis pada: 08-12-2026 04:47 WIB*
 
