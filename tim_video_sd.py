@@ -1,24 +1,24 @@
 import os
 import re
 import time
+import asyncio
+import textwrap
 import urllib.request
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 from google import genai
-from gtts import gTTS
-from PIL import Image, ImageDraw
+import edge_tts
+from PIL import Image, ImageDraw, ImageFont
 from moviepy import ImageClip, AudioFileClip, concatenate_videoclips
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 FILE_ARSIP = "BANK_VIDEO_EDUKASI_SD.md"
-FOLDER_VIDEO = "video_siap_download"
+FOLDER_VIDEO = "video_youtube_hd"
 
 client = genai.Client(api_key=API_KEY)
 
 def tanya_gemini(prompt):
-    # Mencoba ulang otomatis hingga 5 kali jika server Google sedang penuh (503)
     daftar_model = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-2.5-flash"]
-    
     for percobaan in range(5):
         model_pilihan = daftar_model[percobaan % len(daftar_model)]
         try:
@@ -29,148 +29,178 @@ def tanya_gemini(prompt):
             return response.text.strip()
         except Exception as e:
             print(f"Percobaan {percobaan + 1} ({model_pilihan}) tertunda: {e}")
-            time.sleep(8) # Tunggu 8 detik lalu coba lagi otomatis
-            
-    raise RuntimeError("Server AI sedang sangat sibuk setelah 5 kali percobaan. Akan dicoba otomatis pada jadwal berikutnya.")
+            time.sleep(8)
+    raise RuntimeError("Server AI sedang sibuk setelah 5 kali percobaan.")
 
 def cek_judul_lama():
     if not os.path.exists(FILE_ARSIP):
         return ""
     with open(FILE_ARSIP, "r", encoding="utf-8") as f:
         baris = [line.strip() for line in f if line.startswith("## ")]
-    return ", ".join(baris[-20:])
+    return ", ".join(baris[-25:])
 
-def unduh_atau_buat_gambar(prompt_en, nama_file):
-    p = urllib.parse.quote(f"cute 2d educational kids cartoon illustration, bright colors, {prompt_en}")
-    url = f"https://pollinations.ai{p}?width=1080&height=1920&nologo=true"
+def bersihkan_teks_vo(teks):
+    teks = re.sub(r'[*#_`~>\[\]]', '', teks)
+    teks = re.sub(r'\n+', ' ', teks)
+    return teks.strip()
+
+async def buat_suara_manusia(teks, output_mp3):
+    # Suara neural Bahasa Indonesia "id-ID-GadisNeural" yang natural seperti manusia
+    communicate = edge_tts.Communicate(teks, "id-ID-GadisNeural", rate="-5%", pitch="+2Hz")
+    await communicate.save(output_mp3)
+
+def muat_font(ukuran):
+    jalur_font = [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
+    ]
+    for path in jalur_font:
+        if os.path.exists(path):
+            return ImageFont.truetype(path, ukuran)
+    return ImageFont.load_default()
+
+def buat_slide_pembelajaran(nomor_bab, judul_video, judul_bab, poin_layar, prompt_gambar_en, nama_file_out):
+    lebar, tinggi = 1280, 720
+    kanvas = Image.new("RGB", (lebar, tinggi), color=(245, 250, 255))
+    draw = ImageDraw.Draw(kanvas)
+
+    # Header Papan Tulis Edukasi
+    draw.rectangle([0, 0, lebar, 95], fill=(25, 118, 210))
+    font_judul_atas = muat_font(28)
+    font_bab = muat_font(36)
+    font_poin = muat_font(26)
+
+    draw.text((40, 30), f"BELAJAR SERU SD  |  {judul_video[:55]}", fill=(255, 255, 255), font=font_judul_atas)
+
+    # Kotak Materi di Sisi Kiri
+    draw.rounded_rectangle([40, 125, 760, 680], radius=20, fill=(255, 255, 255), outline=(180, 210, 240), width=4)
+    draw.text((70, 150), f"Bagian {nomor_bab}: {judul_bab}", fill=(21, 101, 192), font=font_bab)
+    draw.line([70, 205, 730, 205], fill=(255, 193, 7), width=5)
+
+    posisi_y = 230
+    for baris_asli in poin_layar.split("\n"):
+        baris_bersih = baris_asli.strip()
+        if not baris_bersih:
+            continue
+        bungkus = textwrap.wrap(baris_bersih, width=42)
+        for sub_baris in bungkus:
+            if posisi_y < 630:
+                draw.text((70, posisi_y), sub_baris, fill=(40, 45, 55), font=font_poin)
+                posisi_y += 38
+        posisi_y += 12
+
+    # Kotak Ilustrasi Gambar di Sisi Kanan
+    p = urllib.parse.quote(f"cute 2d educational kids cartoon vector illustration, bright cheerful colors, {prompt_gambar_en}")
+    seed = nomor_bab * 137
+    url_img = f"https://pollinations.ai{p}?width=512&height=512&seed={seed}&nologo=true"
+    temp_ilustrasi = f"temp_raw_{nomor_bab}.jpg"
+    
+    gambar_berhasil = False
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            with open(nama_file, "wb") as f:
+        req = urllib.request.Request(url_img, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+        with urllib.request.urlopen(req, timeout=40) as resp:
+            with open(temp_ilustrasi, "wb") as f:
                 f.write(resp.read())
-        img = Image.open(nama_file).convert("RGB").resize((1080, 1920))
-        img.save(nama_file, "JPEG")
-        return True
+        ilustrasi = Image.open(temp_ilustrasi).convert("RGB").resize((450, 450))
+        kanvas.paste(ilustrasi, (790, 175))
+        draw.rectangle([790, 175, 1240, 625], outline=(255, 160, 0), width=6)
+        gambar_berhasil = True
     except Exception as e:
-        print(f"Menggunakan gambar cadangan karena server gambar sibuk: {e}")
-        img = Image.new("RGB", (1080, 1920), color=(255, 235, 150))
-        draw = ImageDraw.Draw(img)
-        draw.rectangle([60, 60, 1020, 1860], outline=(255, 140, 0), width=15)
-        img.save(nama_file, "JPEG")
-        return False
+        print(f"Info gambar bab {nomor_bab}: {e}")
+    finally:
+        if os.path.exists(temp_ilustrasi):
+            os.remove(temp_ilustrasi)
+
+    if not gambar_berhasil:
+        draw.rounded_rectangle([790, 175, 1240, 625], radius=25, fill=(255, 243, 205), outline=(255, 160, 0), width=6)
+        font_besar = muat_font(44)
+        draw.text((870, 350), f"BAGIAN {nomor_bab}", fill=(230, 81, 0), font=font_besar)
+        draw.text((845, 415), "Ayo Simak Baik-Baik!", fill=(100, 70, 20), font=font_poin)
+
+    kanvas.save(nama_file_out, "JPEG", quality=90)
 
 def jalankan_tim_video():
     os.makedirs(FOLDER_VIDEO, exist_ok=True)
     judul_lama = cek_judul_lama()
 
-    # AGEN 1: SUTRADARA KURIKULUM SD
-    prompt_1 = f"""Kamu adalah Sutradara Konten Video Edukasi SD di Indonesia (Kurikulum Merdeka).
-    Pilih secara acak 1 jenjang kelas (Kelas 1 sampai 6 SD), 1 mata pelajaran (Matematika, IPAS, Bahasa Indonesia, atau Pendidikan Pancasila), dan 1 topik menarik untuk video pendek berdurasi sekitar 45-60 detik.
-    HINDARI topik berikut karena sudah dibuat: [{judul_lama}].
-    Balas HANYA dengan format persis seperti ini tanpa kata tambahan:
-    Kelas X - Mata Pelajaran | Judul Video Menarik"""
+    # AGEN 1: SUTRADARA KURIKULUM & MERANCANG 5 BAB VIDEO YOUTUBE (5-10 MENIT)
+    prompt_1 = f"""Kamu adalah Sutradara Konten Video Edukasi YouTube untuk siswa SD di Indonesia (Kurikulum Merdeka).
+    Pilih 1 jenjang kelas (Kelas 1 sampai 6 SD), 1 mata pelajaran (Matematika, IPAS, Bahasa Indonesia, atau Pendidikan Pancasila), dan 1 topik mendalam yang cocok dibahas selama 6 sampai 8 menit.
+    HINDARI topik berikut: [{judul_lama}].
+    Balas HANYA dengan format persis seperti ini tanpa kata pembuka/penutup:
+    Kelas X - Mata Pelajaran | Judul Video YouTube Menarik"""
 
     hasil_1 = tanya_gemini(prompt_1)
     if not hasil_1 or "|" not in hasil_1:
-        raise RuntimeError(f"Agen 1 gagal menentukan topik. Respon: {hasil_1}")
+        raise RuntimeError(f"Agen 1 gagal: {hasil_1}")
 
     kelas_mapel, judul_video = [x.strip() for x in hasil_1.split("|", 1)]
+    print(f"Memulai produksi video panjang: {kelas_mapel} - {judul_video}")
 
-    # AGEN 2: PENULIS NASKAH SUARA (VOICE OVER)
-    prompt_2 = f"""Kamu adalah Penulis Naskah Video Edukasi Anak SD yang ceria.
-    Tulis naskah suara (Voice Over) untuk video [{kelas_mapel}] berjudul "{judul_video}".
-    Aturan wajib:
-    - Panjang sekitar 80 sampai 110 kata saja agar durasi video pas 45-60 detik.
-    - Gunakan sapaan hangat ("Halo adik-adik!"), bahasa sederhana ramah anak SD, dan contoh konkret di rumah.
-    - Tulis dalam paragraf mengalir biasa TANPA simbol bintang, pagar, tanda kurung, atau keterangan adegan agar enak dibacakan mesin suara."""
-    naskah_vo = tanya_gemini(prompt_2).replace("*", "").replace("#", "")
+    struktur_bab = [
+        ("Pendahuluan & Cerita Pemantik", "Buat sapaan ceria pembuka channel YouTube edukasi, perkenalkan topik dengan cerita sehari-hari yang dekat dengan anak SD, dan jelaskan mengapa materi ini penting dipelajari."),
+        ("Memahami Konsep Utama", "Jelaskan konsep inti materi ini secara perlahan, mendalam, dan mudah dicerna siswa SD menggunakan perumpamaan sederhana."),
+        ("Contoh Penerapan Sehari-hari", "Berikan 2 sampai 3 contoh nyata di rumah atau di sekolah secara rinci langkah demi langkah agar siswa benar-benar paham."),
+        ("Latihan Soal & Pembahasan Interaktif", "Berikan 2 soal latihan menantang. Ajak siswa menebak jawabannya dulu dengan memberi jeda kalimat, lalu bahas cara menjawabnya dengan ramah."),
+        ("Rangkuman & Tantangan di Rumah", "Rangkum poin penting pelajaran hari ini dan berikan satu aktivitas seru yang bisa dipraktikkan siswa bersama orang tua atau guru.")
+    ]
 
-    # AGEN 3: PENGARAH VISUAL (3 ADEGAN)
-    prompt_3 = f"""Berdasarkan video "{judul_video}" ({kelas_mapel}), buatkan 3 deskripsi gambar ilustrasi kartun 2D anak-anak yang ceria dalam bahasa Inggris (maksimal 10 kata per deskripsi, tanpa tanda baca rumit).
-    Balas HANYA dengan format persis seperti ini:
-    Deskripsi gambar adegan pembuka | Deskripsi gambar adegan inti | Deskripsi gambar adegan penutup"""
-    hasil_gambar = tanya_gemini(prompt_3)
-    
-    deskripsi_gambar = ["happy indonesian elementary students learning together", "colorful educational school illustration", "smiling teacher and kids celebrating learning"]
-    if hasil_gambar and hasil_gambar.count("|") >= 2:
-        bagian_g = [x.strip() for x in hasil_gambar.split("|")[:3]]
-        deskripsi_gambar = bagian_g
+    klip_video_bab = []
+    naskah_lengkap_arsip = []
 
-    # AGEN 4: PEMBUAT KUIS & PANDUAN ORANG TUA/GURU
-    prompt_4 = f"""Untuk video "{judul_video}" ({kelas_mapel}), buatkan:
-    1. Satu pertanyaan kuis interaktif beserta jawabannya untuk ditulis di deskripsi/grup WA.
-    2. Dua ide kegiatan praktik sederhana di rumah/kelas untuk orang tua dan guru mendampingi anak belajar topik ini."""
-    kuis_tips = tanya_gemini(prompt_4)
+    for idx, (nama_bab, instruksi_bab) in enumerate(struktur_bab, start=1):
+        print(f"Memproduksi Bab {idx}/5: {nama_bab}...")
+        
+        prompt_vo = f"""Kamu adalah Guru SD sekaligus Presenter YouTube Edukasi anak yang ramah, hangat, dan pintar bercerita.
+        Tulis naskah narasi suara (Voice Over) untuk video [{kelas_mapel}] berjudul "{judul_video}", khusus untuk **Bagian {idx}: {nama_bab}**.
+        Tugas bagian ini: {instruksi_bab}
+        Aturan wajib:
+        - Panjang naskah wajib sekitar 180 sampai 220 kata agar penjelasan tuntas dan tidak terburu-buru.
+        - Gunakan bahasa Indonesia lisan yang mengalir alami saat dibacakan (seperti Kakak/Guru menyapa adik-adik di YouTube).
+        - DILARANG menggunakan tanda bintang (*), tanda pagar (#), tanda kurung instruksi kamera, atau daftar poin bersimbol; tulis dalam kalimat paragraf utuh siap baca."""
+        
+        teks_vo = bersihkan_teks_vo(tanya_gemini(prompt_vo))
+        naskah_lengkap_arsip.append(f"#### Bagian {idx}: {nama_bab}\n{teks_vo}\n")
 
-    # TAHAP PRODUKSI AUDIO (SUARA NARATOR)
-    print("Membuat audio narator bahasa Indonesia...")
-    file_audio = "temp_suara.mp3"
-    tts = gTTS(text=naskah_vo, lang="id", slow=False)
-    tts.save(file_audio)
-    klip_audio = AudioFileClip(file_audio)
-    durasi_total = klip_audio.duration
+        prompt_visual = f"""Berdasarkan narasi bagian "{nama_bab}" untuk topik "{judul_video}" ({kelas_mapel}):
+        1. Tulis 4 poin ringkasan singkat (maksimal 8 kata per poin, diawali tanda •) untuk ditampilkan di papan tulis video.
+        2. Tulis 1 deskripsi gambar kartun 2D anak-anak dalam bahasa Inggris (maksimal 10 kata).
+        Balas HANYA dengan format persis seperti ini:
+        POIN:
+        • Poin 1
+        • Poin 2
+        • Poin 3
+        • Poin 4
+        GAMBAR: deskripsi bahasa inggris"""
 
-    # TAHAP PRODUKSI GAMBAR & RENDER VIDEO .MP4
-    print("Mengunduh gambar ilustrasi dan merender video MP4...")
-    file_gambar_list = []
-    for i, desk in enumerate(deskripsi_gambar):
-        nama_img = f"temp_img_{i}.jpg"
-        unduh_atau_buat_gambar(desk, nama_img)
-        file_gambar_list.append(nama_img)
+        respon_vis = tanya_gemini(prompt_visual)
+        poin_layar = f"• Mempelajari {judul_video}\n• Simak penjelasan dengan saksama\n• Perhatikan contoh di sekitar kita\n• Ayo berlatih bersama!"
+        prompt_img_en = "happy indonesian elementary school kids studying together"
 
-    durasi_per_gambar = durasi_total / len(file_gambar_list)
-    klip_gambar = [ImageClip(img).with_duration(durasi_per_gambar) for img in file_gambar_list]
-    
-    video_gabungan = concatenate_videoclips(klip_gambar, method="compose")
-    video_final = video_gabungan.with_audio(klip_audio)
+        if "POIN:" in respon_vis and "GAMBAR:" in respon_vis:
+            bagian_poin, bagian_gbr = respon_vis.split("GAMBAR:", 1)
+            poin_layar = bagian_poin.replace("POIN:", "").strip()
+            prompt_img_en = bagian_gbr.strip()
+
+        file_mp3_bab = f"temp_audio_{idx}.mp3"
+        asyncio.run(buat_suara_manusia(teks_vo, file_mp3_bab))
+        audio_clip = AudioFileClip(file_mp3_bab)
+
+        file_jpg_bab = f"temp_slide_{idx}.jpg"
+        buat_slide_pembelajaran(idx, judul_video, nama_bab, poin_layar, prompt_img_en, file_jpg_bab)
+
+        img_clip = ImageClip(file_jpg_bab).with_duration(audio_clip.duration).with_audio(audio_clip)
+        klip_video_bab.append(img_clip)
+
+    prompt_4 = f"""Buatkan deskripsi siap salin untuk upload video YouTube [{kelas_mapel}] berjudul "{judul_video}", berisi:
+    1. Ringkasan isi video (2 kalimat menarik untuk orang tua dan guru).
+    2. 2 ide aktivitas pendampingan belajar di rumah/kelas.
+    3. 5 tagar (hashtag) YouTube edukasi SD yang relevan."""
+    deskripsi_yt = tanya_gemini(prompt_4)
+
+    print("Menggabungkan seluruh bab menjadi video YouTube HD...")
+    video_final = concatenate_videoclips(klip_video_bab, method="compose")
+    durasi_menit = round(video_final.duration / 60, 1)
 
     wib = timezone(timedelta(hours=7))
     waktu_str = datetime.now(wib).strftime("%Y%m%d_%H%M")
-    waktu_baca = datetime.now(wib).strftime("%d-%m-%Y %H:%M WIB")
-    
-    judul_bersih = re.sub(r'[^a-zA-Z0-9]+', '_', f"{kelas_mapel}_{judul_video}").strip('_')[:50]
-    nama_file_mp4 = f"{waktu_str}_{judul_bersih}.mp4"
-    path_output_mp4 = os.path.join(FOLDER_VIDEO, nama_file_mp4)
-
-    video_final.write_videofile(
-        path_output_mp4,
-        fps=24,
-        codec="libx264",
-        audio_codec="aac",
-        logger=None
-    )
-
-    klip_audio.close()
-    video_final.close()
-    if os.path.exists(file_audio):
-        os.remove(file_audio)
-    for img in file_gambar_list:
-        if os.path.exists(img):
-            os.remove(img)
-
-    konten_baru = f"""## {kelas_mapel}: {judul_video}
-*Diproduksi otomatis pada: {waktu_baca}*
-
-* 🎬 **File Video Siap Download:** [`{nama_file_mp4}`](./{FOLDER_VIDEO}/{nama_file_mp4})
-
-### 🎙️ Naskah Suara (Voice Over)
-{naskah_vo}
-
-### 👨‍👩‍👧‍👦 Kuis & Panduan Orang Tua/Guru
-{kuis_tips}
-
----
-
-"""
-    konten_lama = ""
-    if os.path.exists(FILE_ARSIP):
-        with open(FILE_ARSIP, "r", encoding="utf-8") as f:
-            konten_lama = f.read()
-
-    with open(FILE_ARSIP, "w", encoding="utf-8") as f:
-        f.write(konten_baru + konten_lama)
-    
-    print(f"SUKSES RENDER VIDEO! File tersimpan di: {path_output_mp4}")
-
-if __name__ == "__main__":
-    jalankan_tim_video()
