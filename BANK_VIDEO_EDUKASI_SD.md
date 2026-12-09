@@ -1,3 +1,95 @@
+## Fase B (Kelas 4) - Pendidikan Pancasila: Menjelajah Keberagaman Budaya Nusantara: Misi Menyatukan Puzzle Rumah Adat yang Hilang
+*Kurikulum Merdeka | Dibuat: 09-12-2026 14:13 WIB | Durasi Audio: ±2.3 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261209_1413_Fase_B_Kelas_4_Pendidikan_Pancasila_Menjelajah_Keberaga.mp3`](./audio_siap_canva/20261209_1413_Fase_B_Kelas_4_Pendidikan_Pancasila_Menjelajah_Keberaga.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, informatif, dan sesuai dengan kebutuhan Anda untuk video Kurikulum Merdeka Fase B (Kelas 4) mata pelajaran Pendidikan Pancasila:
+
+***
+
+**Judul Video:** Menjelajah Keberagaman Budaya Nusantara: Misi Menyatukan Puzzle Rumah Adat yang Hilang | Pendidikan Pancasila Kelas 4
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel kami. 
+
+Dalam video pembelajaran Pendidikan Pancasila Fase B (Kelas 4) Kurikulum Merdeka kali ini, siswa akan diajak dalam petualangan seru "Menjelajah Keberagaman Budaya Nusantara". Melalui misi "Menyatukan Puzzle Rumah Adat yang Hilang", anak-anak tidak hanya mengenal berbagai bentuk rumah adat dari seluruh penjuru Indonesia, tetapi juga belajar menghargai dan merayakan perbedaan sebagai bagian dari semboyan Bhinneka Tunggal Ika.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik dapat mengenali, mengidentifikasi, dan menghargai keberagaman budaya (khususnya rumah adat) di Indonesia sebagai wujud cinta tanah air dan pengamalan nilai-nilai Pancasila dalam kehidupan sehari-hari.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+1. **Untuk Guru (Aktivitas Kelompok di Kelas):** *“Puzzle Nusantara Challenge”*. Guru membagi siswa ke dalam kelompok untuk menyusun potongan gambar rumah adat yang acak, lalu setiap kelompok mempresentasikan asal daerah, keunikan, dan filosofi dari rumah adat tersebut di depan kelas.
+2. **Untuk Orang Tua (Pendampingan di Rumah):** *“Virtual & Real Cultural Hunt”*. Ajak anak mencari tahu tentang rumah adat daerah asal keluarga atau daerah lain melalui internet/buku, lalu bersama-sama membuat miniaturnya menggunakan bahan daur ulang (kardus/botol bekas) sambil menceritakan nilai kebersamaannya.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak guru dan orang tua yang terbantu dalam mendampingi proses belajar anak-anak Indonesia. Tuliskan di kolom komentar, dari daerah mana asal rumah adat favorit kalian!
+
+#KurikulumMerdeka #PendidikanPancasila #Kelas4SD #KeberagamanBudaya #BhinnekaTunggalIka
+
+### 🎬 Panduan Merakit Animasi di Canva (12 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Budaya Nusantara\n• Menjelajah keberagaman\n• Mengenal rumah adat
+* **Cari Elemen di Canva:** `indonesia map flat vector`
+* **Ucapan:** "Halo Adik-adik hebat kelas empat, Kakak punya misi seru nih buat kalian semua. Hari ini kita mau menjelajah kekayaan budaya Indonesia yang sangat luar biasa indah. Siapkan semangat kalian ya."
+
+#### Adegan 2 (Menit `00:15`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pertanyaan Adik\n• Mau menjelajah apa\n• Peta Indonesia besar
+* **Cari Elemen di Canva:** `cute boy wondering flat vector`
+* **Ucapan:** "Wah Kakak, aku penasaran banget sama misi barunya. Emang kita mau ngapain sih hari ini di peta Indonesia yang besar itu?"
+
+#### Adegan 3 (Menit `00:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Puzzle Rumah Adat\n• Potongan rumah adat hilang\n• Menghargai perbedaan
+* **Cari Elemen di Canva:** `traditional house puzzle flat vector`
+* **Ucapan:** "Kita dapat laporan kalau potongan puzzle rumah adat Nusantara dari berbagai daerah sedang hilang dan harus kita temukan kembali. Sambil mencarinya, kita juga akan belajar menghargai perbedaan sesuai nilai Pancasila."
+
+#### Adegan 4 (Menit `00:39`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Jadi Detektif\n• Semangat mencari puzzle\n• Cinta budaya lokal
+* **Cari Elemen di Canva:** `kids explorer flat vector`
+* **Ucapan:** "Asyik banget, aku siap jadi detektif budaya. Yuk Kak, kita mulai pencarian puzzle pertama di daerah kita tercinta ini."
+
+#### Adegan 5 (Menit `00:47`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Rumah Gadang Sumbar\n• Atap tanduk kerbau\n• Karya nenek moyang
+* **Cari Elemen di Canva:** `minangkabau traditional house vector`
+* **Ucapan:** "Pintar sekali Adik, lihat puzzle pertama bergambar Rumah Gadang dari Sumatera Barat dengan atap runcing menyerupai tanduk kerbau. Rumah adat ini adalah bukti kehebatan nenek moyang kita dalam merancang bangunan."
+
+#### Adegan 6 (Menit `01:02`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Keunikan Bentuk Rumah\n• Berbeda tapi indah\n• Bangga budaya Indonesia
+* **Cari Elemen di Canva:** `diverse kids smiling vector`
+* **Ucapan:** "Bentuknya unik banget ya Kak, beda sama rumahku. Meskipun berbeda bentuk, semuanya tetap bagian dari kebudayaan Indonesia yang harus kita banggakan."
+
+#### Adegan 7 (Menit `01:11`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila\n• Berkebinekaan global\n• Perbedaan adalah kekuatan
+* **Cari Elemen di Canva:** `pancasila symbol flat vector`
+* **Ucapan:** "Betul sekali Adik, sikap bangga dan mau mengenal budaya daerah lain ini adalah wujud nyata dari Profil Pelajar Pancasila yaitu berkebinekaan global. Kita merangkul perbedaan sebagai kekuatan."
+
+#### Adegan 8 (Menit `01:26`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rumah Joglo Jateng\n• Memiliki pendopo luas\n• Siap pasang puzzle
+* **Cari Elemen di Canva:** `joglo house flat vector`
+* **Ucapan:** "Wah, aku jadi paham sekarang. Sekarang giliran aku yang pasang puzzle kedua dong Kak, yaitu Rumah Joglo dari Jawa Tengah yang punya pendopo luas."
+
+#### Adegan 9 (Menit `01:35`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Fungsi Pendopo Joglo\n• Tempat musyawarah warga\n• Penuh rasa kekeluargaan
+* **Cari Elemen di Canva:** `indonesian village meeting vector`
+* **Ucapan:** "Hebat, pasangannya sudah pas. Nah, pendopo luas pada Rumah Joglo biasanya dipakai untuk berkumpul dan bermusyawarah bersama warga desa dengan penuh kekeluargaan."
+
+#### Adegan 10 (Menit `01:48`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sila Keempat Pancasila\n• Kegiatan musyawarah\n• Gotong royong di sekolah
+* **Cari Elemen di Canva:** `kids teamwork flat vector`
+* **Ucapan:** "Wah, musyawarah itu mencerminkan sila keempat ya Kak, sama seperti kegiatan gotong royong yang sering kita lakukan di sekolah."
+
+#### Adegan 11 (Menit `01:55`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Selesai\n• Puzzle rumah adat utuh\n• Menjaga keberagaman bersama
+* **Cari Elemen di Canva:** `happy children holding hands vector`
+* **Ucapan:** "Tepat sekali Adik hebat, misi kita menyatukan puzzle rumah adat sudah selesai dan Nusantara kita semakin utuh. Semua keberagaman ini harus terus kita jaga bersama-sama dengan penuh cinta kasih."
+
+#### Adegan 12 (Menit `02:10`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pesan Penutup\n• Sampai jumpa lagi\n• Cinta budaya Indonesia
+* **Cari Elemen di Canva:** `waving kids flat vector`
+* **Ucapan:** "Sampai jumpa di petualangan seru berikutnya ya teman-teman, tetap semangat belajar dan cintai selalu budaya Indonesia tercinta."
+
+---
+
 ## Kelas 2 - IPAS: Misteri Pertumbuhan Tanaman: Petualangan Menanam Biji Ajaib di Pot Jendela
 *Dibuat: 09-12-2026 13:03 WIB | Durasi: ±3.2 Menit | Narator: Guru Laki-laki + Backsound*
 
