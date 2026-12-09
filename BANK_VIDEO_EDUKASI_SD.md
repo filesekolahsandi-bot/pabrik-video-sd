@@ -1,3 +1,88 @@
+## Fase B (Kelas 4) - Matematika: Misteri Pecahan Senilai: Petualangan Membagi Kue Keranjang di Festival Lampion
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 09-12-2026 20:22 WIB | Durasi Audio: ±1.3 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261209_2022_Fase_B_Kelas_4_Matematika_Misteri_Pecahan_Senilai_Petua.mp3`](./audio_siap_canva/20261209_2022_Fase_B_Kelas_4_Matematika_Misteri_Pecahan_Senilai_Petua.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Misteri Pecahan Senilai: Petualangan Membagi Kue Keranjang di Festival Lampion 🏮 [Matematika Fase B - Kelas 4]
+
+**Deskripsi:**
+Halo Ayah, Bunda, dan Sahabat Belajar! 
+Selamat datang di petualangan matematika yang seru dan penuh warna! Di video kali ini, kita akan mengungkap misteri pecahan senilai bersama Koko dan Lita yang sedang bersiap merayakan Festival Lampion. Melalui kue keranjang yang lezat, belajar konsep matematika jadi terasa sangat dekat dengan kehidupan sehari-hari. 
+
+Video ini dirancang khusus untuk siswa Fase B (Kelas 4 SD) sesuai dengan semangat Kurikulum Merdeka yang berpusat pada peserta didik dan kontekstual.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa diharapkan dapat:
+1. Mengenal konsep pecahan senilai menggunakan benda konkrit (kue keranjang).
+2. Membandingkan dan menentukan pecahan yang senilai dengan berbagai bentuk visual.
+3. Mengaplikasikan konsep pecahan senilai dalam pemecahan masalah sehari-hari.
+
+🛠️ **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas):** *“Proyek Kedai Kue Keranjang”* – Bagi siswa ke dalam beberapa kelompok. Berikan kertas origami yang melambangkan kue keranjang. Minta mereka melipat dan memotongnya menjadi berbagai bagian (misal: 1/2, 2/4, 4/8) dan meminta kelompok lain untuk membuktikan apakah potongan-potongan tersebut senilai.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Dapur Pecahan”* – Ajak anak memasak atau memotong makanan di rumah (seperti pizza, martabak, atau agar-agar). Saat memotong, ajak anak berdiskusi: *"Jika kue ini dipotong 4 dan diambil 2, apakah besarnya sama dengan kue yang dipotong 2 dan diambil 1?"*
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak anak Indonesia yang merasa matematika itu mudah dan menyenangkan! Tuliskan juga jawaban dari kuis di dalam video di kolom komentar, ya!
+
+#KurikulumMerdeka #MatematikaKelas4 #PecahanSenilai #BelajarMatematika #FaseB
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Festival Lampion, Menyambut Tahun Baru
+* **Cari Elemen di Canva:** `lampion festival anak`
+* **Ucapan:** "Halo teman-teman semua! Selamat datang di Festival Lampion bersamaku Kakak dan adik manis kita yang ceria ini."
+
+#### Adegan 2 (Menit `00:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kue Keranjang, Satu Bagian Utuh
+* **Cari Elemen di Canva:** `nian gao kue`
+* **Ucapan:** "Kakak lihat kue keranjang ini! Ibu memotongnya jadi dua bagian sama besar untuk kita nikmati bersama."
+
+#### Adegan 3 (Menit `00:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pecahan Setengah, Satu Per Dua
+* **Cari Elemen di Canva:** `potong kue math`
+* **Ucapan:** "Betul sekali adikku sayang! Satu kue utuh dibagi dua, maka setiap bagian bernilai seperdua atau satu per dua."
+
+#### Adegan 4 (Menit `00:27`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Potongan Kedua, Berbagi Bersama
+* **Cari Elemen di Canva:** `anak berpikir bingung`
+* **Ucapan:** "Wah, kalau kue bagianku ini aku potong lagi jadi dua bagian yang sama besar, jadi berapa ya nilainya, Kak?"
+
+#### Adegan 5 (Menit `00:34`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pecahan Baru, Dua Per Empat
+* **Cari Elemen di Canva:** `pecahan matematika sd`
+* **Ucapan:** "Pintar sekali pertanyaannya! Sekarang bagianmu menjadi dua per empat bagian dari seluruh kue keranjang tadi."
+
+#### Adegan 6 (Menit `00:44`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Ukuran Sama, Nilai Setara
+* **Cari Elemen di Canva:** `kue sama besar`
+* **Ucapan:** "Padahal kalau kulihat lagi, besar kue milikku ini sama persis dengan kue setengah milik Kakak tadi!"
+
+#### Adegan 7 (Menit `00:50`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pecahan Senilai, Konsep Dasar
+* **Cari Elemen di Canva:** `lampu lampion imlek`
+* **Ucapan:** "Tepat sekali! Itulah yang kita sebut sebagai pecahan senilai, walau angkanya beda tapi besar kuenya sama."
+
+#### Adegan 8 (Menit `01:00`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Berbagi Adil, Gotong Royong
+* **Cari Elemen di Canva:** `anak senang makan`
+* **Ucapan:** "Aku senang sekali bisa belajar matematika sambil berbagi kue keranjang yang lezat ini dengan adil."
+
+#### Adegan 9 (Menit `01:06`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pancasila, Gotong Royong
+* **Cari Elemen di Canva:** `pancasila anak indonesia`
+* **Ucapan:** "Sikap berbagi dan rukun itu mencerminkan nilai gotong royong dan bernalar kritis dalam Pancasila loh."
+
+#### Adegan 10 (Menit `01:14`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa, Tetap Semangat
+* **Cari Elemen di Canva:** `dadah anak ceria`
+* **Ucapan:** "Sampai jumpa di petualangan matematika seru berikutnya ya teman-teman, tetap semangat belajar di rumah!"
+
+---
+
 ## Fase A (Kelas 2) - Bahasa Indonesia: Petualangan Kata Ajaib: Menjelajah Pulau Kosakata Baru di Peta Cerita Nenek
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 09-12-2026 16:50 WIB | Durasi Audio: ±1.6 Menit*
 
