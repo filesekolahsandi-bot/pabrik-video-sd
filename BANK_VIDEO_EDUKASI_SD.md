@@ -1,3 +1,111 @@
+## Fase C (Kelas 5) - IPAS: Menjelajah Sistem Pencernaan Manusia: Perjalanan Seru Roti Ajaib di Labirin Perut
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 09-12-2026 14:47 WIB | Durasi Audio: ±1.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261209_1447_Fase_C_Kelas_5_IPAS_Menjelajah_Sistem_Pencernaan_Manusi.mp3`](./audio_siap_canva/20261209_1447_Fase_C_Kelas_5_IPAS_Menjelajah_Sistem_Pencernaan_Manusi.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk video pembelajaran IPAS Kelas 5:
+
+***
+
+**Judul Video:**
+Menjelajah Sistem Pencernaan Manusia: Perjalanan Seru Roti Ajaib di Labirin Perut | IPAS Kelas 5 Fase C
+
+**Deskripsi:**
+Halo Ayah, Bunda, dan Bapak/Ibu Guru serta Sahabat Belajar hebat! 🌟 
+
+Pernahkah kalian bertanya-tanya, kemana perginya sepotong roti manis yang kita makan? Bagaimana makanan yang besar bisa diubah menjadi energi yang membuat kita kuat beraktivitas? 
+
+Yuk, ikuti petualangan seru "Roti Ajaib" menyusuri labirin organ pencernaan manusia! Melalui video pembelajaran IPAS Fase C (Kelas 5 SD) Berdasarkan Kurikulum Merdeka ini, siswa akan diajak memahami proses pencernaan makanan secara visual, interaktif, dan tentunya menyenangkan.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik dapat mengidentifikasi organ-organ yang menyusun sistem pencernaan pada manusia.
+2. Peserta didik dapat menjelaskan fungsi utama masing-masing organ pencernaan (mulut, kerongkongan, lambung, usus halus, usus besar, dan anus).
+3. Peserta didik dapat memahami proses perjalanan makanan dan perubahan bentuknya di dalam tubuh manusia.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Proyek Kelompok - *The Amazing Digestive Track*):** Ajak siswa membuat model/diorama sistem pencernaan sederhana menggunakan barang bekas (selang air, botol plastik, corong, dan cat). Setiap kelompok mempresentasikan "perjalanan makanan" menggunakan model tersebut di depan kelas.
+*   **Untuk Orang Tua (Pendampingan di Rumah - *Jurnal Menu & Perut Sehat*):** Ajak anak mencatat menu sarapan mereka dan berdiskusi bersama: *"Kira-kira makanan ini nanti dihancurkan di bagian mana ya, Nak?"* Bantu anak memahami pentingnya mengunyah makanan 32 kali dan memilih makanan berserat untuk kesehatan pencernaan.
+
+Dukung terus channel ini agar terus menghadirkan konten edukasi yang seru dan bermanfaat untuk pendidikan Indonesia. Jangan lupa untuk **LIKE, SUBSCRIBE, dan NYALAKAN LONCENG NOTIFIKASI**-nya ya! Bagikan juga video ini ke grup kelas atau sesama guru dan orang tua. 
+
+Terima kasih sudah menonton! Semangat belajar, Merdeka Belajar! 🚀
+
+#KurikulumMerdeka #IPASKelas5 #SistemPencernaanManusia #BelajarAsyik #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Roti Ajaib
+- Mengenal sistem pencernaan manusia
+- Belajar sambil bermain yang seru
+* **Cari Elemen di Canva:** `kids learning science vector, cute bread character`
+* **Ucapan:** "Halo Adik manis selamat pagi! Hari ini kita akan menjelajah sistem pencernaan manusia bersama Roti Ajaib."
+
+#### Adegan 2 (Menit `00:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Perjalanan Makanan
+- Roti masuk ke dalam tubuh
+- Mengalami proses pencernaan yang hebat
+* **Cari Elemen di Canva:** `happy boy student, cartoon bread running`
+* **Ucapan:** "Wah seru sekali Kak! Kenapa rotinya harus kita sebut Roti Ajaib ya?"
+
+#### Adegan 3 (Menit `00:15`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Organ Pencernaan Pertama
+- Mulut sebagai pintu gerbang makanan
+- Gigi menghancurkan makanan dengan lembut
+* **Cari Elemen di Canva:** `human mouth anatomy, teeth chewing cartoon`
+* **Ucapan:** "Karena Roti itu akan meluncur melalui labirin perut kita dan berubah menjadi energi untuk tubuh. Mari kita amati bersama dengan penuh rasa ingin tahu sebagai wujud pelajar Pancasila yang bernalar kritis!"
+
+#### Adegan 4 (Menit `00:31`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Peran Air Liur
+- Membantu melunakkan makanan di mulut
+- Mengubah makanan menjadi lebih halus
+* **Cari Elemen di Canva:** `saliva gland cartoon, cute saliva drop`
+* **Ucapan:** "Oh begitu! Berarti di dalam mulut roti dikunyah supaya hancur ya Kak?"
+
+#### Adegan 5 (Menit `00:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Saluran Kerongkongan
+- Penghubung mulut dan lambung
+- Otot meremas makanan ke bawah
+* **Cari Elemen di Canva:** `esophagus throat cartoon, food slide vector`
+* **Ucapan:** "Tepat sekali Adikku! Setelah dari mulut, Roti Ajaib itu menelan ludah dan masuk ke dalam kerongkongan seperti perosotan."
+
+#### Adegan 6 (Menit `00:47`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Perut atau Lambung
+- Makanan diaduk oleh asam lambung
+- Membunuh kuman penyakit pada makanan
+* **Cari Elemen di Canva:** `cute stomach organ, chemical digestion cartoon`
+* **Ucapan:** "Hihi seperti naik perosotan di taman bermain ya Kak! Ke mana lagi perjalanannya?"
+
+#### Adegan 7 (Menit `00:53`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Usus Halus
+- Tempat penyerapan sari makanan
+- Memberi energi untuk tubuh kita
+* **Cari Elemen di Canva:** `small intestine cartoon, nutrients vector`
+* **Ucapan:** "Sekarang Roti sampai di lambung dan diaduk-aduk seperti di dalam mesin cuci. Hebatnya lagi, kita harus selalu bersyukur kepada Tuhan atas tubuh sehat ini sebagai pengamalan sila pertama Pancasila!"
+
+#### Adegan 8 (Menit `01:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Usus Besar
+- Menyerap sisa air dari makanan
+- Membentuk sisa ampas yang padat
+* **Cari Elemen di Canva:** `large intestine cute, water drop vector`
+* **Ucapan:** "Jadi sari-sari makanan diserap di usus halus ya Kak untuk bikin aku kuat belajar?"
+
+#### Adegan 9 (Menit `01:14`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Proses Pembuangan
+- Sisa makanan keluar lewat anus
+- Tubuh tetap bersih dan sehat
+* **Cari Elemen di Canva:** `cute cute kids healthy, body organs vector`
+* **Ucapan:** "Pintar sekali Adik! Sisa ampas makanan yang tidak berguna akan dibuang melalui anus sebagai penutup perjalanan."
+
+#### Adegan 10 (Menit `01:24`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rangkuman Materi
+- Mulut, kerongkongan, lambung, usus
+- Jaga kesehatan pencernaan kita
+* **Cari Elemen di Canva:** `children happy graduation, success kids vector`
+* **Ucapan:** "Aku sekarang paham dan senang sekali belajar pencernaan ini! Terima kasih ya Kak."
+
+---
+
 ## Fase B (Kelas 3) - IPAS: Petualangan Menjelajah Wujud Benda: Rahasia Perubahan Wujud di Dapur Ajaib Roro
 *Kurikulum Merdeka | Dibuat: 09-12-2026 14:28 WIB | Durasi Audio: ±2.2 Menit*
 
