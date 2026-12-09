@@ -1,3 +1,40 @@
+## Kelas 2 - IPAS: Misteri Pertumbuhan Tanaman: Petualangan Menanam Biji Ajaib di Pot Jendela
+*Dibuat: 09-12-2026 13:03 WIB | Durasi: ±3.2 Menit | Narator: Guru Laki-laki + Backsound*
+
+* 🎬 **Download Video YouTube (.mp4):** [`20261209_1303_Kelas_2_IPAS_Misteri_Pertumbuhan_Tanaman_Petualangan_Me.mp4`](./video_youtube_hd/20261209_1303_Kelas_2_IPAS_Misteri_Pertumbuhan_Tanaman_Petualangan_Me.mp4)
+
+### 📋 Deskripsi YouTube & Panduan Orang Tua/Guru
+Tentu, ini draf deskripsi video YouTube yang menarik dan sesuai dengan kebutuhan Anda untuk kelas IPAS Kelas 2:
+
+***
+
+Ajak anak-anak menjelajahi keajaiban sains lewat video pembelajaran seru tentang siklus hidup tumbuhan dan cara merawatnya dengan penuh tanggung jawab. Melalui petualangan menanam biji ajaib di pot jendela, siswa akan belajar mengamati proses pertumbuhan tanaman secara langsung dari rumah atau sekolah.
+
+**Aktivitas Seru di Rumah:**
+1. **Jurnal Pertumbuhan Tanaman:** Ajak anak membuat buku catatan kecil untuk menggambar dan mengukur tinggi tanaman mereka setiap 3 hari sekali.
+2. **Eksperimen Sinar Matahari:** Minta anak memindahkan satu pot tanaman ke tempat gelap untuk melihat bagaimana perbedaan pengaruh cahaya terhadap kesehatan tumbuhan.
+
+**Hashtag:**
+#IPASKelas2 #BelajarSains #PertumbuhanTanaman #BelajarDariRumah #KurikulumMerdeka
+
+### 🎙️ Naskah Lengkap
+#### 1. Hook & Rasa Penasaran
+Halo anak-anak hebat! Siapa di sini yang pernah makan kacang hijau, tapi tahu tidak kalau biji sekecil itu bisa berubah jadi pohon tinggi dalam beberapa hari? Kemarin Bapak taruh biji di kapas basah dekat jendela, eh tiba-tiba keluar ekor kecil putih dari bijinya, padahal tidak dikasih makan nasi loh! Nah, ekor putih itu ternyata bukan ekor hewan, tapi akar kecil yang haus air! Awalnya bijinya keras dan diam saja, tapi setelah kita mandikan air tiap pagi, dia langsung bangun dari tidur panjangnya dan merangkak keluar tanah. Kira-kira kenapa ya biji yang tadinya mati bisa hidup dan tumbuh jadi hijau? Rahasia apa yang ada di balik jendela kelas kita ini? Makanya, yuk kita selidiki misteri pertumbuhan tanaman ini bareng Bapak sampai tuntas!
+
+#### 2. Konsep Dasar Mudah
+Halo anak-anak hebat! Ingat tidak biji ajaib yang kita tanam kemarin? Sekarang bijinya sudah mulai bangun dan tumbuh lho seperti saat kalian menggigit kue lapis yang berlapis-lapis dari bawah ke atas. Nah, kenapa ya batangnya bisa tegak dan tidak lemas? Itu karena setiap hari kita beri air, mirip seperti tubuh kita yang butuh minum es buah supaya segar dan tidak kehausan saat bermain. Jadi, pertumbuhan tanaman itu seperti kita memakai baju baru yang makin lama makin pas karena badan kita bertambah tinggi. Besok kita amati lagi ya daunnya yang mulai melebar, sampai jumpa!
+
+#### 3. Contoh Nyata di Sekitar
+Halo anak-anak hebat, yuk kita lihat langsung bagaimana biji kacang hijau milik Kakak mulai tumbuh di dekat jendela kelas kita. Perhatikan baik-baik ya langkah ajaib yang terjadi setiap harinya. Nah, setiap pagi kita selalu menyiramnya dengan air secukupnya agar tanahnya tetap lembab dan tidak kering. Tanaman juga sangat membutuhkan cahaya matahari pagi supaya bisa membuat makanannya sendiri. Hebatnya lagi, kita bisa merawat tanaman ini dengan mudah menggunakan barang bekas di rumah seperti botol plastik bekas. Jadi, menanam itu tidak susah dan sangat menyenangkan bukan.
+
+#### 4. Kuis Tebak Interaktif
+Halo anak-anak hebat, tibalah kita di sesi kuis seru! Coba tebak apa makanan utama biji ajaib kita supaya bisa tumbuh jadi tanaman tinggi. Tiga detik dimulai sekarang, satu, dua, tiga, apa jawabannya? Jawabannya adalah air dan tanah yang subur serta cahaya matahari! Hebat sekali bagi kalian yang menjawab benar! Mari terus amati petualangan tanaman kita dan sampai jumpa di video berikutnya ya.
+
+#### 5. Rangkuman & Aksi Seru
+Hebat sekali, hari ini kita sudah belajar bagaimana biji kecil bisa tumbuh menjadi tanaman yang cantik berkat air dan matahari. Semua ciptaan Tuhan ini tumbuh hebat karena ketelatenan kalian dalam merawatnya setiap hari. Tetaplah menjadi anak yang rajin belajar dan peduli pada alam sekitar kita ya. Nah, sekarang waktunya tantangan seru untuk kalian lakukan di rumah bersama Ayah atau Ibu tersayang. Ajaklah orang tua kalian untuk berfoto bersama tanaman jagoan yang sudah kalian tanam di pot jendela. Tunjukkan senyuman paling manis kalian sambil memegang tanaman kesayangan kalian itu ya. Jangan lupa untuk mengunggah foto keseruan kalian di kolom komentar atau ceritakan pengalaman kalian menanam biji ajaib ini. Sampai jumpa lagi di petualangan sains seru berikutnya bersama Bapak Guru di channel kesayangan kita ini. Tetap semangat belajar dan sampai jumpa anak-anak hebat semuanya.
+
+---
+
 ## Kelas 6 - Matematika: Menjelajahi Misteri Koordinat Kartesius: Peta Harta Karun di Halaman Sekolah
 *Dibuat: 08-12-2026 14:59 WIB | Durasi: ±8.8 Menit*
 
