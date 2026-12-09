@@ -26,10 +26,8 @@ def cek_judul_lama():
 
 async def buat_suara_karakter(teks, peran, out_mp3):
     if peran == "ADIK":
-        # Nada +10Hz (natural, bersih, tidak cempreng/bergetar)
         comm = edge_tts.Communicate(teks, "id-ID-ArdiNeural", rate="+3%", pitch="+10Hz")
     else:
-        # Nada asli +0Hz dengan tempo -2% agar artikulasi Kakak sangat jelas dan hangat
         comm = edge_tts.Communicate(teks, "id-ID-GadisNeural", rate="-2%", pitch="+0Hz")
     await comm.save(out_mp3)
 
@@ -56,8 +54,7 @@ def main():
 
     klip_audio_list, temp_files, panduan_storyboard = [], [], []
     waktu_berjalan = 0.0
-    # Jeda napas alami 0.45 detik antar pergantian bicara
-    jeda_hening = AudioClip(lambda t:, duration=0.45, fps=44100)
+    jeda_hening = AudioClip(lambda t: 0, duration=0.45, fps=44100)
 
     for idx, blok in enumerate(blok_list, 1):
         m_peran = re.search(r"PERAN:\s*(KAKAK|ADIK)", blok, re.I)
