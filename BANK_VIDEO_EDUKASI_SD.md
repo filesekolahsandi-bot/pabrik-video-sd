@@ -1,3 +1,107 @@
+## Fase B (Kelas 3) - Matematika: Misteri Pola Gambar Ajaib: Petualangan Menghias Kue di Toko Roti Paman Dino
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 04:03 WIB | Durasi Audio: ±2.0 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261210_0403_Fase_B_Kelas_3_Matematika_Misteri_Pola_Gambar_Ajaib_Pet.mp3`](./audio_siap_canva/20261210_0403_Fase_B_Kelas_3_Matematika_Misteri_Pola_Gambar_Ajaib_Pet.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Tentu, berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan Kurikulum Merdeka untuk video pembelajaran Matematika Fase B (Kelas 3):
+
+***
+
+**Judul Video:** Misteri Pola Gambar Ajaib: Petualangan Menghias Kue di Toko Roti Paman Dino 🎂✨
+
+**Deskripsi:**
+Halo Ayah, Bunda, dan Sahabat Pintar! 
+Selamat datang di petualangan seru matematika bersama Paman Dino di Toko Roti. Hari ini, kita akan membantu Paman Dino menyelesaikan misteri pesanan kue yang berantakan dengan memecahkan rahasia **Pola Gambar Ajaib**! Belajar matematika tidak pernah seseru ini. Yuk, tonton sampai habis dan temukan pola tersembunyinya!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa Fase B (Kelas 3 SD) diharapkan mampu:
+1. Mengidentifikasi, meniru, dan mengembangkan pola gambar membesar dan mengecil berdasarkan bentuk atau ukuran.
+2. Menyelesaikan masalah sehari-hari yang berkaitan dengan pola bilangan dan gambar secara kreatif.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas Kelas): "Pabrik Roti Kelas"**
+    Bagi siswa ke dalam beberapa kelompok. Berikan mereka kartu bergambar berbagai jenis topping kue (misal: choco chip, stroberi, keju). Minta setiap kelompok membuat rantai pola pesanan kue yang harus ditebak dan dilanjutkan oleh kelompok lain.
+*   **Untuk Orang Tua (Pendampingan di Rumah): "Detektif Pola di Dapur"**
+    Ajak anak mengamati benda-benda di rumah yang memiliki pola berulang (misal: motif keramik lantai, susunan buah di piring, atau lipatan serbet). Ajak mereka menggambar pola tersebut di buku catatan dan memprediksi bentuk selanjutnya.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan NYALAKAN LONCENG NOTIFIKASI** agar tidak ketinggalan petualangan seru matematika berikutnya! Tulis jawaban tantangan Paman Dino di kolom komentar ya! 👇
+
+#KurikulumMerdeka #MatematikaKelas3 #BelajarMatematika #PolaGambar #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Toko Roti Paman Dino
+- Toko roti yang harum
+- Kue ulang tahun cantik
+* **Cari Elemen di Canva:** `bakery shop children, birthday cake vector`
+* **Ucapan:** "Halo Adik manis selamat datang di Toko Roti Paman Dino yang wangi dan lezat ini. Lihatlah kue-kue ulang tahun itu tersusun rapi dengan hiasan buah-buahan yang sangat cantik."
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Misteri Pola Gambar
+- Hiasan kue berulang
+- Belajar matematika seru
+* **Cari Elemen di Canva:** `cute boy wondering, colorful cookies flat`
+* **Ucapan:** "Wah Kakak, hiasan kue itu tampak berulang secara teratur dan sangat menarik perhatianku. Apakah hiasan kue itu menggunakan pola gambar yang sedang kita pelajari di sekolah?"
+
+#### Adegan 3 (Menit `00:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mengamati Pola Gambar
+- Urutan hiasan teratur
+- Menemukan aturan pola
+* **Cari Elemen di Canva:** `smiling mentor, bakery cookies vector`
+* **Ucapan:** "Benar sekali Adik hebat, itu adalah pola gambar yang membentuk suatu urutan teratur. Ayo kita amati hiasan pada kue pertama bersama-sama agar kita bisa menemukan rahasianya."
+
+#### Adegan 4 (Menit `00:38`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Susunan Bentuk Kue
+- Strowberi dan kue kering
+- Berulang secara teratur
+* **Cari Elemen di Canva:** `strawberry cute vector, cookie sweet vector`
+* **Ucapan:** "Hiasan kue pertama ada strowberi lalu kue kering, lalu strowberi lagi dan kue kering lagi. Urutan bentuk itu selalu berulang terus secara bergantian tanpa ada yang terlewat."
+
+#### Adegan 5 (Menit `00:49`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Berfikir Kritis
+- Teliti amati bentuk
+- Tebak hiasan selanjutnya
+* **Cari Elemen di Canva:** `thinking child vector, question mark cute`
+* **Ucapan:** "Pintar sekali Adik, sikap teliti dan kritis itu sangat hebat dalam mengamati perbedaan bentuk. Sekarang coba tebak hiasan apa yang selanjutnya harus ditaruh di atas kue ini?"
+
+#### Adegan 6 (Menit `01:03`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Menemukan Jawabannya
+- Pasangan bentuk teratur
+- Kue kering cokelat lezat
+* **Cari Elemen di Canva:** `chocolate cookie vector, happy child pointing`
+* **Ucapan:** "Setelah strowberi pasti ada kue kering lagi kan Kak karena bentuknya berpasangan? Aku yakin jawabannya adalah kue kering cokelat yang lezat itu!"
+
+#### Adegan 7 (Menit `01:11`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong Ceria
+- Kerja sama merias kue
+- Saling membantu belajar
+* **Cari Elemen di Canva:** `teamwork kids vector, baker chef cute`
+* **Ucapan:** "Tepat sekali tebakanmu, Adik kreatif karena bisa menyelesaikannya dengan cepat. Paman Dino pasti sangat senang melihat hasil kerja sama kita dalam merias kue ini."
+
+#### Adegan 8 (Menit `01:24`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Matematika Itu Seru
+- Belajar tidak membosankan
+- Membuat variasi baru
+* **Cari Elemen di Canva:** `happy children learning, pastry chef kids`
+* **Ucapan:** "Wah belajar matematika pola gambar ini ternyata sangat seru dan tidak membosankan ya Kak. Aku jadi ingin membuat pola hiasan kue sendiri yang lebih banyak variasinya."
+
+#### Adegan 9 (Menit `01:34`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kreativitas Tanpa Batas
+- Susun cokelat dan permen
+- Tunjukkan pada Paman Dino
+* **Cari Elemen di Canva:** `candy colorful vector, chocolate sweet flat`
+* **Ucapan:** "Tentu saja boleh, mari kita susun pola gambar menggunakan cokelat dan permen warna-warni. Kita tunjukkan hasil kreativitas tanpa batas ini kepada Paman Dino."
+
+#### Adegan 10 (Menit `01:47`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Petualangan Selesai
+- Pola kue sangat indah
+- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `goodbye children vector, sweet bakery store`
+* **Ucapan:** "Hore, pola gambar kue kita sudah jadi dan sangat indah dipandang mata. Sampai jumpa di petualangan matematika seru berikutnya ya teman-teman semua!"
+
+---
+
 ## Fase C (Kelas 5) - IPAS: Menjelajah Ekosistem Laut: Misi Penyelamatan Terumbu Karang dari Ancaman Sampah Plastik
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 00:24 WIB | Durasi Audio: ±1.3 Menit*
 
