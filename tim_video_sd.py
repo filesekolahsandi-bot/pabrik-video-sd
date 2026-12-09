@@ -2,7 +2,7 @@ import os, re, time, asyncio
 from datetime import datetime, timezone, timedelta
 from google import genai
 import edge_tts
-from moviepy import AudioFileClip, concatenate_audioclips
+from moviepy import AudioFileClip, AudioClip, concatenate_audioclips
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 FILE_ARSIP = "BANK_VIDEO_EDUKASI_SD.md"
@@ -26,9 +26,11 @@ def cek_judul_lama():
 
 async def buat_suara_karakter(teks, peran, out_mp3):
     if peran == "ADIK":
-        comm = edge_tts.Communicate(teks, "id-ID-ArdiNeural", rate="+5%", pitch="+26Hz")
+        # Nada +10Hz (natural, bersih, tidak cempreng/bergetar)
+        comm = edge_tts.Communicate(teks, "id-ID-ArdiNeural", rate="+3%", pitch="+10Hz")
     else:
-        comm = edge_tts.Communicate(teks, "id-ID-GadisNeural", rate="+0%", pitch="+3Hz")
+        # Nada asli +0Hz dengan tempo -2% agar artikulasi Kakak sangat jelas dan hangat
+        comm = edge_tts.Communicate(teks, "id-ID-GadisNeural", rate="-2%", pitch="+0Hz")
     await comm.save(out_mp3)
 
 def main():
@@ -39,11 +41,12 @@ def main():
 
     p_naskah = f"""Buat naskah video animasi edukasi SD sesuai Kurikulum Merdeka (gaya dialog interaktif Kakak pembimbing dan Adik siswa SD yang ceria & penasaran, mirip gaya Geniora) untuk [{kelas_mapel}] topik "{judul_video}".
     Sisipkan penguatan Profil Pelajar Pancasila secara alami di dalam cerita.
-    Buat tepat **12 adegan berurutan** (total 550-650 kata, durasi ±4-5 menit) mulai dari pertanyaan pemantik, penjelasan konsep konkret, contoh nyata, kuis interaktif, hingga refleksi/kesimpulan.
+    Aturan intonasi suara: Tulis kalimat percakapan sehari-hari yang pendek, mengalir alami, dan gunakan tanda baca (koma, tanda tanya, tanda seru) secara tepat agar terdengar ekspresif saat dibacakan.
+    Buat tepat **12 adegan berurutan** (total 550-650 kata, durasi ±4-5 menit).
     Balas HANYA dengan format persis ini untuk 12 adegan:
     ===ADEGAN===
     PERAN: KAKAK atau ADIK
-    DIALOG: (2-3 kalimat percakapan ceria, bahasa sederhana anak SD, tanpa simbol bintang/pagar/kurung)
+    DIALOG: (2-3 kalimat percakapan ceria, natural, tanpa simbol bintang/pagar/kurung)
     KOTAK_BIRU: (Judul kotak & 2 poin singkat untuk ditempel di Canva)
     KATA_KUNCI_CANVA: (2-3 kata kunci bahasa Inggris untuk mencari elemen vektor flat di Canva, misal: digestive system flat vector)
     ===ADEGAN==="""
@@ -53,6 +56,8 @@ def main():
 
     klip_audio_list, temp_files, panduan_storyboard = [], [], []
     waktu_berjalan = 0.0
+    # Jeda napas alami 0.45 detik antar pergantian bicara
+    jeda_hening = AudioClip(lambda t:, duration=0.45, fps=44100)
 
     for idx, blok in enumerate(blok_list, 1):
         m_peran = re.search(r"PERAN:\s*(KAKAK|ADIK)", blok, re.I)
@@ -70,8 +75,9 @@ def main():
         ac = AudioFileClip(mp3)
         
         menit_mulai = f"{int(waktu_berjalan // 60):02d}:{int(waktu_berjalan % 60):02d}"
-        waktu_berjalan += ac.duration
+        waktu_berjalan += ac.duration + 0.45
         klip_audio_list.append(ac)
+        klip_audio_list.append(jeda_hening)
         temp_files.append(mp3)
 
         panduan_storyboard.append(
@@ -93,7 +99,8 @@ def main():
 
     audio_final.write_audiofile(out_mp3, logger=None)
     audio_final.close()
-    for c in klip_audio_list: c.close()
+    for c in klip_audio_list:
+        if c is not jeda_hening: c.close()
     for f in temp_files:
         if os.path.exists(f): os.remove(f)
 
@@ -106,7 +113,7 @@ def main():
     )
     lama = open(FILE_ARSIP, "r", encoding="utf-8").read() if os.path.exists(FILE_ARSIP) else ""
     with open(FILE_ARSIP, "w", encoding="utf-8") as f: f.write(baru + lama)
-    print(f"SUKSES! Audio MP3 Kurikulum Merdeka siap: {out_mp3}")
+    print(f"SUKSES! Audio MP3 natural siap: {out_mp3}")
 
 if __name__ == "__main__":
     main()
