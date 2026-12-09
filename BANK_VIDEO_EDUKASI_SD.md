@@ -1,3 +1,88 @@
+## Fase A (Kelas 2) - Bahasa Indonesia: Petualangan Kata Ajaib: Menjelajah Pulau Kosakata Baru di Peta Cerita Nenek
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 09-12-2026 16:50 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261209_1650_Fase_A_Kelas_2_Bahasa_Indonesia_Petualangan_Kata_Ajaib_.mp3`](./audio_siap_canva/20261209_1650_Fase_A_Kelas_2_Bahasa_Indonesia_Petualangan_Kata_Ajaib_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube untuk video pembelajaran Bahasa Indonesia Kelas 2 (Fase A) Kurikulum Merdeka yang menarik dan informatif:
+
+***
+
+**Judul Video:** Petualangan Kata Ajaib: Menjelajah Pulau Kosakata Baru di Peta Cerita Nenek | Bahasa Indonesia Kelas 2 SD
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Sahabat Pintar! Selamat datang di petualangan seru Bahasa Indonesia Fase A (Kelas 2 SD) Kurikulum Merdeka. 
+
+Di video ini, kita akan berlayar ke "Pulau Kosakata Baru" bersama Peta Cerita Nenek! Anak-anak akan diajak menemukan kata-kata baru yang ajaib, memahami artinya dalam konteks kalimat, dan belajar menggunakannya dalam percakapan sehari-hari dengan cara yang menyenangkan. 
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa diharapkan mampu:
+1. Mengenal dan menemukan kosakata baru dari sebuah cerita.
+2. Memahami arti kata baru berdasarkan konteks kalimat.
+3. Menggunakan kosakata baru dalam kalimat sederhana secara lisan maupun tulisan.
+
+💡 **2 Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Di Sekolah):** *Pohon Kosakata Ajaib*. Ajak siswa membuat pohon dari karton di dinding kelas. Setiap kali menemukan kata baru dari cerita, tulis kata tersebut pada selembar daun kertas dan tempelkan di pohon lengkap dengan artinya.
+*   **Untuk Orang Tua (Di Rumah):** *Berburu Kata di Rumah*. Saat membaca buku cerita bersama sebelum tidur, ajak anak mencari 1-2 "Kata Ajaib" (kata baru yang belum mereka tahu), lalu tantang anak untuk membuat kalimat sendiri menggunakan kata tersebut esok harinya.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Tulis di kolom komentar, kata ajaib apa yang baru saja anak-anak temukan hari ini? 
+
+#KurikulumMerdeka #BahasaIndonesiaKelas2 #BelajarAsyik #KosakataBaru #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Kata Ajaib - Menemukan kosakata baru yang seru - Menjelajah pulau cerita bersama Kakak
+* **Cari Elemen di Canva:** `map treasure chest kids flat vector`
+* **Ucapan:** "Halo Adik manis! Selamat datang di peta ajaib Nenek kita tercinta. Hari ini kita akan berpetualang mencari harta karun kata baru di pulau cerita."
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Harta Karun Kata - Kumpulan kosakata baru yang hebat - Belajar arti kata dengan gembira
+* **Cari Elemen di Canva:** `cute boy wondering flat vector`
+* **Ucapan:** "Wah, petualangan yang sangat seru sekali, Kakak! Apa saja ya harta karun kata baru yang akan kita temukan di pulau ini?"
+
+#### Adegan 3 (Menit `00:22`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Kata Riang - Merasa senang dan gembira - Membuat hati menjadi ceria
+* **Cari Elemen di Canva:** `happy child tree flat vector`
+* **Ucapan:** "Lihat petunjuk pertama di pohon besar itu, Adik! Ada kata riang yang artinya hati kita sedang merasa sangat senang dan gembira."
+
+#### Adegan 4 (Menit `00:32`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Contoh Kata Riang - Bermain bersama teman sekolah - Suasana hati yang sangat bahagia
+* **Cari Elemen di Canva:** `children playing park flat vector`
+* **Ucapan:** "Oh begitu ya, Kak! Jadi kalau aku sedang bermain bersama teman-teman, berarti hatiku sedang riang gembira, kan?"
+
+#### Adegan 5 (Menit `00:41`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong - Kerja sama membuat pekerjaan ringan - Sila ketiga Pancasila kita
+* **Cari Elemen di Canva:** `kids teamwork cleaning flat vector`
+* **Ucapan:** "Tepat sekali, Adik pintar! Itulah hebatnya bergotong royong bersama teman, membuat semua pekerjaan terasa ringan dan menyenangkan."
+
+#### Adegan 6 (Menit `00:52`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong di Rumah - Membantu orang tua setiap hari - Wujud anak yang berbakti
+* **Cari Elemen di Canva:** `helping parents home vector`
+* **Ucapan:** "Aku juga suka membantu Nenek merapikan meja makan, Kak! Apakah itu juga termasuk bergotong royong di rumah?"
+
+#### Adegan 7 (Menit `01:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Sikap Peduli Sesama - Suka menolong anggota keluarga - Cerminan Pelajar Pancasila
+* **Cari Elemen di Canva:** `kind children helping flat vector`
+* **Ucapan:** "Pintar sekali Adikku! Sikap suka menolong itu menunjukkan bahwa kita memiliki sifat mandiri dan peduli kepada sesama manusia."
+
+#### Adegan 8 (Menit `01:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Peti Harta Karun - Membuka petunjuk kata berikutnya - Menemukan kosakata baru lagi
+* **Cari Elemen di Canva:** `open chest magical light vector`
+* **Ucapan:** "Sekarang kita buka petunjuk kedua dari Nenek, Kak! Kata ajaib apa lagi yang tersembunyi di dalam peti harta karun ini?"
+
+#### Adegan 9 (Menit `01:19`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Kata Takjub - Kagum melihat keindahan alam - Mensyukuri ciptaan Tuhan Esa
+* **Cari Elemen di Canva:** `kids looking nature vector`
+* **Ucapan:** "Kata ajaib kedua adalah takjub, yang artinya merasa kagum dan heran melihat keindahan ciptaan Tuhan Yang Maha Esa di alam."
+
+#### Adegan 10 (Menit `01:29`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Selesai Berpetualang - Mengenal banyak kata baru - Belajar bahasa Indonesia seru
+* **Cari Elemen di Canva:** `happy kids graduation vector`
+* **Ucapan:** "Aku merasa takjub melihat kupu-kupu terbang tinggi di taman bunga! Terima kasih ya, Kak, belajar kosakata baru bersama Kakak sangat menyenangkan."
+
+---
+
 ## Fase C (Kelas 5) - IPAS: Menjelajah Sistem Pencernaan Manusia: Perjalanan Seru Roti Ajaib di Labirin Perut
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 09-12-2026 14:47 WIB | Durasi Audio: ±1.5 Menit*
 
