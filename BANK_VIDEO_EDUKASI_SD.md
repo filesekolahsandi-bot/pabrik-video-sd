@@ -1,3 +1,122 @@
+## Fase B (Kelas 3) - IPAS: Petualangan Menjelajah Wujud Benda: Rahasia Perubahan Wujud di Dapur Ajaib Roro
+*Kurikulum Merdeka | Dibuat: 09-12-2026 14:28 WIB | Durasi Audio: ±2.2 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261209_1428_Fase_B_Kelas_3_IPAS_Petualangan_Menjelajah_Wujud_Benda_.mp3`](./audio_siap_canva/20261209_1428_Fase_B_Kelas_3_IPAS_Petualangan_Menjelajah_Wujud_Benda_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, informatif, dan sesuai dengan format Kurikulum Merdeka untuk video pembelajaran IPAS Fase B (Kelas 3):
+
+***
+
+**Judul Video:** 
+Petualangan Menjelajah Wujud Benda: Rahasia Perubahan Wujud di Dapur Ajaib Roro | IPAS Kelas 3 SD Fase B
+
+**Deskripsi:**
+Halo Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel pembelajaran interaktif. 
+
+Bersama Roro dalam "Petualangan Menjelajah Wujud Benda", siswa kelas 3 SD akan diajak masuk ke dalam Dapur Ajaib untuk menyelidiki berbagai wujud benda (padat, cair, gas) dan bagaimana benda-benda tersebut bisa berubah wujud dalam kehidupan sehari-hari. Belajar sains jadi terasa seperti petualangan yang seru dan mengasyikkan!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, peserta didik diharapkan dapat:
+1. Mengidentifikasi karakteristik dan perbedaan wujud benda (padat, cair, dan gas).
+2. Menjelaskan proses perubahan wujud benda (mencair, membeku, menguap, mengembun, menyublim).
+3. Mengaitkan konsep perubahan wujud benda dengan fenomena sederhana di lingkungan sekitar (khususnya dapur).
+
+🛠️ **Ide Aktivitas Proyek / Pendampingan untuk Guru & Orang Tua:**
+1. **"Eksperimen Cilik Es Krim Goyang" (Pencairan & Pembekuan):** Ajak anak membuat es krim sederhana menggunakan kantong ziplock, es batu, garam, dan susu cair. Sambil mengocok kantong, diskusikan mengapa es batu mencair dan susu cair berubah menjadi es krim yang padat.
+2. **"Detektif Embun di Pagi Hari" (Penguapan & Pengembunan):** Minta anak mengamati tutup panci saat orang tua sedang merebus air. Diskusikan ke mana uap air pergi dan mengapa ada tetesan air di bagian bawah tutup panci saat diangkat.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video petualangan seru berikutnya! Tuliskan pertanyaan atau pengalaman belajarmu di kolom komentar ya!
+
+#KurikulumMerdeka #IPASKelas3 #FaseB #BelajarSains #WujudBenda
+
+### 🎬 Panduan Merakit Animasi di Canva (12 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Dapur Ajaib Roro
+- Mengenal wujud benda
+- Rahasia perubahan wujud
+* **Cari Elemen di Canva:** `kitchen interior flat vector`
+* **Ucapan:** "Halo teman-teman! Wah, Roro lagi bingung nih di dapur ajaibnya. Kira-kira ada rahasia apa ya di balik benda-benda yang ada di sini?"
+
+#### Adegan 2 (Menit `00:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Es Batu Mencair
+- Benda padat ke cair
+- Namanya peristiwa mencair
+* **Cari Elemen di Canva:** `melting ice cube flat vector`
+* **Ucapan:** "Kakak! Lihat deh, es batunya Roro kok malah jadi air biasa di atas piring? Padahal tadinya kan keras banget!"
+
+#### Adegan 3 (Menit `00:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Mencair
+- Padat berubah jadi cair
+- Butuh energi panas
+* **Cari Elemen di Canva:** `melting ice cream flat vector`
+* **Ucapan:** "Betul sekali, Adik! Itu namanya peristiwa mencair, yaitu perubahan wujud dari padat menjadi cair karena panas. Hebat ya kamu sudah kritis mengamati sekitar!"
+
+#### Adegan 4 (Menit `00:36`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Air Jadi Es
+- Cair berubah jadi padat
+- Namanya peristiwa membeku
+* **Cari Elemen di Canva:** `ice lolly flat vector`
+* **Ucapan:** "Oh begitu, Kak! Terus kalau air teh manis yang panas itu dimasukin ke dalam freezer kulkas, nanti berubah jadi es batu lagi dong?"
+
+#### Adegan 5 (Menit `00:45`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Membeku
+- Cair berubah jadi padat
+- Melepaskan panas
+* **Cari Elemen di Canva:** `refrigerator flat vector`
+* **Ucapan:** "Tepat banget! Itu namanya membeku, kebalikan dari mencair. Nah, sifat mandiri anak hebat terlihat saat kita bisa merapikan kembali es batu ke dalam cetakannya, ya!"
+
+#### Adegan 6 (Menit `01:00`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Uap Air Panas
+- Air berubah jadi gas
+- Namanya peristiwa menguap
+* **Cari Elemen di Canva:** `boiling water kettle flat vector`
+* **Ucapan:** "Wih, seru banget! Eh Kak, lihat teko air di kompor itu deh! Kok ada uap putih yang terbang ke atas pas airnya mendidih?"
+
+#### Adegan 7 (Menit `01:10`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Menguap
+- Cair berubah jadi gas
+- Terkena panas api
+* **Cari Elemen di Canva:** `steam vapor flat vector`
+* **Ucapan:** "Nah, itu namanya menguap, Adik manis. Air yang cair berubah menjadi gas atau uap air karena terkena suhu panas dari kompor."
+
+#### Adegan 8 (Menit `01:22`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Bintik Air di Tutup
+- Gas berubah jadi cair
+- Namanya peristiwa mengembun
+* **Cari Elemen di Canva:** `water droplets flat vector`
+* **Ucapan:** "Kalau tutup pancinya dibuka, terus ada bintik-bintik air di bagian bawahnya, itu juga termasuk perubahan wujud bukan, Kak?"
+
+#### Adegan 9 (Menit `01:30`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Mengembun
+- Gas berubah jadi cair
+- Terkena udara dingin
+* **Cari Elemen di Canva:** `condensation glass flat vector`
+* **Ucapan:** "Pintar sekali! Itu namanya mengembun, yaitu gas yang berubah kembali menjadi titik-titik air saat bersentuhan dengan suhu yang lebih dingin."
+
+#### Adegan 10 (Menit `01:42`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Ragam Wujud Benda
+- Padat, cair, dan gas
+- Selalu bisa berubah wujud
+* **Cari Elemen di Canva:** `curious kid flat vector`
+* **Ucapan:** "Wah, banyak banget ya rahasia wujud benda di dapur Roro ini! Aku jadi makin penasaran sama benda-benda lainnya, Kak."
+
+#### Adegan 11 (Menit `01:50`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong di Dapur
+- Bekerja sama merapikan
+- Belajar sains itu seru
+* **Cari Elemen di Canva:** `kids cleaning kitchen flat vector`
+* **Ucapan:** "Gotong royong dan rasa ingin tahu yang tinggi bikin kita cepat paham ya. Yuk, kita bantu Roro merapikan dapur sambil terus belajar sains dengan ceria!"
+
+#### Adegan 12 (Menit `02:03`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa
+- Petualangan IPAS selesai
+- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `kids waving goodbye flat vector`
+* **Ucapan:** "Siap, Kak! Sampai jumpa di petualangan sains seru berikutnya ya, teman-teman semua! Tetap semangat belajar dan tetap ceria!"
+
+---
+
 ## Fase B (Kelas 4) - Pendidikan Pancasila: Menjelajah Keberagaman Budaya Nusantara: Misi Menyatukan Puzzle Rumah Adat yang Hilang
 *Kurikulum Merdeka | Dibuat: 09-12-2026 14:13 WIB | Durasi Audio: ±2.3 Menit*
 
