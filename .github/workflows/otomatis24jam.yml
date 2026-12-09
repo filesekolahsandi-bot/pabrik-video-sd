@@ -20,19 +20,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Pasang alat AI, Suara Manusia (Edge-TTS), dan Render Video
-        run: pip install google-genai edge-tts moviepy Pillow
+      - name: Pasang alat AI & Suara Dialog
+        run: pip install google-genai edge-tts moviepy
 
-      - name: Jalankan Tim AI & Render Video YouTube (5-10 Menit)
+      - name: Jalankan Tim AI Kurikulum Merdeka
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python tim_video_sd.py
 
-      - name: Simpan Video YouTube HD dan Arsip ke GitHub
+      - name: Simpan Audio MP3 dan Storyboard ke GitHub
         run: |
           git config --local user.email "bot@github.com"
           git config --local user.name "Tim AI Video SD"
-          git add BANK_VIDEO_EDUKASI_SD.md video_youtube_hd/
-          git commit -m "Tambah video baru YouTube HD"
+          git add BANK_VIDEO_EDUKASI_SD.md audio_siap_canva/
+          git commit -m "Tambah paket audio MP3 Kurikulum Merdeka otomatis"
           git pull --rebase origin main
           git push origin main
