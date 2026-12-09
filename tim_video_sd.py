@@ -1,6 +1,7 @@
-import os, re, time, asyncio
+import os, re, time, wave, asyncio
 from datetime import datetime, timezone, timedelta
 from google import genai
+from google.genai import types
 import edge_tts
 from moviepy import AudioFileClip, AudioClip, concatenate_audioclips
 
@@ -15,7 +16,7 @@ def tanya_gemini(prompt):
         try:
             return client.models.generate_content(model=models[i % 3], contents=prompt).text.strip()
         except Exception as e:
-            print(f"Retry {i+1}: {e}")
+            print(f"Retry teks {i+1}: {e}")
             time.sleep(8)
     raise RuntimeError("Server AI sibuk.")
 
@@ -24,39 +25,86 @@ def cek_judul_lama():
     with open(FILE_ARSIP, "r", encoding="utf-8") as f:
         return ", ".join([l.strip() for l in f if l.startswith("## ")][-25:])
 
-async def buat_suara_karakter(teks, peran, out_mp3):
+def simpan_pcm_ke_wav(pcm_bytes, out_wav, sample_rate=24000):
+    with wave.open(out_wav, "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sample_rate)
+        wf.writeframes(pcm_bytes)
+
+async def suara_cadangan_edge(teks, peran, out_file):
     if peran == "ADIK":
         comm = edge_tts.Communicate(teks, "id-ID-ArdiNeural", rate="+3%", pitch="+10Hz")
     else:
         comm = edge_tts.Communicate(teks, "id-ID-GadisNeural", rate="-2%", pitch="+0Hz")
-    await comm.save(out_mp3)
+    await comm.save(out_file)
+
+def buat_suara_gemini_ekspresif(teks, peran, out_wav):
+    # Aoede (hangat & ramah untuk Kakak), Puck (ceria & lincah untuk Adik)
+    nama_suara = "Puck" if peran == "ADIK" else "Aoede"
+    arahan_gaya = (
+        "Bacakan dialog ini dalam Bahasa Indonesia dengan suara anak SD yang ceria, penuh rasa ingin tahu, dan ekspresif: "
+        if peran == "ADIK" else
+        "Bacakan dialog ini dalam Bahasa Indonesia dengan suara kakak pembimbing yang hangat, ramah, jelas, dan menyenangkan untuk anak SD: "
+    )
+    
+    model_audio = ["gemini-2.5-flash-preview-tts", "gemini-2.5-flash"]
+    for m in model_audio:
+        try:
+            response = client.models.generate_content(
+                model=m,
+                contents=f"{arahan_gaya}\n\"{teks}\"",
+                config=types.GenerateContentConfig(
+                    response_modalities=["AUDIO"],
+                    speech_config=types.SpeechConfig(
+                        voice_config=types.VoiceConfig(
+                            prebuilt_voice_config=types.PrebuiltVoiceConfig(
+                                voice_name=nama_suara
+                            )
+                        )
+                    )
+                )
+            )
+            for part in response.candidates[0].content.parts:
+                if part.inline_data and part.inline_data.data:
+                    simpan_pcm_ke_wav(part.inline_data.data, out_wav)
+                    return True
+        except Exception as e:
+            print(f"Info Gemini Audio ({m}): {e}")
+            time.sleep(3)
+
+    # Jika server Gemini Audio sedang penuh/kuota habis, otomatis pakai cadangan agar tidak error
+    print(f"Menggunakan suara cadangan untuk adegan ini...")
+    asyncio.run(suara_cadangan_edge(teks, peran, out_wav))
+    return False
 
 def main():
     os.makedirs(FOLDER_AUDIO, exist_ok=True)
     h1 = tanya_gemini(f"Pakar Kurikulum Merdeka SD Indonesia. Pilih 1 Fase & Kelas (Fase A Kelas 1-2, Fase B Kelas 3-4, atau Fase C Kelas 5-6), 1 mapel Kurikulum Merdeka (IPAS, Matematika, Bahasa Indonesia, atau Pendidikan Pancasila), dan 1 topik Capaian Pembelajaran (CP) yang menarik untuk video animasi 4-6 menit. Hindari: [{cek_judul_lama()}]. Balas HANYA format: Fase X (Kelas Y) - Mapel | Judul Video")
     kelas_mapel, judul_video = [x.strip() for x in h1.split("|", 1)]
-    print(f"Membuat paket Kurikulum Merdeka: {kelas_mapel} - {judul_video}")
+    print(f"Membuat paket Gemini Audio Kurikulum Merdeka: {kelas_mapel} - {judul_video}")
 
     p_naskah = f"""Buat naskah video animasi edukasi SD sesuai Kurikulum Merdeka (gaya dialog interaktif Kakak pembimbing dan Adik siswa SD yang ceria & penasaran, mirip gaya Geniora) untuk [{kelas_mapel}] topik "{judul_video}".
     Sisipkan penguatan Profil Pelajar Pancasila secara alami di dalam cerita.
-    Aturan intonasi suara: Tulis kalimat percakapan sehari-hari yang pendek, mengalir alami, dan gunakan tanda baca (koma, tanda tanya, tanda seru) secara tepat agar terdengar ekspresif saat dibacakan.
-    Buat tepat **12 adegan berurutan** (total 550-650 kata, durasi ±4-5 menit).
-    Balas HANYA dengan format persis ini untuk 12 adegan:
+    Aturan penulisan: Gunakan kata-kata bahasa Indonesia yang baku dan mudah dieja (hindari singkatan aneh), kalimat pendek, dan tanda baca ekspresif (?, !, ...).
+    Buat tepat **10 adegan berurutan** (total 450-550 kata, durasi ±3.5-4.5 menit).
+    Balas HANYA dengan format persis ini untuk 10 adegan:
     ===ADEGAN===
     PERAN: KAKAK atau ADIK
     DIALOG: (2-3 kalimat percakapan ceria, natural, tanpa simbol bintang/pagar/kurung)
     KOTAK_BIRU: (Judul kotak & 2 poin singkat untuk ditempel di Canva)
-    KATA_KUNCI_CANVA: (2-3 kata kunci bahasa Inggris untuk mencari elemen vektor flat di Canva, misal: digestive system flat vector)
+    KATA_KUNCI_CANVA: (2-3 kata kunci bahasa Inggris untuk mencari elemen vektor flat di Canva)
     ===ADEGAN==="""
 
     respon = tanya_gemini(p_naskah)
-    blok_list = [b.strip() for b in respon.split("===ADEGAN===") if "DIALOG:" in b][:12]
+    blok_list = [b.strip() for b in respon.split("===ADEGAN===") if "DIALOG:" in b][:10]
 
     klip_audio_list, temp_files, panduan_storyboard = [], [], []
     waktu_berjalan = 0.0
-    jeda_hening = AudioClip(lambda t: 0, duration=0.45, fps=44100)
+    jeda_hening = AudioClip(lambda t: 0, duration=0.45, fps=24000)
 
     for idx, blok in enumerate(blok_list, 1):
+        print(f"Merekam suara Gemini Audio Adegan {idx}/{len(blok_list)}...")
         m_peran = re.search(r"PERAN:\s*(KAKAK|ADIK)", blok, re.I)
         m_dial = re.search(r"DIALOG:(.*?)(?=KOTAK_BIRU:|$)", blok, re.S)
         m_kotak = re.search(r"KOTAK_BIRU:(.*?)(?=KATA_KUNCI_CANVA:|$)", blok, re.S)
@@ -67,15 +115,16 @@ def main():
         kotak = m_kotak.group(1).strip() if m_kotak else judul_video
         kw = m_kw.group(1).strip() if m_kw else "flat vector kids learning"
 
-        mp3 = f"part_{idx}.mp3"
-        asyncio.run(buat_suara_karakter(dialog, peran, mp3))
-        ac = AudioFileClip(mp3)
+        wav_file = f"part_{idx}.wav"
+        buat_suara_gemini_ekspresif(dialog, peran, wav_file)
+        ac = AudioFileClip(wav_file)
         
         menit_mulai = f"{int(waktu_berjalan // 60):02d}:{int(waktu_berjalan % 60):02d}"
         waktu_berjalan += ac.duration + 0.45
         klip_audio_list.append(ac)
         klip_audio_list.append(jeda_hening)
-        temp_files.append(mp3)
+        temp_files.append(wav_file)
+        time.sleep(2) # Jeda sopan antar permintaan API
 
         panduan_storyboard.append(
             f"#### Adegan {idx} (Menit `{menit_mulai}`) — Suara: **{peran}**\n"
@@ -103,14 +152,14 @@ def main():
 
     baru = (
         f"## {kelas_mapel}: {judul_video}\n"
-        f"*Kurikulum Merdeka | Dibuat: {now.strftime('%d-%m-%Y %H:%M WIB')} | Durasi Audio: ±{dur_menit} Menit*\n\n"
+        f"*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: {now.strftime('%d-%m-%Y %H:%M WIB')} | Durasi Audio: ±{dur_menit} Menit*\n\n"
         f"* 🎧 **Download Audio Dialog (.mp3):** [`{mp3_name}`](./{FOLDER_AUDIO}/{mp3_name})\n\n"
         f"### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua\n{desk_yt}\n\n"
-        f"### 🎬 Panduan Merakit Animasi di Canva (12 Adegan)\n" + "\n".join(panduan_storyboard) + "\n---\n\n"
+        f"### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)\n" + "\n".join(panduan_storyboard) + "\n---\n\n"
     )
     lama = open(FILE_ARSIP, "r", encoding="utf-8").read() if os.path.exists(FILE_ARSIP) else ""
     with open(FILE_ARSIP, "w", encoding="utf-8") as f: f.write(baru + lama)
-    print(f"SUKSES! Audio MP3 natural siap: {out_mp3}")
+    print(f"SUKSES! Audio Gemini ekspresif siap: {out_mp3}")
 
 if __name__ == "__main__":
     main()
