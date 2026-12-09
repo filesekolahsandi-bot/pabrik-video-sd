@@ -1,3 +1,109 @@
+## Fase C (Kelas 5) - IPAS: Menjelajah Ekosistem Laut: Misi Penyelamatan Terumbu Karang dari Ancaman Sampah Plastik
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 00:24 WIB | Durasi Audio: ±1.3 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261210_0024_Fase_C_Kelas_5_IPAS_Menjelajah_Ekosistem_Laut_Misi_Peny.mp3`](./audio_siap_canva/20261210_0024_Fase_C_Kelas_5_IPAS_Menjelajah_Ekosistem_Laut_Misi_Peny.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, informatif, dan sesuai untuk kebutuhan Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Menjelajah Ekosistem Laut: Misi Penyelamatan Terumbu Karang dari Ancaman Sampah Plastik | IPAS Fase C Kelas 5
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru serta Sahabat Belajar! 🌊🐠
+
+Selamat datang di video pembelajaran IPAS Fase C (Kelas 5) Kurikulum Merdeka. Kali ini, kita akan melakukan penyelaman seru ke dalam ekosistem laut untuk mengenal keindahan dan fungsi penting terumbu karang. Namun, ada misi penting yang harus kita selesaikan: bagaimana cara menyelamatkan rumah para ikan ini dari ancaman sampah plastik?
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik mampu mengidentifikasi komponen biotik dan abiotik dalam ekosistem laut serta peran terumbu karang di dalamnya.
+2. Peserta didik mampu menganalisis dampak negatif sampah plastik terhadap kelestarian terumbu karang dan biota laut.
+3. Peserta didik dapat merumuskan solusi atau aksi nyata dalam mengurangi penggunaan sampah plastik sehari-hari.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Proyek Kolaboratif - *Project-Based Learning*):** 
+    *   **"Aksi Miniatur Laut & Daur Ulang"**: Ajak siswa membuat diorama (maket) ekosistem terumbu karang menggunakan kardus bekas, lalu simulasikan dampak sampah plastik (menggunakan botol/plastik bekas) terhadap terumbu karang buatan tersebut. Diskusikan bersama solusi daur ulang untuk mengatasinya.
+*   **Untuk Orang Tua (Pendampingan di Rumah):**
+    *   **"Detektif Plastik Rumah Tangga"**: Ajak anak melakukan audit sampah plastik di rumah selama akhir pekan. Bersama anak, buat komitmen keluarga untuk mengganti minimal satu produk plastik sekali pakai (misal: kantong belanja atau botol air) dengan alternatif yang ramah lingkungan.
+
+Jangan lupa untuk **Like, Comment, Subscribe,** dan share video ini agar semakin banyak anak Indonesia yang peduli pada kelestarian laut kita! 🐋💙
+
+#KurikulumMerdeka #IPASKelas5 #FaseC #PenyelamatanTerumbuKarang #BelajarMerdeka
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Laut Kita
+- Ekosistem laut yang indah
+- Rumah bagi ikan dan terumbu karang
+* **Cari Elemen di Canva:** `ocean coral reef`
+* **Ucapan:** "Halo Adik manis! Hari ini Kakak punya misi spesial untuk menyelamatkan terumbu karang di laut kita!"
+
+#### Adegan 2 (Menit `00:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Peran Terumbu Karang
+- Tempat tinggal hewan laut
+- Pelindung pantai dari ombak besar
+* **Cari Elemen di Canva:** `cute fish underwater`
+* **Ucapan:** "Wah, seru sekali Kak! Memangnya terumbu karang itu apa sih dan kenapa penting untuk ikan-ikan?"
+
+#### Adegan 3 (Menit `00:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Fakta Karang
+- Terumbu karang adalah hewan
+- Tumbuh sangat lambat di laut
+* **Cari Elemen di Canva:** `marine animal cartoon`
+* **Ucapan:** "Terumbu karang adalah hewan laut unik yang menjadi rumah dan sumber makanan bagi ribuan jenis ikan."
+
+#### Adegan 4 (Menit `00:23`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Ancaman Sampah
+- Plastik merusak terumbu karang
+- Hewan laut bisa salah makan sampah
+* **Cari Elemen di Canva:** `plastic pollution ocean`
+* **Ucapan:** "Tapi Kakak lihat itu! Kenapa banyak sampah plastik yang mengapung dan menutupi karang-karangnya?"
+
+#### Adegan 5 (Menit `00:30`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bahaya Plastik
+- Karang kekurangan cahaya matahari
+- Sampah sulit terurai di air
+* **Cari Elemen di Canva:** `dirty plastic ocean`
+* **Ucapan:** "Betul sekali Adikku! Sampah plastik membuat karang tidak bisa bernapas dan akhirnya mati perlahan-lahan."
+
+#### Adegan 6 (Menit `00:39`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Aksi Penyelamatan
+- Membersihkan sampah di pantai
+- Mengurangi penggunaan plastik sekali pakai
+* **Cari Elemen di Canva:** `kids cleaning beach`
+* **Ucapan:** "Aduh kasihan sekali! Kalau begitu, apa yang harus kita lakukan untuk menolong mereka sekarang?"
+
+#### Adegan 7 (Menit `00:46`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila
+- Gotong royong membersihkan sampah
+- Peduli terhadap kelestarian alam
+* **Cari Elemen di Canva:** `teamwork kids happy`
+* **Ucapan:** "Kita harus punya sifat gotong royong dan peduli lingkungan seperti nilai Pancasila untuk membersihkan laut!"
+
+#### Adegan 8 (Menit `00:54`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Komitmen Kita
+- Kurangi kantong plastik
+- Jaga kebersihan laut
+* **Cari Elemen di Canva:** `eco friendly kids`
+* **Ucapan:** "Siap Kak! Mulai hari ini aku berjanji tidak akan memakai kantong plastik lagi demi menyelamatkan terumbu karang."
+
+#### Adegan 9 (Menit `01:02`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Ekosistem Seimbang
+- Laut bersih ikan pun sehat
+- Alam lestari masa depan ceria
+* **Cari Elemen di Canva:** `happy marine life`
+* **Ucapan:** "Pintar sekali! Mari kita jaga laut bersama-sama agar ekosistem tetap seimbang dan bumi kita tetap lestari."
+
+#### Adegan 10 (Menit `01:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa
+- Terus belajar dan peduli lingkungan
+- Salam lestari dari Kakak dan Adik
+* **Cari Elemen di Canva:** `kids waving goodbye`
+* **Ucapan:** "Sampai jumpa di petualangan seru berikutnya ya teman-teman! Tetap jaga lingkungan kita!"
+
+---
+
 ## Fase B (Kelas 4) - Matematika: Misteri Pecahan Senilai: Petualangan Membagi Kue Keranjang di Festival Lampion
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 09-12-2026 20:22 WIB | Durasi Audio: ±1.3 Menit*
 
