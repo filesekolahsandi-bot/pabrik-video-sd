@@ -1,3 +1,105 @@
+## Fase A (Kelas 1) - Pendidikan Pancasila: Misi Rahasia Penjaga Lingkungan: Aksi Cilik Gotong Royong Membersihkan Taman Sekolah
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 12:37 WIB | Durasi Audio: ±1.1 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261210_1237_Fase_A_Kelas_1_Pendidikan_Pancasila_Misi_Rahasia_Penjag.mp3`](./audio_siap_canva/20261210_1237_Fase_A_Kelas_1_Pendidikan_Pancasila_Misi_Rahasia_Penjag.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Misi Rahasia Penjaga Lingkungan: Aksi Cilik Gotong Royong Membersihkan Taman Sekolah (Fase A - Kelas 1)
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel pembelajaran interaktif Kurikulum Merdeka. 
+
+Di video kali ini, siswa Fase A (Kelas 1) akan diajak mengikuti sebuah "Misi Rahasia" yang seru dan bermakna! Melalui cerita dan petualangan singkat, anak-anak akan memahami pentingnya nilai gotong royong dan kepedulian terhadap lingkungan sekitar, khususnya di lingkungan sekolah. Bersama-sama, kita wujudkan profil Pelajar Pancasila yang cinta kebersihan dan suka bekerja sama!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik dapat mengenali contoh sikap gotong royong di lingkungan sekolah.
+2. Peserta didik dapat mempraktikkan kerja sama dalam menjaga kebersihan lingkungan sekitar.
+
+💡 **Ide Aktivitas Proyek/Pendampingan (untuk Guru & Orang Tua):**
+*   **Aksi Nyata "Jumat Bersih Mini" (Untuk Guru di Sekolah):** Ajak siswa membentuk kelompok kecil untuk membersihkan area tertentu di taman sekolah (misalnya memilah sampah daun kering atau merapikan pot tanaman) selama 15 menit sebelum jam istirahat, sebagai penerapan langsung nilai gotong royong.
+*   **Misi "Birama" (Bersih Rumah Bersama) (Untuk Orang Tua di Rumah):** Tantang anak untuk melakukan satu aksi gotong royong kecil di rumah, seperti merapikan mainan bersama anggota keluarga atau membantu menyiram tanaman, lalu ceritakan pengalamannya keesokan harinya di sekolah.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Tuliskan pendapat atau pengalaman seru anak-anak di kolom komentar ya!
+
+#KurikulumMerdeka #PendidikanPancasila #Kelas1SD #BelajarMerdeka #GotongRoyong
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Rahasia Pagi Hari
+- Menyambut hari dengan semangat
+- Siap menjalankan misi seru
+* **Cari Elemen di Canva:** `morning sun smile kids`
+* **Ucapan:** "Halo Adik manis selamat pagi! Hari ini kita punya misi rahasia seru sekali loh!"
+
+#### Adegan 2 (Menit `00:08`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rasa Ingu Tahu Tinggi
+- Semangat belajar hal baru
+- Menyimak cerita dengan ceria
+* **Cari Elemen di Canva:** `curious boy waving hand`
+* **Ucapan:** "Wah misi rahasia apa itu Kakak? Aku sudah tidak sabar ingin tahu!"
+
+#### Adegan 3 (Menit `00:13`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Penjaga Lingkungan Cilik
+- Menjaga kebersihan sekolah
+- Cinta keindahan alam sekitar
+* **Cari Elemen di Canva:** `clean school park green`
+* **Ucapan:** "Kita akan menjadi penjaga lingkungan yang hebat untuk membersihkan taman sekolah kita!"
+
+#### Adegan 4 (Menit `00:20`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Manfaat Kerja Sama
+- Pekerjaan berat jadi ringan
+- Memupuk rasa persaudaraan
+* **Cari Elemen di Canva:** `kids talking question mark`
+* **Ucapan:** "Asyik sekali! Kenapa kita harus membersihkan taman sekolah bersama sama ya Kak?"
+
+#### Adegan 5 (Menit `00:26`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Sila Ketiga Pancasila
+- Gotong royong demi persatuan
+- Pengamalan nilai luhur bangsa
+* **Cari Elemen di Canva:** `garuda pancasila kids happy`
+* **Ucapan:** "Karena itu namanya gotong royong! Sesuai sila ketiga Pancasila persatuan Indonesia."
+
+#### Adegan 6 (Menit `00:35`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Aksi Nyata Peduli Sampah
+- Memungut sampah pada tempatnya
+- Tanggung jawab menjaga kebersihan
+* **Cari Elemen di Canva:** `kid picking up trash`
+* **Ucapan:** "Oh begitu ya! Aku bertugas memungut sampah plastik dan daun kering ya Kak."
+
+#### Adegan 7 (Menit `00:40`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila
+- Beriman dan berakhlak mulia
+- Peduli terhadap sesama alam
+* **Cari Elemen di Canva:** `star badge achievement kids`
+* **Ucapan:** "Pintar sekali Adik! Pintar dan peduli lingkungan adalah ciri Profil Pelajar Pancasila."
+
+#### Adegan 8 (Menit `00:49`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hasil Kerja Keras
+- Taman sekolah bersih rapi
+- Lingkungan sehat dan nyaman
+* **Cari Elemen di Canva:** `beautiful clean garden flowers`
+* **Ucapan:** "Lihat Kak taman sekolah kita sekarang sudah bersih dan wangi bunga!"
+
+#### Adegan 9 (Menit `00:53`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Berhasil Sukses
+- Kerja sama tim yang kompak
+- Rasa bangga berbuat baik
+* **Cari Elemen di Canva:** `celebration kids success`
+* **Ucapan:** "Hebat! Misi rahasia kita hari ini berhasil karena kita bekerja sama dengan gembira."
+
+#### Adegan 10 (Menit `01:01`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Penutup Yang Ceria
+- Sampai jumpa di video lain
+- Tetap jaga kebersihan ya
+* **Cari Elemen di Canva:** `waving goodbye cute kids`
+* **Ucapan:** "Sampai jumpa di misi seru berikutnya ya teman teman semua dadah!"
+
+---
+
 ## Fase C (Kelas 6) - IPAS: Misteri Medan Magnet Bumi: Petualangan Kompas Ajaib Menembus Badai Surya
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 08:20 WIB | Durasi Audio: ±1.5 Menit*
 
