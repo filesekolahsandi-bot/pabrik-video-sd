@@ -1,3 +1,88 @@
+## Fase C (Kelas 6) - IPAS: Misteri Medan Magnet Bumi: Petualangan Kompas Ajaib Menembus Badai Surya
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 08:20 WIB | Durasi Audio: ±1.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261210_0820_Fase_C_Kelas_6_IPAS_Misteri_Medan_Magnet_Bumi_Petualang.mp3`](./audio_siap_canva/20261210_0820_Fase_C_Kelas_6_IPAS_Misteri_Medan_Magnet_Bumi_Petualang.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk Fase C (Kelas 6) mata pelajaran IPAS:
+
+***
+
+**Judul Video:** Misteri Medan Magnet Bumi: Petualangan Kompas Ajaib Menembus Badai Surya 🌍🧭⚡
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Sahabat Belajar Fase C! 👋
+Pernahkah kalian bertanya-tanya, mengapa jarum kompas selalu menunjuk ke utara? Dan bagaimana bumi kita tercinta bisa selamat dari terjangan "Badai Surya" yang mematikan? 
+
+Di video ini, kita akan berpetualang menyelami **Misteri Medan Magnet Bumi (Geomagnetisme)**! Melalui animasi seru dan cerita "Kompas Ajaib", siswa kelas 6 SD akan diajak memahami salah satu rahasia terbesar planet kita, selaras dengan capaian pembelajaran IPAS Kurikulum Merdeka.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Siswa dapat memahami konsep dasar kemagnetan bumi dan cara kerja kompas.
+2. Siswa mampu menjelaskan peran penting medan magnet bumi dalam melindungi kehidupan dari radiasi luar angkasa (badai surya).
+3. Siswa dapat mengaitkan fenomena alam (seperti *Aurora Borealis*) dengan adanya medan magnet bumi.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas):** *“The DIY Compass Challenge”*. Guru membimbing siswa membuat kompas sederhana menggunakan jarum yang digosokkan ke magnet, gabus, dan mangkuk berisi air. Siswa kemudian menguji arahnya dan mendiskusikan mengapa jarum tersebut selalu sejajar dengan kutub magnet bumi.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Solar Storm & Shield Simulation”*. Ajak anak menonton video ini bersama, lalu gunakan senter (sebagai Matahari/Badai Surya) dan perisai transparan (sebagai Medan Magnet) untuk mensimulasikan bagaimana magnet bumi membelokkan radiasi berbahaya agar tidak sampai ke permukaan bumi.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video petualangan belajar seru lainnya! Bagikan juga video ini ke guru atau sesama orang tua murid, ya. 
+
+#KurikulumMerdeka #IPASKelas6 #BelajarSains #MedanMagnetBumi #EdukasiAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kompas Ajaib SD Kelas 6 | Mengenal alat penunjuk arah
+* **Cari Elemen di Canva:** `compass vector, kids wondering`
+* **Ucapan:** "Halo Adik manis! Wah, kamu sedang memegang apa itu yang berputar putar sendiri?"
+
+#### Adegan 2 (Menit `00:08`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Misteri Jarum Kompas | Selalu menunjuk ke kutub utara
+* **Cari Elemen di Canva:** `magnetic needle, curious child`
+* **Ucapan:** "Halo Kakak! Ini kompas mainanku, tapi jarumnya selalu menunjuk ke utara terus lho! Kenapa bisa begitu ya Kak?"
+
+#### Adegan 3 (Menit `00:17`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Medan Magnet Bumi | Batang magnet raksasa di bumi
+* **Cari Elemen di Canva:** `earth core, magnet science`
+* **Ucapan:** "Itu karena bumi kita punya medan magnet raksasa di dalam perutnya, mirip magnet batang yang sangat besar!"
+
+#### Adegan 4 (Menit `00:25`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Perisai Tak Kasat Mata | Melindungi bumi dari luar angkasa
+* **Cari Elemen di Canva:** `superhero shield, planet earth`
+* **Ucapan:** "Wah, hebat sekali! Berarti bumi kita punya pelindung tak kasat mata ya seperti di film pahlawan super?"
+
+#### Adegan 5 (Menit `00:33`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Magnetosfer Bumi | Perisai pelindung planet kita
+* **Cari Elemen di Canva:** `space shield, atmosphere vector`
+* **Ucapan:** "Tepat sekali Adikku! Pelindung itu bernama magnetosfer, dan tugasnya sangat penting untuk menjaga kehidupan di bumi."
+
+#### Adegan 6 (Menit `00:44`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Badai Surya Datang | Ancaman dari matahari
+* **Cari Elemen di Canva:** `solar storm, sun flare`
+* **Ucapan:** "Wah, dari apa bumi kita bisa dilindungi Kak? Apakah ada bahaya besar yang mengancam bumi kita?"
+
+#### Adegan 7 (Menit `00:51`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Penyelamat Bumi | Medan magnet membelokkan badai
+* **Cari Elemen di Canva:** `solar wind, magnetic field lines`
+* **Ucapan:** "Pintar sekali! Ada badai surya atau angin matahari yang membawa partikel berbahaya, tapi semuanya dibelokkan oleh medan magnet bumi."
+
+#### Adegan 8 (Menit `01:02`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Beriman dan Bertakwa | Mensyukuri ciptaan Tuhan
+* **Cari Elemen di Canva:** `grateful child, praying vector`
+* **Ucapan:** "Hebat ya! Kalau begitu, kita harus bersyukur kepada Tuhan Yang Maha Esa karena bumi kita sudah diciptakan dengan pelindung yang sangat sempurna!"
+
+#### Adegan 9 (Menit `01:11`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong | Bersama menjaga bumi
+* **Cari Elemen di Canva:** `teamwork kids, planting trees`
+* **Ucapan:** "Benar sekali Adik! Kita juga harus bergotong royong menjaga kelestarian bumi kita tercinta ini agar tetap sehat dan lestari."
+
+#### Adegan 10 (Menit `01:22`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kesimpulan IPAS Kelas 6 | Kompas dan medan magnet bumi
+* **Cari Elemen di Canva:** `happy children, earth globe`
+* **Ucapan:** "Siap Kak! Aku sekarang jadi paham kalau kompas kecil ini adalah hadiah kecil dari perisai raksasa bumi kita!"
+
+---
+
 ## Fase B (Kelas 3) - Matematika: Misteri Pola Gambar Ajaib: Petualangan Menghias Kue di Toko Roti Paman Dino
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 04:03 WIB | Durasi Audio: ±2.0 Menit*
 
