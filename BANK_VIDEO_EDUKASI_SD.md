@@ -1,3 +1,108 @@
+## Fase A (Kelas 2) - Pendidikan Pancasila: Misi Cilik Pahlawan Kebersihan: Serunya Praktik Musyawarah Menentukan Jadwal Piket Kelas
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 20:33 WIB | Durasi Audio: ±1.2 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261210_2033_Fase_A_Kelas_2_Pendidikan_Pancasila_Misi_Cilik_Pahlawan.mp3`](./audio_siap_canva/20261210_2033_Fase_A_Kelas_2_Pendidikan_Pancasila_Misi_Cilik_Pahlawan.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan kebutuhan Kurikulum Merdeka untuk video pembelajaran Pendidikan Pancasila Fase A Kelas 2:
+
+***
+
+**Judul Video:** Misi Cilik Pahlawan Kebersihan: Serunya Praktik Musyawarah Menentukan Jadwal Piket Kelas
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! 
+Selamat datang kembali di channel pembelajaran inspiratif Kurikulum Merdeka. 
+
+Di video kali ini, anak-anak diajak bergabung dalam "Misi Cilik Pahlawan Kebersihan"! Melalui kisah yang seru dan dekat dengan kehidupan sehari-hari, siswa Kelas 2 SD/MI akan belajar bagaimana cara melakukan musyawarah sederhana untuk menentukan jadwal piket kelas bersama teman-teman. Belajar nilai-nilai Pancasila jadi terasa sangat menyenangkan!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa diharapkan mampu:
+1. Mengenal arti penting musyawarah dan gotong royong di lingkungan sekolah.
+2. Mempraktikkan cara menyampaikan pendapat dengan santun serta menghargai keputusan bersama dalam menentukan jadwal piket kelas.
+
+💡 **Ide Aktivitas Proyek / Pendampingan:**
+*   **Untuk Guru (Aktivitas Kelas):** *“Papan Suara Pahlawan Kebersihan”*. Ajak siswa melakukan pemungutan suara (voting) kecil-kecilan atau musyawarah langsung di kelas untuk menyusun jadwal piket harian mereka sendiri, di mana setiap anak mendapat giliran tugas yang adil.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Musyawarah Jadwal Bersih-Bersih Rumah”*. Ajak anak berdiskusi menentukan pembagian tugas rumah tangga ringan (seperti merapikan mainan atau menyapu kamar tidur) melalui musyawarah keluarga agar anak terbiasa bertanggung jawab.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Bagikan juga video ini ke rekan guru atau sesama orang tua murid. Terima kasih telah mendukung pendidikan anak Indonesia.
+
+#KurikulumMerdeka #PendidikanPancasila #Kelas2SD #BelajarAsyik #MusyawarahKelas
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Bersih Sekolah
+• Menjaga kebersihan kelas bersama
+• Belajar bermusyawarah yang seru
+* **Cari Elemen di Canva:** `school cleaning kids`
+* **Ucapan:** "Halo Adik manis! Hari ini Kakak punya misi seru sekali untuk kita berdua."
+
+#### Adegan 2 (Menit `00:08`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pahlawan Cilik
+• Siap menjalankan tugas mulia
+• Semangat menjaga lingkungan kelas
+* **Cari Elemen di Canva:** `happy student hero`
+* **Ucapan:** "Wah, misi apa itu Kak? Apakah kita akan menjadi pahlawan kebersihan di kelas?"
+
+#### Adegan 3 (Menit `00:14`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Musyawarah
+• Berdiskusi bersama untuk mufakat
+• Keputusan diambil secara adil
+* **Cari Elemen di Canva:** `kids meeting discussion`
+* **Ucapan:** "Betul sekali! Tapi sebelum mulai, kita harus menentukan jadwal piket kelas dengan musyawarah."
+
+#### Adegan 4 (Menit `00:23`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Cara Bermusyawarah
+• Menyampaikan pendapat dengan sopan
+• Menghargai usul teman yang lain
+* **Cari Elemen di Canva:** `children talking smiling`
+* **Ucapan:** "Oh, musyawarah itu seperti ngobrol santai untuk mencari jalan keluar bersama ya Kak?"
+
+#### Adegan 5 (Menit `00:29`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong Hebat
+• Bekerja sama tanpa pamrih
+• Pekerjaan berat jadi terasa ringan
+* **Cari Elemen di Canva:** `teamwork kids help`
+* **Ucapan:** "Pintar sekali! Saat musyawarah, kita harus melatih sikap gotong royong dan saling menghargai."
+
+#### Adegan 6 (Menit `00:38`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hak Berpendapat
+• Setiap anak bebas usul jadwal
+• Disampaikan dengan suara yang jelas
+* **Cari Elemen di Canva:** `cute student pointing`
+* **Ucapan:** "Aku ingin jadi petugas piket hari Senin saja Kak, boleh kan aku memilihnya?"
+
+#### Adegan 7 (Menit `00:43`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Sila Keempat
+• Lambang kepala benteng yang kuat
+• Keputusan bersama harus dipatuhi
+* **Cari Elemen di Canva:** `pancasila symbol buffalo`
+* **Ucapan:** "Tentu boleh Adik, itulah indahnya sila keempat Pancasila yang mengajarkan kita bermusyawarah."
+
+#### Adegan 8 (Menit `00:51`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hasil Mufakat
+• Jadwal piket kelas sudah adil
+• Semua siswa mendapat giliran tugas
+* **Cari Elemen di Canva:** `school timetable list`
+* **Ucapan:** "Wah, jadi semua teman sekelas sudah setuju dan jadwal piketnya sudah rapi tersusun!"
+
+#### Adegan 9 (Menit `00:56`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila
+• Mandiri dan bernalar kritis
+• Bergotong royong membersihkan kelas
+* **Cari Elemen di Canva:** `smiling boy and girl`
+* **Ucapan:** "Hebat! Tugas kita sebagai Pelajar Pancasila yang mandiri dan bernalar kritis sudah terlaksana."
+
+#### Adegan 10 (Menit `01:05`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Ayo Piket Kelas
+• Sapu lantai dan rapikan meja
+• Kelas bersih hati pun menjadi senang
+* **Cari Elemen di Canva:** `kids cleaning classroom`
+* **Ucapan:** "Ayo kita laksanakan piket kelas dengan gembira demi kebersihan sekolah tercinta kita!"
+
+---
+
 ## Fase B (Kelas 4) - IPAS: Menjelajah Organ Gerak Hewan: Misteri Lompatan Kanguru dan Lari Cheetah di Sabana Afrika
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 16:58 WIB | Durasi Audio: ±1.5 Menit*
 
