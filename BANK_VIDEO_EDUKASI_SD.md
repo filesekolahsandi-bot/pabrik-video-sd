@@ -1,3 +1,105 @@
+## Fase B (Kelas 3) - Bahasa Indonesia: Menjelajah Hutan Dongeng: Petualangan Menemukan Pesan Moral dalam Cerita Fabel Nusantara
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 04:05 WIB | Durasi Audio: ±1.3 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261211_0405_Fase_B_Kelas_3_Bahasa_Indonesia_Menjelajah_Hutan_Dongen.mp3`](./audio_siap_canva/20261211_0405_Fase_B_Kelas_3_Bahasa_Indonesia_Menjelajah_Hutan_Dongen.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Menjelajah Hutan Dongeng: Petualangan Menemukan Pesan Moral dalam Cerita Fabel Nusantara | Bahasa Indonesia Fase B (Kelas 3)
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru serta Adik-adik hebat Kelas 3! 
+Selamat datang di petualangan seru "Menjelajah Hutan Dongeng". Melalui video pembelajaran ini, kita akan bersama-sama mendengarkan kisah fabel Nusantara yang sarat makna, sekaligus belajar bagaimana cara menemukan pesan moral (amanat) di dalam sebuah cerita. Pembelajaran ini dirancang khusus sesuai dengan Kurikulum Merdeka untuk Fase B.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik mampu menyimak dan memahami isi cerita fabel Nusantara dengan baik.
+2. Peserta didik dapat mengidentifikasi tokoh, watak, dan alur sederhana dalam cerita.
+3. Peserta didik mampu menyimpulkan dan menyampaikan pesan moral (amanat) yang terkandung dalam cerita fabel dengan bahasa sendiri.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas Kelas):** *Drakon (Drama Boneka Nusantara)*. Bagi siswa menjadi beberapa kelompok kecil. Masing-masing kelompok diminta membuat boneka tangan sederhana dari kertas/kaus kaki bekas, lalu mementaskan ulang fabel yang telah dipelajari dengan menekankan pada pesan moral di akhir cerita.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *Dongeng Sebelum Tidur & Refleksi*. Ajak anak membaca atau mendengarkan fabel Nusantara sebelum tidur. Setelah selesai, ajak anak berdiskusi ringan dengan pertanyaan: *"Menurut Kakak, apa yang bisa kita pelajari dari kelakuan si Kancil/Kura-kura hari ini?"* untuk melatih kemampuan berpikir kritis anak.
+
+Jangan lupa untuk *Like*, *Subscribe*, dan nyalakan lonceng notifikasinya agar tidak ketinggalan video pembelajaran seru lainnya! Tulis di kolom komentar fabel Nusantara apa yang paling kalian sukai. Selamat belajar!
+
+#KurikulumMerdeka #BahasaIndonesiaKelas3 #FaseB #FabelNusantara #BelajarAsyik
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Hutan Dongeng
+- Tempat fabel seru
+- Belajar pesan moral
+* **Cari Elemen di Canva:** `magic forest kids flat vector`
+* **Ucapan:** "Halo Adik manis! Selamat datang di Hutan Dongeng Nusantara yang penuh warna dan misteri."
+
+#### Adegan 2 (Menit `00:08`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Cerita Fabel
+- Tokoh hewan unik
+- Mirip kisah manusia
+* **Cari Elemen di Canva:** `cute animals reading books`
+* **Ucapan:** "Wah, Kakak! Lihat pohon-pohon besar itu! Apa kita akan mendengarkan kisah hewan yang bisa berbicara?"
+
+#### Adegan 3 (Menit `00:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kisah Kancil
+- Hewan yang cerdas
+- Suka menolong teman
+* **Cari Elemen di Canva:** `smart little deer river`
+* **Ucapan:** "Tepat sekali, Adik! Kita akan membaca kisah si Kancil yang cerdik menolong sesama di tepi sungai."
+
+#### Adegan 4 (Menit `00:26`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pesan Moral Fabel
+- Nasihat yang baik
+- Teladan dalam cerita
+* **Cari Elemen di Canva:** `kids asking question wonder`
+* **Ucapan:** "Oh, aku suka kisah itu! Tapi apa pesan moral yang bisa kita ambil dari petualangan si Kancil, Kak?"
+
+#### Adegan 5 (Menit `00:33`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong
+- Sila ketiga Pancasila
+- Bekerja sama erat
+* **Cari Elemen di Canva:** `teamwork kids helping each other`
+* **Ucapan:** "Pesan moral adalah pelajaran berharga dari cerita. Kita harus bergotong royong dan saling membantu."
+
+#### Adegan 6 (Menit `00:42`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Contoh Gotong Royong
+- Membersihkan lingkungan
+- Mengerjakan tugas kelas
+* **Cari Elemen di Canva:** `children cleaning together park`
+* **Ucapan:** "Oh, jadi seperti saat warga desa membersihkan balai desa bersama-sama ya, Kak?"
+
+#### Adegan 7 (Menit `00:48`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar
+- Beriman dan bertakwa
+- Bergotong royong mulia
+* **Cari Elemen di Canva:** `proud student smiling flat`
+* **Ucapan:** "Pintar sekali Adik! Sikap suka menolong dan bekerja sama adalah wujud dari Profil Pelajar Pancasila."
+
+#### Adegan 8 (Menit `00:58`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Cita-Cita Mulia
+- Menjadi anak baik
+- Cinta alam sekitar
+* **Cari Elemen di Canva:** `happy boy student smiling`
+* **Ucapan:** "Aku ingin menjadi anak yang suka menolong teman seperti si Kancil dan menjaga alam hutan ini!"
+
+#### Adegan 9 (Menit `01:03`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Ayo Membaca
+- Buku jendela dunia
+- Fabel kaya budaya
+* **Cari Elemen di Canva:** `stack of books cute style`
+* **Ucapan:** "Hebat! Mari kita terus membaca fabel Nusantara lainnya untuk menemukan lebih banyak pesan kebaikan."
+
+#### Adegan 10 (Menit `01:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa
+- Teruslah belajar
+- Tetap semangat ceria
+* **Cari Elemen di Canva:** `kids waving goodbye wave`
+* **Ucapan:** "Siap, Kakak! Sampai jumpa di petualangan fabel seru berikutnya di Hutan Dongeng! Dadah!"
+
+---
+
 ## Fase C (Kelas 5) - Matematika: Misteri Perjalanan Volume Kubus: Petualangan Menyelamatkan Air Bersih di Planet Kering
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 00:25 WIB | Durasi Audio: ±1.6 Menit*
 
