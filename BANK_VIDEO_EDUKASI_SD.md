@@ -1,3 +1,89 @@
+## Fase B (Kelas 4) - IPAS: Menjelajah Organ Gerak Hewan: Misteri Lompatan Kanguru dan Lari Cheetah di Sabana Afrika
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 16:58 WIB | Durasi Audio: ±1.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261210_1658_Fase_B_Kelas_4_IPAS_Menjelajah_Organ_Gerak_Hewan_Mister.mp3`](./audio_siap_canva/20261210_1658_Fase_B_Kelas_4_IPAS_Menjelajah_Organ_Gerak_Hewan_Mister.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Tentu, berikut adalah draf deskripsi YouTube yang menarik dan informatif untuk video pembelajaran Kurikulum Merdeka Fase B (Kelas 4) IPAS:
+
+***
+
+**Judul Video:** Menjelajah Organ Gerak Hewan: Misteri Lompatan Kanguru dan Lari Cheetah di Sabana Afrika
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Sahabat Belajar! 🦁🦘
+
+Pernahkah kalian bertanya-tanya, bagaimana seekor cheetah bisa berlari begitu cepat di padang sabana, atau mengapa kanguru bisa melompat sangat jauh tanpa lelah? 
+
+Dalam video pembelajaran IPAS Fase B (Kelas 4) Kurikulum Merdeka ini, kita akan bertualang ke alam liar untuk memecahkan misteri organ gerak hewan! Kita akan belajar bagaimana struktur tulang dan otot bekerja sama menciptakan gerakan yang luar biasa, serta bagaimana hewan beradaptasi dengan lingkungan mereka melalui cara bergeraknya.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Mengidentifikasi berbagai jenis organ gerak pada hewan (tulang dan otot).
+2. Menjelaskan hubungan antara bentuk tubuh/organ gerak hewan dengan habitat atau cara bertahan hidup mereka.
+3. Memahami fungsi organ gerak untuk kelangsungan hidup hewan di alam.
+
+💡 **2 Ide Aktivitas Proyek/Pendampingan (Untuk Guru & Orang Tua):**
+1. **"Model Tulang Sederhana" (Proyek Kreatif):** Ajak anak membuat tiruan rangka hewan (misalnya kaki kanguru atau sayap burung) menggunakan bahan daur ulang seperti sedotan, kardus, dan karet gelang. Melalui proyek ini, anak dapat melihat langsung bagaimana cara kerja sendi dan otot penggerak.
+2. **"Pengamat Cilik di Lingkungan Sekitar" (Aktivitas Lapangan):** Ajak anak mengamati hewan di sekitar rumah (kucing, burung, atau serangga). Minta mereka mencatat bagaimana hewan tersebut bergerak (berjalan, melompat, terbang, atau merayap) dan mendiskusikannya bersama mengapa hewan tersebut bergerak dengan cara demikian.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Tulis di kolom komentar hewan apa yang paling membuatmu penasaran. Selamat belajar! 🌍✨
+
+#KurikulumMerdeka #IPASKelas4 #FaseB #BelajarAsik #OrganGerakHewan
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan IPAS | 1. Sambutan Kakak, 2. Siap belajar
+* **Cari Elemen di Canva:** `kids safari adventure, happy brother sister`
+* **Ucapan:** "Halo Adik manis! Selamat datang di petualangan seru menjelajah alam bersama Kakak hari ini!"
+
+#### Adegan 2 (Menit `00:08`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Peta Misterius | 1. Tujuan belajar, 2. Semangat Adik
+* **Cari Elemen di Canva:** `world map kids, pointing finger`
+* **Ucapan:** "Halo juga Kakak! Wah, lihat peta itu! Kita mau pergi ke mana nih sekarang?"
+
+#### Adegan 3 (Menit `00:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Sabana Afrika | 1. Lokasi tujuan, 2. Hewan unik
+* **Cari Elemen di Canva:** `african savanna, giraffe acacia tree`
+* **Ucapan:** "Kita terbang ke Sabana Afrika yang luas! Di sana banyak hewan hebat yang punya cara unik untuk bergerak loh."
+
+#### Adegan 4 (Menit `00:25`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan Pelompat | 1. Pertanyaan Adik, 2. Kanguru lucu
+* **Cari Elemen di Canva:** `cute kangaroo, jumping animal`
+* **Ucapan:** "Oh ya? Coba lihat itu! Ada hewan yang melompat sangat tinggi sekali! Hewan apa itu Kak?"
+
+#### Adegan 5 (Menit `00:33`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kaki Kanguru | 1. Otot kuat, 2. Lompatan jauh
+* **Cari Elemen di Canva:** `kangaroo jumping vector, powerful legs`
+* **Ucapan:** "Itu namanya kanguru! Kaki belakangnya yang kuat membuat dia bisa melompat jauh sekali tanpa cepat lelah."
+
+#### Adegan 6 (Menit `00:43`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan Pelari | 1. Rasa penasaran, 2. Cheetah cepat
+* **Cari Elemen di Canva:** `fast cheetah, running animal`
+* **Ucapan:** "Hebat sekali! Kalau hewan yang lari sangat kencang bagai kilat di sebelah sana itu siapa namanya Kak?"
+
+#### Adegan 7 (Menit `00:49`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Tubuh Cheetah | 1. Tulang lentur, 2. Pelari cepat
+* **Cari Elemen di Canva:** `cheetah running fast, savanna grass`
+* **Ucapan:** "Itu adalah cheetah! Tulang belakangnya yang lentur membuat dia menjadi pelari paling cepat di daratan bumi kita."
+
+#### Adegan 8 (Menit `00:59`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Syukur Ciptaan | 1. Karunia Tuhan, 2. Bertahan hidup
+* **Cari Elemen di Canva:** `thankful kids, nature love`
+* **Ucapan:** "Wah, luar biasa ya! Tuhan menciptakan organ gerak yang berbeda-beda supaya setiap hewan bisa bertahan hidup."
+
+#### Adegan 9 (Menit `01:07`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pelajar Pancasila | 1. Beriman bertaqwa, 2. Menjaga alam
+* **Cari Elemen di Canva:** `plant trees kids, eco friendly`
+* **Ucapan:** "Betul sekali Adik! Kita harus menghargai keagungan ciptaan Tuhan ini dengan cara menjaga kelestarian alam dan lingkungan mereka ya."
+
+#### Adegan 10 (Menit `01:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Penutup Seru | 1. Semangat belajar, 2. Salam perpisahan
+* **Cari Elemen di Canva:** `smiling children waving, goodbye kids`
+* **Ucapan:** "Siap Kakak! Aku jadi semakin semangat belajar IPA dan menjaga lingkungan sekitar kita. Sampai jumpa di petualangan berikutnya ya!"
+
+---
+
 ## Fase A (Kelas 1) - Pendidikan Pancasila: Misi Rahasia Penjaga Lingkungan: Aksi Cilik Gotong Royong Membersihkan Taman Sekolah
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 12:37 WIB | Durasi Audio: ±1.1 Menit*
 
