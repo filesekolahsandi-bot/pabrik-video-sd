@@ -1,3 +1,87 @@
+## Fase C (Kelas 5) - Matematika: Misteri Perjalanan Volume Kubus: Petualangan Menyelamatkan Air Bersih di Planet Kering
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 00:25 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261211_0025_Fase_C_Kelas_5_Matematika_Misteri_Perjalanan_Volume_Kub.mp3`](./audio_siap_canva/20261211_0025_Fase_C_Kelas_5_Matematika_Misteri_Perjalanan_Volume_Kub.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, edukatif, dan sesuai dengan permintaan Anda untuk materi Matematika Fase C (Kelas 5) Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Misteri Perjalanan Volume Kubus: Petualangan Menyelamatkan Air Bersih di Planet Kering
+
+**Deskripsi:**
+Selamat datang di petualangan matematika yang seru dan penuh misi penyelamatan! 🌍💧 Di video ini, siswa Fase C (Kelas 5 SD) akan diajak berpetualang ke "Planet Kering" untuk memecahkan misteri dan menyelamatkan krisis air bersih menggunakan konsep **Volume Kubus**. Belajar matematika jadi terasa nyata, bermakna, dan pastinya seru!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video interaktif ini, siswa diharapkan mampu:
+1. Memahami konsep dasar volume bangun ruang kubus menggunakan satuan kubus satuan.
+2. Menemukan dan menggunakan rumus volume kubus ($V = s \times s \times s$).
+3. Menyelesaikan masalah kontekstual sehari-hari yang berkaitan dengan perhitungan volume kubus.
+
+👩‍🏫👨‍👩‍👧 **Ide Aktivitas Proyek & Pendampingan (Untuk Guru & Orang Tua):**
+*   **1. Proyek "Kardus Air Bersih" (Aktivitas Kelompok/Kelas):** 
+    Guru atau orang tua dapat mengajak anak membuat model wadah air (kubus) dari kardus bekas dengan ukuran sisi tertentu (misal: 10 cm). Minta anak mengisi kubus tersebut dengan kubus satuan (seperti kubus mainan atau beras/kacang hijau) untuk membuktikan rumus volume secara langsung.
+*   **2. Tantangan "Arsitek Tangki Air" (Pendampingan di Rumah):** 
+    Ajak anak mengukur berbagai benda berbentuk kubus di sekitar rumah (kotak kado, dus tisu, dll). Berikan skenario misi: *"Berapa banyak air yang bisa ditampung jika kita punya tangki berbentuk kubus dengan sisi 20 cm?"* Latih anak menuliskan cara menghitungnya langkah demi langkah.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak guru dan siswa yang terbantu dalam belajar Kurikulum Merdeka! Tuliskan jawaban tantangan di kolom komentar, ya! 👇
+
+#KurikulumMerdeka #MatematikaKelas5 #VolumeKubus #BelajarMatematika #MerdekaBelajar
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Air Bersih\n- Menyelamatkan Planet Kering\n- Belajar volume kubus
+* **Cari Elemen di Canva:** `space planet astronaut`
+* **Ucapan:** "Halo teman hebat! Kakak bersama Bimo akan menjelajahi Planet Kering untuk membagikan air bersih dengan kubus ajaib."
+
+#### Adegan 2 (Menit `00:10`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tangki Air Kubus\n- Panjang rusuk dua meter\n- Hitung kapasitas air
+* **Cari Elemen di Canva:** `water cube blue tank`
+* **Ucapan:** "Kakak, lihat tangki air berbentuk kubus ini! Rusuknya berukuran dua meter, tapi berapa banyak air yang bisa masuk ke dalamnya ya?"
+
+#### Adegan 3 (Menit `00:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Rumus Volume\n- Sisi kali sisi kali sisi\n- Satuan meter kubik
+* **Cari Elemen di Canva:** `math formula kids school`
+* **Ucapan:** "Pertanyaan yang hebat sekali! Untuk mengetahuinya, kita harus mengalikan panjang rusuk dengan lebar dan tingginya secara berulang."
+
+#### Adegan 4 (Menit `00:30`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rumus Sederhana\n- V sama dengan R kali R kali R\n- Sangat mudah dipahami
+* **Cari Elemen di Canva:** `happy boy student`
+* **Ucapan:** "Berarti rumusnya volume sama dengan rusuk dikali rusuk dikali rusuk ya Kak? Wah, jadi tidak sabar menghitungnya!"
+
+#### Adegan 5 (Menit `00:38`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Proses Hitung\n- Dua kali dua kali dua\n- Gotong royong menghitung
+* **Cari Elemen di Canva:** `counting blocks numbers`
+* **Ucapan:** "Tepat sekali Adik manis! Mari kita masukkan angka dua sebanyak tiga kali ke dalam rumus perkalian ajaib itu bersama-sama."
+
+#### Adegan 6 (Menit `00:49`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hasil Perhitungan\n- Dua pangkat tiga adalah delapan\n- Delapan meter kubik
+* **Cari Elemen di Canva:** `success eureka lightbulb`
+* **Ucapan:** "Dua dikali dua hasilnya empat, lalu dikali dua lagi menjadi delapan! Jadi volume tangki kubus ini adalah delapan meter kubik."
+
+#### Adegan 7 (Menit `00:57`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Sikap Mandiri\n- Tanggung jawab misi sosial\n- Gotong royong menolong
+* **Cari Elemen di Canva:** `teamwork kids help`
+* **Ucapan:** "Kerja sama kalian luar biasa dan penuh tanggung jawab! Air bersih siap disalurkan kepada seluruh warga planet yang kehausan ini."
+
+#### Adegan 8 (Menit `01:08`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Warga Bahagia\n- Air bersih tersalurkan\n- Senyum ceria warga
+* **Cari Elemen di Canva:** `happy aliens smiling`
+* **Ucapan:** "Hore, airnya mengalir deras! Sekarang semua warga Planet Kering bisa tersenyum bahagia berkat bantuan air bersih kita."
+
+#### Adegan 9 (Menit `01:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kesimpulan Materi\n- Volume sama dengan R pangkat tiga\n- Belajar dengan jujur
+* **Cari Elemen di Canva:** `learning summary kids`
+* **Ucapan:** "Ingat ya, volume kubus selalu dihitung dengan mengalikan panjang rusuknya sebanyak tiga kali secara teliti dan jujur."
+
+#### Adegan 10 (Menit `01:26`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa\n- Petualangan matematika usai\n- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `waving goodbye kids`
+* **Ucapan:** "Sampai jumpa di petualangan matematika seru berikutnya ya teman-teman! Tetap semangat belajar bersama Kakak dan aku!"
+
+---
+
 ## Fase A (Kelas 2) - Pendidikan Pancasila: Misi Cilik Pahlawan Kebersihan: Serunya Praktik Musyawarah Menentukan Jadwal Piket Kelas
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 10-12-2026 20:33 WIB | Durasi Audio: ±1.2 Menit*
 
