@@ -1,3 +1,88 @@
+## Fase B (Kelas 4) - Pendidikan Pancasila: Menjaga Norma di Masyarakat: Aksi Cilik Penegak Aturan di Kampung Damai
+*Kurikulum Merdeka | Dibuat: 11-12-2026 20:18 WIB | Durasi Audio: ±1.4 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261211_2018_Fase_B_Kelas_4_Pendidikan_Pancasila_Menjaga_Norma_di_Ma.mp3`](./audio_siap_canva/20261211_2018_Fase_B_Kelas_4_Pendidikan_Pancasila_Menjaga_Norma_di_Ma.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, informatif, dan sesuai dengan permintaan Anda untuk materi Kurikulum Merdeka Fase B (Kelas 4) mata pelajaran Pendidikan Pancasila:
+
+***
+
+**Judul Video:** Menjaga Norma di Masyarakat: Aksi Cilik Penegak Aturan di Kampung Damai | Pendidikan Pancasila Fase B (Kelas 4)
+
+**Deskripsi Video:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru serta Adik-adik hebat Kelas 4! 
+Selamat datang di video pembelajaran Pendidikan Pancasila Kurikulum Merdeka. 
+
+Dalam video kali ini, kita akan belajar bersama tentang pentingnya **Menjaga Norma di Masyarakat** melalui kisah seru "Aksi Cilik Penegak Aturan di Kampung Damai". Melalui video ini, siswa diajak untuk memahami apa itu norma, macam-macam norma yang berlaku di lingkungan sekitar, serta bagaimana cara menerapkannya dalam kehidupan sehari-hari demi terciptanya masyarakat yang rukun, tertib, dan damai.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Siswa mampu mengidentifikasi berbagai norma dan aturan yang berlaku di lingkungan masyarakat sekitar.
+2. Siswa mampu memberikan contoh sikap mematuhi dan tidak mematuhi norma dalam kehidupan sehari-hari.
+3. Siswa membiasakan diri untuk taat terhadap aturan/norma demi menjaga ketertiban bersama.
+
+💡 **Ide Aktivitas Pendampingan (Untuk Guru & Orang Tua):**
+1. **"Detektif Norma" (Aktivitas Sekolah/Kelas):** Guru membagi siswa ke dalam beberapa kelompok untuk berkeliling lingkungan sekolah. Tugas mereka adalah mencari dan mencatat aturan atau rambu-rambu yang ada di sekolah (misal: tata tertib perpustakaan, jalur evakuasi), lalu mendiskusikan mengapa aturan itu penting.
+2. **"Pohon Komitmenku" (Aktivitas di Rumah):** Orang tua mendampingi anak membuat hiasan dinding berbentuk pohon dari kertas. Pada setiap helai daun kertas, anak menuliskan satu aturan/norma yang akan mereka taati di rumah dan lingkungan sekitar selama seminggu ke depan.
+
+Jangan lupa untuk **Like, Comment, Subscribe, dan Share** video ini agar semakin banyak anak Indonesia yang semangat belajar! Tuliskan pertanyaan atau pengalaman kalian seputar norma di kolom komentar ya!
+
+#KurikulumMerdeka #PendidikanPancasila #Kelas4SD #BelajarPancasila #NormaDiMasyarakat
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Aturan Kampung Kita\n- Norma adalah aturan hidup\n- Dibuat untuk kenyamanan bersama
+* **Cari Elemen di Canva:** `kids running park vector`
+* **Ucapan:** "Halo Adik manis! Kenapa kamu berlari kencang sekali di jalan? Kamu harus ingat norma di lingkungan sekitar ya!"
+
+#### Adegan 2 (Menit `00:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Bahaya Berlari\n- Bisa menabrak orang lain\n- Jalan raya tempat kendaraan
+* **Cari Elemen di Canva:** `child asking confused vector`
+* **Ucapan:** "Aku mau beli es krim di warung seberang jalan! Kenapa aku tidak boleh berlari cepat begini?"
+
+#### Adegan 3 (Menit `00:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Norma Kesopanan\n- Menghargai pengguna jalan\n- Menjaga keselamatan diri
+* **Cari Elemen di Canva:** `sidewalk walking safety vector`
+* **Ucapan:** "Berlari di jalan umum itu melanggar norma kesopanan dan keselamatan! Kita harus berjalan santai di trotoar yang aman!"
+
+#### Adegan 4 (Menit `00:29`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Manfaat Aturan\n- Hidup jadi lebih damai\n- Terhindar dari bahaya
+* **Cari Elemen di Canva:** `happy smart child vector`
+* **Ucapan:** "Oh begitu ya Kak! Berarti menaati aturan membuat kita menjadi anak yang hebat dan tertib!"
+
+#### Adegan 5 (Menit `00:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pelajar Pancasila\n- Berakhlak mulia di masyarakat\n- Paham aturan dan norma
+* **Cari Elemen di Canva:** `pancasila school kids vector`
+* **Ucapan:** "Tepat sekali! Ini adalah wujud dari Profil Pelajar Pancasila yaitu bernalar kritis dan berakhlak mulia!"
+
+#### Adegan 6 (Menit `00:46`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pelanggaran Norma\n- Buang sampah ke selokan\n- Merusak kebersihan lingkungan
+* **Cari Elemen di Canva:** `littering bad habit vector`
+* **Ucapan:** "Lihat itu Kak! Ada tetangga membuang sampah sembarangan ke selokan rumah warga!"
+
+#### Adegan 7 (Menit `00:52`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Norma Kebersihan\n- Buang sampah pada tempatnya\n- Jaga saluran air bersih
+* **Cari Elemen di Canva:** `trash bin cleaning vector`
+* **Ucapan:** "Wah itu tindakan yang sangat tidak terpuji! Membuang sampah sembarangan melanggar norma kebersihan di kampung kita!"
+
+#### Adegan 8 (Menit `01:02`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Aksi Cilik Peduli\n- Tegur dengan santun\n- Ingatkan aturan kebersihan
+* **Cari Elemen di Canva:** `children talking polite vector`
+* **Ucapan:** "Bolehkah kita menegur orang itu dengan sopan agar tidak mengulangi perbuatannya lagi?"
+
+#### Adegan 9 (Menit `01:07`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong\n- Bekerja sama jaga kampung\n- Tanggung jawab warga desa
+* **Cari Elemen di Canva:** `community teamwork vector`
+* **Ucapan:** "Tentu saja boleh! Kita harus gotong royong menjaga kebersihan lingkungan dengan penuh tanggung jawab!"
+
+#### Adegan 10 (Menit `01:16`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kampung Damai\n- Tertib aturan dan norma\n- Cinta tanah air Indonesia
+* **Cari Elemen di Canva:** `happy indonesian kids vector`
+* **Ucapan:** "Mari kita jadi anak penegak aturan yang bangga pada Indonesia! Kampung Damai pasti jadi bersih dan asri!"
+
+---
+
 ## Fase A (Kelas 1) - IPAS: Petualangan Panca Indera: Misteri Detektif Cilik Meraba Tekstur Rahasia di Kotak Ajaib
 *Kurikulum Merdeka | Dibuat: 11-12-2026 16:45 WIB | Durasi Audio: ±2.0 Menit*
 
