@@ -1,3 +1,109 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Misi Rahasia Mengenal Huruf Vokal: Petualangan Menyelamatkan Kata yang Hilang di Kamar Tidur
+*Kurikulum Merdeka | Dibuat: 11-12-2026 12:42 WIB | Durasi Audio: ±1.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261211_1242_Fase_A_Kelas_1_Bahasa_Indonesia_Misi_Rahasia_Mengenal_H.mp3`](./audio_siap_canva/20261211_1242_Fase_A_Kelas_1_Bahasa_Indonesia_Misi_Rahasia_Mengenal_H.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk video Anda:
+
+***
+
+**Judul Video:** 
+Misi Rahasia Mengenal Huruf Vokal: Petualangan Menyelamatkan Kata yang Hilang di Kamar Tidur | Bahasa Indonesia Kelas 1 (Fase A)
+
+**Deskripsi Video:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di petualangan seru Kurikulum Merdeka Fase A (Kelas 1 SD). 
+
+Hari ini, kita punya misi yang sangat penting! Huruf-huruf vokal (A, I, U, E, O) yang ada di kamar tidur tiba-tiba hilang dan membuat benda-benda kehilangan namanya. Bersama detektif cilik kita, anak-anak akan diajak berpetualang mencari dan merangkai kembali huruf vokal yang hilang agar kata-kata tersebut bisa dibaca kembali.
+
+🎯 **Tujuan Pembelajaran (Capaian Pembelajaran Fase A):**
+1. Mengenal dan melafalkan bunyi huruf vokal (A, I, U, E, O) dengan tepat.
+2. Membaca dan menulis suku kata sederhana yang diawali dengan huruf vokal.
+3. Mengembangkan kemampuan literasi dasar melalui metode bermain sambil belajar yang menyenangkan.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+* **Untuk Guru di Sekolah (Detektif Kata di Kelas):** 
+  Ajak siswa membuat "Peta Harta Karun Huruf". Guru menyembunyikan kartu huruf vokal di sekitar kelas. Secara berkelompok, siswa harus mencari huruf tersebut dan mencocokkannya dengan nama benda-benda yang ada di gambar (contoh: B-U-K-U, M-E-J-A).
+* **Untuk Orang Tua di Rumah (Misi Kamar Tidur):** 
+  Gunakan *post-it* atau kertas kecil, tuliskan huruf vokal A, I, U, E, O. Minta anak menempelkan huruf-huruf tersebut pada benda di kamar tidur yang berawalan huruf vokal (misal: huruf **A** pada **A**risan mainan/*Action figure*, huruf **E** pada **E**mber mainan).
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan misi seru berikutnya! Tuliskan di kolom komentar benda apa saja yang berhasil diselamatkan oleh si Kecil hari ini. 
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Ayo Rapikan Kamar!
+- Mulai hari dengan ceria
+- Bersihkan kamar bersama kakak
+* **Cari Elemen di Canva:** `kids bedroom morning vector`
+* **Ucapan:** "Halo Adik manis! Selamat pagi yang cerah! Ayo kita rapikan kamar tidur ini bersama-sama!"
+
+#### Adegan 2 (Menit `00:10`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Buku Hilang Huruf!
+- Sampul buku jadi kosong
+- Ayo kita cari hurufnya
+* **Cari Elemen di Canva:** `open book puzzle vector`
+* **Ucapan:** "Lihat Kak! Buku cerita kesayanganku berantakan di lantai! Huruf-huruf di sampulnya hilang!"
+
+#### Adegan 3 (Menit `00:19`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Rahasia Dimulai!
+- Cari huruf yang hilang
+- Selamatkan kata di buku
+* **Cari Elemen di Canva:** `secret mission kids spy`
+* **Ucapan:** "Jangan panik Adikku! Kita punya misi rahasia untuk menyelamatkan kata yang hilang itu!"
+
+#### Adegan 4 (Menit `00:28`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Huruf Vokal Ajaib!
+- Huruf A I U E O
+- Huruf hidup yang penting
+* **Cari Elemen di Canva:** `alphabet letters colorful kids`
+* **Ucapan:** "Hore! Aku suka misi rahasia! Huruf apa saja yang harus kita cari, Kak?"
+
+#### Adegan 5 (Menit `00:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kenalan dengan Huruf A!
+- Huruf A seperti apel
+- Suara A yang lantang
+* **Cari Elemen di Canva:** `red apple fruit vector`
+* **Ucapan:** "Dengar baik-baik ya! Huruf vokal pertama adalah huruf A seperti kata apel di meja!"
+
+#### Adegan 6 (Menit `00:45`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Temukan Huruf A!
+- Huruf A di bawah bantal
+- Kerja sama yang hebat
+* **Cari Elemen di Canva:** `pillow bed cartoon vector`
+* **Ucapan:** "Ini dia kartu huruf A! Aku menemukannya di bawah bantal tidurku! Hebat kan?"
+
+#### Adegan 7 (Menit `00:53`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Cari Semua Vokal!
+- Huruf I U E dan O
+- Saling bantu dengan ceria
+* **Cari Elemen di Canva:** `kids teamwork happy vector`
+* **Ucapan:** "Pintar sekali Adik! Sekarang kita cari huruf I, U, E, dan O secara bersama-sama!"
+
+#### Adegan 8 (Menit `01:03`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Lengkapi Kata Buku!
+- Huruf I dan U
+- Susun kata dengan benar
+* **Cari Elemen di Canva:** `toy fish snake game`
+* **Ucapan:** "Huruf I untuk ikan mainan! Huruf U untuk ular tangga! Semua sudah lengkap sekarang!"
+
+#### Adegan 9 (Menit `01:11`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Sukses Besar!
+- Kata di buku kembali utuh
+- Anak mandiri dan cerdas
+* **Cari Elemen di Canva:** `happy children success`
+* **Ucapan:** "Hebat! Kata di sampul buku sudah kembali utuh! Kamu anak yang sangat mandiri dan cerdas!"
+
+#### Adegan 10 (Menit `01:22`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Belajar Itu Seru!
+- Mengenal vokal itu mudah
+- Sampai jumpa lagi teman
+* **Cari Elemen di Canva:** `kids waving goodbye vector`
+* **Ucapan:** "Terima kasih Kakak! Belajar huruf vokal sangat seru! Sampai jumpa di misi rahasia berikutnya ya!"
+
+---
+
 ## Fase A (Kelas 1) - IPAS: Petualangan Panca Indera: Misteri Menemukan Suara Hutan yang Hilang
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 12:31 WIB | Durasi Audio: ±1.2 Menit*
 
