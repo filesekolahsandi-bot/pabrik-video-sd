@@ -1,3 +1,91 @@
+## Fase A (Kelas 1) - IPAS: Petualangan Panca Indera: Misteri Detektif Cilik Meraba Tekstur Rahasia di Kotak Ajaib
+*Kurikulum Merdeka | Dibuat: 11-12-2026 16:45 WIB | Durasi Audio: ±2.0 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261211_1645_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_De.mp3`](./audio_siap_canva/20261211_1645_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_De.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** 
+Petualangan Panca Indera: Misteri Detektif Cilik Meraba Tekstur Rahasia di Kotak Ajaib | IPAS Fase A Kelas 1
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Guru hebat! Selamat datang di channel pembelajaran interaktif. 
+
+Di video kali ini, kita akan mengajak siswa kelas 1 SD (Fase A) dalam petualangan seru menjadi seorang "Detektif Cilik"! Melalui metode *experiential learning*, anak-anak akan belajar mengenali dan memahami salah satu panca indera kita, yaitu **kulit (indera peraba)**, untuk membedakan berbagai macam tekstur benda di sekitar kita.
+
+🔍 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, peserta didik diharapkan mampu:
+1. Mengenal bagian tubuh (kulit) dan fungsinya sebagai indera peraba.
+2. Mengidentifikasi dan membedakan berbagai jenis tekstur (halus, kasar, keras, lunak, licin, tajam/berduri).
+3. Mengembangkan rasa ingin tahu dan keterampilan observasi melalui pengalaman langsung.
+
+💡 **2 Ide Aktivitas Proyek / Pendampingan untuk Guru & Orang Tua:**
+1. **Kotak Misteri Tekstur (Di Kelas/Rumah):** 
+   Siapkan kotak bekas sepatu yang dilubangi tangan. Masukkan berbagai benda dengan tekstur berbeda (kapas, batu halus, amplas, spons, kulit jeruk). Minta anak meraba tanpa melihat dan menebak nama serta tekstur benda tersebut.
+2. **"Jalan-Jalan Tekstur" (Eksplorasi Lingkungan):** 
+   Ajak anak berjalan-jalan di sekitar halaman sekolah atau rumah. Minta mereka menyentuh berbagai permukaan (batang pohon, dinding, daun, rumput) lalu ceritakan kepada guru atau orang tua bagaimana rasanya.
+
+Jangan lupa untuk *Like, Comment, Subscribe*, dan share video ini agar semakin banyak anak Indonesia yang semangat belajar! 
+
+#KurikulumMerdeka #IPASKelas1 #FaseA #BelajarSambilBermain #PancaIndera
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misteri Kotak Ajaib | 1. Siapkan rasa ingin tahu 2. Menjadi detektif cilik
+* **Cari Elemen di Canva:** `detective kids magnifying glass mystery box`
+* **Ucapan:** "Halo Adik manis! Selamat datang di markas besar detektif cilik kita hari ini! Apakah kamu siap memecahkan misteri seru bersama Kakak?"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kotak Misteri | 1. Ada benda rahasia 2. Penuh rasa penasaran
+* **Cari Elemen di Canva:** `secret box question mark cute children`
+* **Ucapan:** "Aku sudah siap, Kak! Tanganku sudah gatal ingin membuka kotak misterius itu! Benda rahasia apa yang ada di dalam kotak ajaib ini?"
+
+#### Adegan 3 (Menit `00:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila | 1. Beriman dan bertakwa 2. Berdoa sebelum belajar
+* **Cari Elemen di Canva:** `kids praying gratitude happy children`
+* **Ucapan:** "Pintar sekali! Sebelum kita mulai, kita harus berdoa dulu kepada Tuhan Yang Maha Esa. Sikap bersyukur adalah awal dari ilmu yang bermanfaat."
+
+#### Adegan 4 (Menit `00:37`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Panca Indera | 1. Anugerah Tuhan 2. Alat detektif tubuh
+* **Cari Elemen di Canva:** `human body parts senses cute cartoon`
+* **Ucapan:** "Betul sekali, Kak! Mari kita berdoa dengan khusyuk sekarang juga. Kalau begitu, panca indera apa yang akan kita pakai untuk misi ini?"
+
+#### Adegan 5 (Menit `00:48`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Indera Peraba | 1. Menggunakan kulit 2. Merasakan permukaan benda
+* **Cari Elemen di Canva:** `hand touching texture cute vector`
+* **Ucapan:** "Pintar sekali Adikku! Kita akan memakai indera peraba yaitu kulit kita yang hebat. Kulit bisa merasakan berbagai macam tekstur benda di dunia loh!"
+
+#### Adegan 6 (Menit `01:02`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tekstur Halus | 1. Masukkan tangan ke kotak 2. Rasakan permukaan lembut
+* **Cari Elemen di Canva:** `child hand in box soft cotton`
+* **Ucapan:** "Wah, asyik sekali! Coba aku masukkan tanganku ke dalam lubang kotak ajaib ini sekarang ya! Hup, aku meraba sesuatu yang sangat halus dan lembut!"
+
+#### Adegan 7 (Menit `01:13`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong | 1. Bekerja sama tim 2. Saling menghargai pendapat
+* **Cari Elemen di Canva:** `teamwork kids helping each other`
+* **Ucapan:** "Kerja sama tim yang hebat! Kamu mau mendengarkan pendapat Kakak tentang petunjuk benda halus itu? Kita harus saling menghargai pendapat ya."
+
+#### Adegan 8 (Menit `01:25`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tebakan Pintar | 1. Benda berbulu lembut 2. Mirip bulu kelinci
+* **Cari Elemen di Canva:** `cute rabbit fur fluffy vector`
+* **Ucapan:** "Tentu saja aku dengar, Kak! Benda halus ini rasanya seperti bulu kelinci yang sangat lembut di tangan! Apakah tebakanku ini sudah benar?"
+
+#### Adegan 9 (Menit `01:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mandiri | 1. Berani mencoba sendiri 2. Percaya diri tinggi
+* **Cari Elemen di Canva:** `happy child success gold star`
+* **Ucapan:** "Hore, tebakanmu tepat sekali, Adik hebat! Kamu berhasil menyelesaikan misi detektif meraba tekstur rahasia hari ini dengan sangat mandiri!"
+
+#### Adegan 10 (Menit `01:48`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Penutup Ceria | 1. Belajar sains seru 2. Sampai jumpa lagi
+* **Cari Elemen di Canva:** `kids waving goodbye happy cartoon`
+* **Ucapan:** "Yeay, aku senang sekali! Belajar sains tentang panca indera bersama Kakak sangat seru dan menyenangkan! Sampai jumpa di misi detektif berikutnya ya!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Misi Rahasia Mengenal Huruf Vokal: Petualangan Menyelamatkan Kata yang Hilang di Kamar Tidur
 *Kurikulum Merdeka | Dibuat: 11-12-2026 12:42 WIB | Durasi Audio: ±1.5 Menit*
 
