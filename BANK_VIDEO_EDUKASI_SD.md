@@ -1,3 +1,85 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Huruf Ajaib: Menemukan Bunyi Suku Kata Pertama di Hutan Binatang
+*Kurikulum Merdeka | Dibuat: 12-12-2026 00:18 WIB | Durasi Audio: ±2.0 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261212_0018_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Huruf_Ajaib.mp3`](./audio_siap_canva/20261212_0018_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Huruf_Ajaib.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk video Anda:
+
+***
+
+**Judul Video:** Petualangan Huruf Ajaib: Menemukan Bunyi Suku Kata Pertama di Hutan Binatang 🦁🌳
+
+**Deskripsi:**
+Halo Ayah, Bunda, dan Bapak/Ibu Guru! Selamat datang di channel pembelajaran interaktif yang ramah anak. 
+
+Dalam video pembelajaran Bahasa Indonesia Kelas 1 (Fase A) Kurikulum Merdeka ini, anak-anak akan diajak berpetualang seru ke "Hutan Binatang" untuk mengenal dan membedakan bunyi suku kata pertama (seperti *ba-, bi-, bu-, be-, bo-* atau *ma-, mi-, mu-, me-, mo-*) melalui metode yang menyenangkan dan visual yang menarik.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengenali, melafalkan, dan mengidentifikasi bunyi suku kata pertama dari suatu kata benda/nama hewan, serta mengaitkannya dengan bentuk huruf (fonem dan silabel) secara tepat sesuai Capaian Pembelajaran Fase A.
+
+💡 **Ide Aktivitas Pendampingan (Untuk Guru & Orang Tua):**
+1. **"Tebak Suara Hewan & Suku Katanya" (Aktivitas Kelas/Kelompok):** Ajak anak menirukan suara hewan, lalu sebutkan nama hewannya dan minta mereka menepuk tangan sesuai jumlah suku kata (contoh: Ku-ci-ng = 3 tepukan, fokus pada suku kata pertama "Ku").
+2. **"Berburu Kartu Huruf di Rumah" (Aktivitas Bersama Orang Tua):** Sediakan kertas kecil berisi suku kata pertama (ma, pa, bu, dll). Minta anak mencari benda di sekitar rumah yang berawalan dari suku kata tersebut (Contoh: suku kata "BU" -> menunjuk ke "BU-ku").
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru berikutnya! Tuliskan di kolom komentar hewan apa yang paling disukai anak-anak di video ini. Selamat belajar!
+
+📌 **Hashtag:**
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Suku Kata & 1. Mengenal bunyi awal kata 2. Belajar membaca bersama
+* **Cari Elemen di Canva:** `magic forest landscape, cute boy character flat vector`
+* **Ucapan:** "Halo teman-teman semua, selamat datang di Hutan Binatang Ajaib! Apakah kalian sudah siap menemukan bunyi suku kata pertama?"
+
+#### Adegan 2 (Menit `00:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tebak Hewan & 1. Mengamati ciri hewan 2. Menemukan huruf awal
+* **Cari Elemen di Canva:** `cute elephant behind tree, excited boy character flat`
+* **Ucapan:** "Wah Kakak, lihat ada hewan besar di balik pohon itu! Hewan apakah itu dan apa bunyi suku kata pertamanya?"
+
+#### Adegan 3 (Menit `00:19`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Ga & 1. Kata dasar Gajah 2. Bunyi suku kata Ga
+* **Cari Elemen di Canva:** `cute elephant vector, alphabet letter G A`
+* **Ucapan:** "Itu adalah seekor gajah yang sangat besar dan gagah! Mari kita tebak bunyi suku kata pertamanya dengan teliti! Huruf G dan huruf A dibaca menjadi bunyi Ga!"
+
+#### Adegan 4 (Menit `00:33`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Berlatih Mandiri & 1. Menebak harimau 2. Mengidentifikasi suku kata
+* **Cari Elemen di Canva:** `friendly tiger vector, cute little girl character`
+* **Ucapan:** "Aku sudah paham bunyi Ga untuk nama hewan gajah! Sekarang ada harimau loreng yang sedang duduk santai di sana. Apakah suku kata pertama harimau adalah bunyi Ha, Kakak?"
+
+#### Adegan 5 (Menit `00:46`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Ha & 1. Kata dasar Harimau 2. Bunyi suku kata Ha
+* **Cari Elemen di Canva:** `cute tiger flat, alphabet letter H A`
+* **Ucapan:** "Tepat sekali tebakanmu wahai adikku yang sangat pintar! Kita harus kompak bekerja sama menemukan semua suku kata! Gabungan huruf H dan A dibaca menjadi bunyi Ha!"
+
+#### Adegan 6 (Menit `01:01`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Bernalar Kritis & 1. Mengamati kancil 2. Menyebutkan bunyi awal
+* **Cari Elemen di Canva:** `cute deer mouse kancil, jungle background flat`
+* **Ucapan:** "Lihat Kakak, ada hewan kancil yang sangat lincah melompat! Apakah suku kata pertama kata kancil diawali bunyi Ka?"
+
+#### Adegan 7 (Menit `01:09`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Ka & 1. Kata dasar Kancil 2. Bunyi suku kata Ka
+* **Cari Elemen di Canva:** `cute kancil jumping, alphabet letter K A`
+* **Ucapan:** "Benar sekali, hewan kancil diawali dengan suku kata Ka! Kamu adalah anak mandiri yang cepat memahami pelajaran ini! Gabungan huruf K dan A dibaca menjadi bunyi Ka!"
+
+#### Adegan 8 (Menit `01:25`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Eksplorasi Bunyi & 1. Mendengar suara burung 2. Menebak suku kata
+* **Cari Elemen di Canva:** `cute singing bird on branch, forest vector`
+* **Ucapan:** "Sekarang ada burung cantik yang bernyanyi di atas dahan! Apakah suku kata pertama kata burung adalah bunyi Bu?"
+
+#### Adegan 9 (Menit `01:32`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Bu & 1. Kata dasar Burung 2. Bunyi suku kata Bu
+* **Cari Elemen di Canva:** `cute blue bird flat, alphabet letter B U`
+* **Ucapan:** "Pintar sekali tebakan adikku yang sangat rajin belajar ini! Huruf B dan huruf U dibaca menjadi bunyi Bu! Sekarang mari kita ulang kembali semua suku kata tadi!"
+
+#### Adegan 10 (Menit `01:47`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rangkuman Belajar & 1. Suku kata Ga Ha Ka Bu 2. Bangga berbahasa Indonesia
+* **Cari Elemen di Canva:** `happy children waving vector, educational jungle background`
+* **Ucapan:** "Hari ini kita belajar suku kata Ga, Ha, Ka, dan Bu! Belajar bahasa Indonesia ternyata sangat seru dan menyenangkan ya! Sampai jumpa di petualangan huruf ajaib berikutnya teman-teman!"
+
+---
+
 ## Fase B (Kelas 4) - Pendidikan Pancasila: Menjaga Norma di Masyarakat: Aksi Cilik Penegak Aturan di Kampung Damai
 *Kurikulum Merdeka | Dibuat: 11-12-2026 20:18 WIB | Durasi Audio: ±1.4 Menit*
 
