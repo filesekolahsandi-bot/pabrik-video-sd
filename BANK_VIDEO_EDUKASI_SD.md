@@ -1,3 +1,105 @@
+## Fase C (Kelas 6) - IPAS: Misi Penyelamatan Energi: Menjelajah Sumber Energi Alternatif Ramah Lingkungan di Kota Masa Depan
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 08:13 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261211_0813_Fase_C_Kelas_6_IPAS_Misi_Penyelamatan_Energi_Menjelajah.mp3`](./audio_siap_canva/20261211_0813_Fase_C_Kelas_6_IPAS_Misi_Penyelamatan_Energi_Menjelajah.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Misi Penyelamatan Energi: Menjelajah Sumber Energi Alternatif Ramah Lingkungan di Kota Masa Depan
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru serta Sahabat Belajar Fase C (Kelas 6)! 
+
+Selamat datang di petualangan seru Kurikulum Merdeka! Di video kali ini, kita akan menjalankan sebuah "Misi Penyelamatan Energi" untuk menyelamatkan kota masa depan dari krisis energi. Bersama-sama, kita akan menjelajahi berbagai sumber energi alternatif yang ramah lingkungan seperti tenaga surya, angin, air, dan biomassa, serta memahami pentingnya transisi energi untuk bumi kita tercinta.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengidentifikasi berbagai sumber energi alternatif yang ramah lingkungan, menganalisis peranannya dalam kehidupan sehari-hari, serta merancang solusi sederhana untuk menghemat energi demi masa depan bumi yang berkelanjutan.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+1. **Untuk Guru (Proyek Kelas):** *Maket "Eco-City" (Kota Ramah Lingkungan)*. Ajak siswa berkelompok membuat model kota mini dari barang bekas yang dilengkapi kincir angin mini, panel surya mainan (dari kertas/plastik), atau lampu LED tenaga surya sederhana untuk menunjukkan penerapan energi alternatif.
+2. **Untuk Orang Tua (Pendampingan di Rumah):** *Detektif Energi Rumah Tangga*. Ajak anak berkeliling rumah untuk mengaudit penggunaan listrik, mencari potensi pemborosan, dan bersama-sama membuat "Aturan Hemat Energi Keluarga" selama satu minggu ke depan.
+
+Dukung terus channel ini agar terus menghadirkan konten edukasi yang inspiratif. Jangan lupa untuk *Like, Comment, Subscribe*, dan bagikan video ini ke rekan pendidik atau orang tua lainnya!
+
+#KurikulumMerdeka #IPASKelas6 #EnergiAlternatif #BelajarMerdeka #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kota Masa Depan
+- Kota canggih dan bersih
+- Bebas polusi udara
+* **Cari Elemen di Canva:** `future city, eco friendly, green city`
+* **Ucapan:** "Halo Adik manis! Selamat datang di Kota Masa Depan yang keren dan ceria ini! Hari ini kita akan menjadi agen rahasia penyelamat bumi, siap berpetualang?"
+
+#### Adegan 2 (Menit `00:14`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pertanyaan Adik
+- Lampu kota sangat terang
+- Tidak ada asap hitam
+* **Cari Elemen di Canva:** `curious kid, smart boy, questioning`
+* **Ucapan:** "Wah, asyik sekali! Tapi Kak, mengapa lampu di kota ini bisa menyala sangat terang tanpa asap hitam seperti di rumahku ya?"
+
+#### Adegan 3 (Menit `00:22`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Energi Alternatif
+- Sumber daya terbarukan
+- Ramah lingkungan
+* **Cari Elemen di Canva:** `clean energy, wind turbine, solar panel`
+* **Ucapan:** "Hebat sekali rasa ingin tahumu! Itu karena kota ini menggunakan energi alternatif ramah lingkungan yang tidak akan pernah habis."
+
+#### Adegan 4 (Menit `00:33`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Baling-Baling Raksasa
+- Berada di atas gedung
+- Berputar tertiup angin
+* **Cari Elemen di Canva:** `wind energy, wind turbine vector, modern building`
+* **Ucapan:** "Oh begitu ya! Kalau baling-baling raksasa di atas gedung tinggi itu fungsinya untuk apa ya, Kak?"
+
+#### Adegan 5 (Menit `00:40`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Tenaga Bayu
+- Memanfaatkan angin
+- Menghasilkan listrik bersih
+* **Cari Elemen di Canva:** `wind power, renewable energy, electricity tower`
+* **Ucapan:** "Itu namanya Pembangkit Listrik Tenaga Bayu yang memanfaatkan hembusan angin untuk menghasilkan listrik bersih tanpa polusi."
+
+#### Adegan 6 (Menit `00:49`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Panel Surya
+- Berwarna hitam di atap
+- Menyerap cahaya matahari
+* **Cari Elemen di Canva:** `solar panel roof, sun energy, solar house`
+* **Ucapan:** "Hebat sekali angin bisa jadi listrik! Kalau panel surya hitam di atap rumah itu juga untuk menghasilkan listrik juga, Kak?"
+
+#### Adegan 7 (Menit `00:57`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Cara Kerja Surya
+- Menyerap cahaya matahari
+- Diubah jadi arus listrik
+* **Cari Elemen di Canva:** `solar energy system, sun rays, photovoltaic cell`
+* **Ucapan:** "Tepat sekali, Adik pintar! Panel surya menyerap cahaya matahari dan mengubahnya menjadi arus listrik untuk menyalakan semua peralatan di rumah."
+
+#### Adegan 8 (Menit `01:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Cinta Tanah Air
+- Merawat bumi
+- Gotong royong menjaga alam
+* **Cari Elemen di Canva:** `love earth, green earth, indonesia flag kids`
+* **Ucapan:** "Wah, kalau kita merawat bumi dengan memakai energi terbarukan ini, berarti kita sudah menunjukkan sikap cinta tanah air ya, Kak?"
+
+#### Adegan 9 (Menit `01:17`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pelajar Pancasila
+- Bernalar kritis
+- Berakhlak mulia pada alam
+* **Cari Elemen di Canva:** `pancasila kids, smart students, happy learning`
+* **Ucapan:** "Benar sekali! Sikap itu sesuai dengan Profil Pelajar Pancasila yaitu bernalar kritis dan berakhlak mulia terhadap alam semesta."
+
+#### Adegan 10 (Menit `01:29`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Misi Kita
+- Hemat energi di rumah
+- Bumi hijau selamanya
+* **Cari Elemen di Canva:** `saving energy, go green, kids mission`
+* **Ucapan:** "Ayo kita mulai misi penyelamatan energi ini di rumah kita sekarang juga agar bumi kita tetap hijau dan lestari selamanya!"
+
+---
+
 ## Fase B (Kelas 3) - Bahasa Indonesia: Menjelajah Hutan Dongeng: Petualangan Menemukan Pesan Moral dalam Cerita Fabel Nusantara
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 04:05 WIB | Durasi Audio: ±1.3 Menit*
 
