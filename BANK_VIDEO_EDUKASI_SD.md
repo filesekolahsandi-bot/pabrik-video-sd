@@ -1,3 +1,86 @@
+## Fase A (Kelas 1) - IPAS: Petualangan Panca Indera: Misteri Menemukan Suara Hutan yang Hilang
+*Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 12:31 WIB | Durasi Audio: ±1.2 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261211_1231_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_Me.mp3`](./audio_siap_canva/20261211_1231_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_Me.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan Kurikulum Merdeka untuk video pembelajaran IPAS Fase A (Kelas 1).
+
+***
+
+**Judul Video:** Petualangan Panca Indera: Misteri Menemukan Suara Hutan yang Hilang | IPAS Kelas 1 Fase A
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Sahabat Belajar! 
+Selamat datang di petualangan seru bersama Kurikulum Merdeka! Di video kali ini, kita akan membantu penjaga hutan menemukan kembali suara-suara alam yang hilang menggunakan kekuatan panca indera kita. Melalui video interaktif ini, anak-anak akan belajar mengenali fungsi bagian tubuh (panca indera) dengan cara yang menyenangkan.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik dapat mengenali, mendeskripsikan, dan memahami fungsi panca indera manusia (penglihatan, pendengaran, penciuman, pengecapan, dan peraba) serta menggunakannya untuk mengamati lingkungan sekitar.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas - *Mystery Box*):** 
+    Buatlah "Kotak Misteri" berisi benda-benda bertekstur atau beraroma berbeda (misal: jeruk, kapas, batu halus). Secara bergiliran, minta siswa menutup mata dan menebak benda di dalam kotak menggunakan indera peraba, penciuman, atau pendengaran tanpa melihatnya.
+*   **Untuk Orang Tua (Pendampingan di Rumah - *Jalan-Jalan Panca Indera*):** 
+    Ajak anak berjalan-jalan di halaman rumah atau taman terdekat. Mainkan permainan "Aku Mendengar / Aku Melihat". Minta anak menyebutkan 3 hal yang mereka dengar, 2 hal yang mereka lihat, dan 1 hal yang mereka raba selama perjalanan singkat tersebut.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE,** dan aktifkan lonceng notifikasinya agar tidak ketinggalan video petualangan belajar seru lainnya! Tulis di kolom komentar, apa suara favorit yang anak-anak temukan hari ini? 
+
+#KurikulumMerdeka #IPASKelas1 #PancaIndera #BelajarSeru #MerdekaBelajar
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Hutan | 1. Selamat Datang di Hutan | 2. Siapkan Panca Indera
+* **Cari Elemen di Canva:** `cartoon forest, cute guide, kids learning`
+* **Ucapan:** "Halo Adik manis! Selamat datang di hutan ajaib kita hari ini."
+
+#### Adegan 2 (Menit `00:07`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Hilang | 1. Hutan yang Sunyi | 2. Mencari Suara Ajaib
+* **Cari Elemen di Canva:** `quiet forest, sad kid, wonder expression`
+* **Ucapan:** "Kakak, hutan ini kok sepi sekali ya? Suara burung dan anginnya ke mana?"
+
+#### Adegan 3 (Menit `00:13`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Panca Indera | 1. Lima Alat Indera | 2. Mengenal Anggota Tubuh
+* **Cari Elemen di Canva:** `five senses body, cute cartoon kids, pointing finger`
+* **Ucapan:** "Tenang saja! Kita bisa menemukan suara itu dengan Panca Indera kita."
+
+#### Adegan 4 (Menit `00:20`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Anggota Tubuh | 1. Mata Telinga Hidung | 2. Kulit dan Lidah
+* **Cari Elemen di Canva:** `cute eyes, cute ears, cartoon nose`
+* **Ucapan:** "Wah, apa saja itu Kak? Aku sudah tidak sabar ingin tahu!"
+
+#### Adegan 5 (Menit `00:26`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Indera Pendengar | 1. Fungsi Telinga | 2. Mendengar Suara Alam
+* **Cari Elemen di Canva:** `listening ear, happy kids camping, nature sound`
+* **Ucapan:** "Pertama, gunakan telinga kita untuk mendengar suara sekecil apa pun. Itulah fungsi indera pendengar!"
+
+#### Adegan 6 (Menit `00:36`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Burung | 1. Telinga Hebat | 2. Suara Hewan Hutan
+* **Cari Elemen di Canva:** `cute little bird, tree branches, happy boy`
+* **Ucapan:** "Coba aku dengar... Oh, aku mendengar suara ciutan burung di atas pohon itu!"
+
+#### Adegan 7 (Menit `00:42`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong | 1. Profil Pelajar Pancasila | 2. Bekerja Bersama
+* **Cari Elemen di Canva:** `teamwork kids, helping each other, happy friends`
+* **Ucapan:** "Hebat sekali! Kerja sama yang baik membuat kita cepat menemukan suara hutan yang hilang."
+
+#### Adegan 8 (Menit `00:50`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hutan Ceria | 1. Suara Kembali | 2. Alam yang Indah
+* **Cari Elemen di Canva:** `joyful forest, singing birds, happy dancing kids`
+* **Ucapan:** "Hore! Sekarang semua suara di hutan sudah kembali ramai dan indah lagi!"
+
+#### Adegan 9 (Menit `00:56`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bersyukur pada Tuhan | 1. Profil Pelajar Pancasila | 2. Menjaga Alam
+* **Cari Elemen di Canva:** `praying kid, beautiful nature, loving earth`
+* **Ucapan:** "Ingat ya, kita harus selalu merawat alam ciptaan Tuhan dengan penuh rasa syukur."
+
+#### Adegan 10 (Menit `01:03`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa | 1. Belajar Itu Seru | 2. Sampai Jumpa Lagi
+* **Cari Elemen di Canva:** `waving goodbye, happy cartoon kids, smiling characters`
+* **Ucapan:** "Siap Kakak! Sampai jumpa di petualangan seru berikutnya ya teman-teman!"
+
+---
+
 ## Fase C (Kelas 6) - IPAS: Misi Penyelamatan Energi: Menjelajah Sumber Energi Alternatif Ramah Lingkungan di Kota Masa Depan
 *Kurikulum Merdeka (Gemini Native Audio) | Dibuat: 11-12-2026 08:13 WIB | Durasi Audio: ±1.6 Menit*
 
