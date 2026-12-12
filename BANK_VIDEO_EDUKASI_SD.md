@@ -1,3 +1,108 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Bunyi Huruf: Petualangan Suara Hewan di Hutan Rimba
+*Kurikulum Merdeka | Dibuat: 12-12-2026 12:14 WIB | Durasi Audio: ±1.8 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261212_1214_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Bunyi_Huruf_.mp3`](./audio_siap_canva/20261212_1214_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Bunyi_Huruf_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang siap pakai untuk materi Kurikulum Merdeka Bahasa Indonesia Fase A (Kelas 1):
+
+***
+
+**Judul Video:** Menjelajah Bunyi Huruf: Petualangan Suara Hewan di Hutan Rimba | Bahasa Indonesia Kelas 1 Kurikulum Merdeka
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Sahabat Belajar! 
+Selamat datang di petualangan seru bersama Kurikulum Merdeka! Di video ini, anak-anak kelas 1 (Fase A) akan diajak bertualang ke hutan rimba untuk mengenal dan membedakan bunyi huruf melalui suara-suara hewan yang unik dan menarik. Pembelajaran dirancang interaktif agar anak-anak lebih mudah memahami fonik (bunyi huruf) sebagai fondasi awal kemampuan membaca.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik mampu mengenali dan melafalkan bunyi huruf (fonik) dengan tepat.
+2. Peserta didik mampu mengaitkan bunyi huruf awal dengan nama-nama hewan.
+3. Peserta didik mampu menyimak dan menirukan suara/bunyi di sekitar dengan baik.
+
+💡 **Ide Aktivitas Proyek / Pendampingan untuk Guru & Orang Tua:**
+*   **Untuk Guru (Aktivitas Kelas): "Tebak Suara & Gerak Hewan"**
+    Guru memperdengarkan atau menirukan suara hewan tertentu (misal: "Moo" untuk Sapi). Siswa diminta mengangkat kartu huruf awal dari hewan tersebut (huruf 'S') sambil memperagakan gerakannya. Ini melatih koneksi antara auditori, visual, dan motorik anak.
+*   **Untuk Orang Tua (Pendampingan di Rumah): "Safari Berburu Huruf di Rumah"**
+    Ajak anak berkeliling rumah mencari benda-benda yang namanya berawalan dari bunyi huruf yang baru dipelajari (misal: huruf 'B' untuk Buku, Bantal, Botol). Minta anak menyebutkan bunyi huruf awalnya dengan nyaring. 
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Bagikan juga video ini kepada rekan guru dan orang tua murid yang membutuhkan.
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #BelajarMembaca #FaseA #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Jelajah Bunyi Huruf
+- Masuk hutan rimba
+- Dengar suara hewan
+* **Cari Elemen di Canva:** `jungle animal kids`
+* **Ucapan:** "Halo Adik manis! Ayo kita masuk ke dalam hutan rimba ajaib ini! Kita dengarkan suara hewan bersama-sama ya!"
+
+#### Adegan 2 (Menit `00:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Petualangan Seru
+- Cari hewan pertama
+- Siapkan telinga tajam
+* **Cari Elemen di Canva:** `happy kids forest`
+* **Ucapan:** "Wah, seru sekali Kak! Aku sudah tidak sabar mendengar suara hewan di sini! Hewan apa yang pertama kita temui?"
+
+#### Adegan 3 (Menit `00:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Tebak Suara
+- Dengar suara pohon
+- Temukan bunyi hewan
+* **Cari Elemen di Canva:** `big green tree`
+* **Ucapan:** "Coba dengar suara dari balik pohon besar itu! Suaranya mmm... mmm... bunyinya seperti apa ya?"
+
+#### Adegan 4 (Menit `00:34`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Sapi
+- Sapi makan rumput
+- Bunyi mooo mooo
+* **Cari Elemen di Canva:** `cute cow vector`
+* **Ucapan:** "Oh, aku tahu! Itu suara sapi yang sedang makan rumput segar! Bunyinya mooo... mooo... kan Kak?"
+
+#### Adegan 5 (Menit `00:46`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Belajar Huruf S
+- Huruf depan S
+- Bunyi huruf sss
+* **Cari Elemen di Canva:** `letter s alphabet`
+* **Ucapan:** "Tepat sekali Adik hebat! Kata sapi diawali dengan huruf S ya. Huruf S bunyinya sss... sss... coba tirukan!"
+
+#### Adegan 6 (Menit `01:02`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Menirukan Bunyi
+- Tirukan huruf S
+- Cari hewan lain
+* **Cari Elemen di Canva:** `cute cute animals`
+* **Ucapan:** "Sss... sss... sapi! Wah, mudah sekali ya Kak! Sekarang kita cari hewan apa lagi di sini?"
+
+#### Adegan 7 (Menit `01:15`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bebek Lucu
+- Lihat dahan pohon
+- Bebek di air
+* **Cari Elemen di Canva:** `cute yellow duck`
+* **Ucapan:** "Lihat ke atas dahan pohon itu! Ada bebek kecil yang lucu sedang berenang di air!"
+
+#### Adegan 8 (Menit `01:23`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Bebek
+- Bebek kwek kwek
+- Huruf depan B
+* **Cari Elemen di Canva:** `letter b alphabet`
+* **Ucapan:** "Bebek bersuara kwek kwek kwek! Kata bebek diawali dengan huruf B yang mudah diucapkannya!"
+
+#### Adegan 9 (Menit `01:30`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pelajar Pancasila
+- Sayang ciptaan Tuhan
+- Saling menghargai
+* **Cari Elemen di Canva:** `diverse kids happy`
+* **Ucapan:** "Pintar sekali Adikku! Kita harus saling menghargai semua hewan ciptaan Tuhan di hutan ini ya!"
+
+#### Adegan 10 (Menit `01:39`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hati Gembira
+- Belajar sambil main
+- Hati sangat senang
+* **Cari Elemen di Canva:** `kids learning school`
+* **Ucapan:** "Betul Kakak! Berkeliling hutan sambil belajar bunyi huruf sungguh sangat menyenangkan hatiku hari ini!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Dunia Huruf: Petualangan Menemukan Bunyi Hewan di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 12-12-2026 08:13 WIB | Durasi Audio: ±1.6 Menit*
 
