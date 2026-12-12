@@ -1,3 +1,90 @@
+## Fase A (Kelas 1) - IPAS: Petualangan Panca Indera: Misteri Kotak Ajaib Penuh Rasa dan Raba di Kelas
+*Kurikulum Merdeka | Dibuat: 12-12-2026 19:59 WIB | Durasi Audio: ±2.0 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261212_1959_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_Ko.mp3`](./audio_siap_canva/20261212_1959_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_Ko.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk Fase A (Kelas 1 SD):
+
+***
+
+**Judul Video:** 
+Petualangan Panca Indera: Misteri Kotak Ajaib Penuh Rasa dan Raba di Kelas 🎒👀👂🏽👅👃🏽✨
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel kami. 
+
+Di video kali ini, kita akan mengajak anak-anak kelas 1 SD (Fase A) dalam petualangan seru memecahkan "Misteri Kotak Ajaib"! Melalui kegiatan interaktif ini, siswa akan belajar mengenai Panca Indera dan fungsinya secara menyenangkan, kontekstual, dan mudah dipahami, selaras dengan semangat Kurikulum Merdeka.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui kegiatan eksplorasi "Kotak Ajaib", siswa dapat mengenal bagian-bagian panca indera (mata, telinga, hidung, lidah, dan kulit), memahami fungsi masing-masing indera, serta cara merawatnya dalam kehidupan sehari-hari.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+1. **Untuk Guru (Proyek Kelompok "Jelajah Rasa & Raba"):** 
+   Buatlah "Stasiun Panca Indera" di dalam kelas. Bagi siswa menjadi beberapa kelompok untuk menebak benda di dalam kotak tertutup hanya dengan meraba (kulit), menebak bau rempah di dalam botol (hidung), atau menebak suara hewan dari audio (telinga). Ini melatih kerja sama dan berpikir kritis.
+2. **Untuk Orang Tua (Pendampingan di Rumah "Wisata Dapur & Taman"):** 
+   Ajak anak bermain tebak rasa saat makan bersama (manis, asin, asam, pahit menggunakan lidah) atau mencium berbagai aroma tanaman di halaman rumah (bunga, daun mint, atau serai). Diskusikan bersama bagaimana tubuh kita bekerja mengindra dunia luar.
+
+Mari jadikan belajar sains sebagai petualangan yang menyenangkan! Jangan lupa untuk **Like, Comment, Subscribe, dan Share** video ini agar semakin banyak guru dan orang tua yang terbantu. 
+
+---
+
+#KurikulumMerdeka #IPASKelas1 #PancaIndera #BelajarMenyenangkan #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Kotak Ajaib Kelas; 1. Siap berpetualang 2. Belajar sambil bermain
+* **Cari Elemen di Canva:** `magic box, cute kids, classroom vector`
+* **Ucapan:** "Halo Adik manis! Selamat datang di kelas petualangan seru kita hari ini! Apakah kamu siap membongkar misteri Kotak Ajaib yang penuh warna ini?"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rasa Penasaran Tinggi; 1. Kotak misterius 2. Semangat belajar
+* **Cari Elemen di Canva:** `curious child, mystery box, school table`
+* **Ucapan:** "Asyik sekali! Aku sangat penasaran dengan isi kotak ajaib di meja itu Kak! Benda apa saja ya yang tersembunyi di dalam sana?"
+
+#### Adegan 3 (Menit `00:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Panca Indera Kita; 1. Lima alat tubuh 2. Karunia Tuhan YME
+* **Cari Elemen di Canva:** `five senses, human body, cute anatomy`
+* **Ucapan:** "Tunggu dulu Adik! Mari kita gunakan panca indera kita untuk menebak isinya! Panca indera apa saja yang kita miliki di tubuh kita?"
+
+#### Adegan 4 (Menit `00:36`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Anggota Panca Indera; 1. Mata melihat rasa 2. Kulit untuk meraba
+* **Cari Elemen di Canva:** `eyes nose ear, cute cartoon icons, kids learning`
+* **Ucapan:** "Oh aku ingat pelajaran kemarin! Kita punya mata, hidung, telinga, lidah, dan kulit! Semuanya sangat berguna untuk mengenali benda di sekitar!"
+
+#### Adegan 5 (Menit `00:48`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Indera Peraba; 1. Gunakan kulit tangan 2. Raba permukaan benda
+* **Cari Elemen di Canva:** `touching box, cute hand, sensory play`
+* **Ucapan:** "Hebat sekali ingatanmu! Sekarang coba masukkan tanganmu ke dalam kotak ajaib ini! Raba permukaannya dengan hati-hati dan tebak benda apa itu!"
+
+#### Adegan 6 (Menit `01:01`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Menebak Tekstur; 1. Kulit merasakan halus 2. Tekstur kapas lembut
+* **Cari Elemen di Canva:** `soft cotton, cute doll, happy child`
+* **Ucapan:** "Wah permukaannya sangat halus dan lembut sekali Kak! Rasanya seperti bulu boneka kesayanganku di rumah! Apakah ini kapas putih yang lembut?"
+
+#### Adegan 7 (Menit `01:12`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Manfaat Kulit; 1. Meraba tekstur benda 2. Bersyukur pada Tuhan
+* **Cari Elemen di Canva:** `sensitive touch, smiling kids, science class`
+* **Ucapan:** "Pintar sekali tebakanmu Adik! Kulit tangan kita adalah indera peraba yang hebat! Kita bisa merasakan benda kasar, halus, panas, atau dingin."
+
+#### Adegan 8 (Menit `01:27`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Indera Penciuman; 1. Hidung untuk mencium 2. Bau jeruk segar
+* **Cari Elemen di Canva:** `smelling fruit, cute nose, orange vector`
+* **Ucapan:** "Sekarang giliran aku mencium aroma dari kotak ini Kak! Hidungku mencium bau yang sangat harum seperti buah jeruk segar!"
+
+#### Adegan 9 (Menit `01:35`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Tubuh Sehat; 1. Syukur pada Tuhan 2. Menjaga panca indera
+* **Cari Elemen di Canva:** `healthy kids, praying children, thankful expression`
+* **Ucapan:** "Luar biasa! Hidung kita adalah indera penciuman untuk bau yang enak. Kita harus menjaga tubuh sehat sebagai wujud syukur kepada Tuhan."
+
+#### Adegan 10 (Menit `01:48`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Semangat Belajar; 1. Gotong royong ceria 2. Sampai jumpa lagi
+* **Cari Elemen di Canva:** `happy children, school celebration, graduation kids`
+* **Ucapan:** "Belajar panca indera hari ini sungguh sangat menyenangkan! Teman-teman di rumah ayo kita terus semangat belajar ilmu pengetahuan bersama ya!"
+
+---
+
 ## Fase A (Kelas 1) - IPAS: Misteri Panca Indera: Petualangan Menemukan Rahasia Rasa di Lidah Ajaib
 *Kurikulum Merdeka | Dibuat: 12-12-2026 16:15 WIB | Durasi Audio: ±1.0 Menit*
 
