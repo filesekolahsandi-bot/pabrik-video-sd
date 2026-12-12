@@ -1,3 +1,100 @@
+## Fase A (Kelas 1) - IPAS: Misteri Panca Indera: Petualangan Menemukan Rahasia Rasa di Lidah Ajaib
+*Kurikulum Merdeka | Dibuat: 12-12-2026 16:15 WIB | Durasi Audio: ±1.0 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261212_1615_Fase_A_Kelas_1_IPAS_Misteri_Panca_Indera_Petualangan_Me.mp3`](./audio_siap_canva/20261212_1615_Fase_A_Kelas_1_IPAS_Misteri_Panca_Indera_Petualangan_Me.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang siap pakai untuk materi IPAS Kelas 1 Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Misteri Panca Indera: Petualangan Menemukan Rahasia Rasa di Lidah Ajaib | IPAS Fase A Kelas 1
+
+**Deskripsi:**
+
+Halo Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di petualangan seru Kurikulum Merdeka. 
+
+Tahukah kamu bagaimana lidah kita bisa membedakan rasa manisnya es krim, asamnya jeruk, asinnya garam, hingga pahitnya obat? Di video ini, anak-anak akan diajak berpetualang bersama "Lidah Ajaib" untuk mengungkap rahasia indera pengecap. Belajar sains jadi terasa seperti permainan yang menyenangkan!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, peserta didik (Fase A - Kelas 1) dapat:
+1. Mengenal lidah sebagai bagian dari panca indera pengecap.
+2. Mengidentifikasi 4 rasa dasar (manis, asin, asam, pahit) pada makanan/minuman.
+3. Memahami fungsi panca indera dalam kehidupan sehari-hari sebagai bentuk rasa syukur kepada Tuhan Yang Maha Esa.
+
+💡 **2 Ide Aktivitas Proyek / Pendampingan (Untuk Guru & Orang Tua):**
+1. **"Uji Rasa Misterius" (Blind Taste Test):** 
+   Siapkan beberapa bahan makanan kecil yang aman (misal: sedikit gula, garam, air jeruk nipis, dan seduhan kopi encer). Tutup mata anak dengan kain, lalu minta mereka mencicipi menggunakan cotton bud dan menebak rasanya. Aktivitas ini melatih kepekaan indera pengecap sekaligus kemampuan observasi.
+2. **"Peta Lidah Kreatif":** 
+   Ajak anak menggambar bentuk lidah di selembar kertas. Beri warna atau tempelkan gambar makanan di area lidah yang sesuai dengan rasa yang paling dominan mereka rasakan (misal: menempelkan gambar permen di bagian depan lidah). Proyek seni ini memperkuat pemahaman konsep secara visual.
+
+Jangan lupa untuk Like, Subscribe, dan bagikan video ini agar semakin banyak anak Indonesia yang semangat belajar sains bersama! Tuliskan di kolom komentar, apa makanan kesukaanmu dan apa rasanya? 
+
+#KurikulumMerdeka #IPASKelas1 #PancaIndera #BelajarSains #MerdekaBelajar
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Waktunya Makan Siang
+Mengenal Rasa Makanan
+* **Cari Elemen di Canva:** `kids eating lunch vector`
+* **Ucapan:** "Halo Adik manis! Wah, hari ini kita mau makan apa ya?"
+
+#### Adegan 2 (Menit `00:07`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Jenis Rasa Unik
+Manis Asin Gurih
+* **Cari Elemen di Canva:** `sweet and salty snacks`
+* **Ucapan:** "Adik mau makan permen manis dan keripik asin yang gurih!"
+
+#### Adegan 3 (Menit `00:11`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bagian Tubuh Kita
+Menebak Panca Indera
+* **Cari Elemen di Canva:** `curious kids thinking`
+* **Ucapan:** "Coba tebak, bagian tubuh mana yang bisa merasakan semua itu?"
+
+#### Adegan 4 (Menit `00:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Lidah Ajaib
+Indera Pengecap Kita
+* **Cari Elemen di Canva:** `cute tongue cartoon`
+* **Ucapan:** "Jawabannya pasti lidah ajaib kita yang ada di dalam mulut!"
+
+#### Adegan 5 (Menit `00:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bintik Pengecap
+Permukaan Lidah Kita
+* **Cari Elemen di Canva:** `tongue anatomy kids`
+* **Ucapan:** "Pintar sekali! Lidah kita punya bintik kecil untuk mengecap rasa makanan."
+
+#### Adegan 6 (Menit `00:30`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Percobaan Rasa Baru
+Gula dan Garam
+* **Cari Elemen di Canva:** `kids doing science`
+* **Ucapan:** "Wah, seru sekali! Mari kita coba rasakan gula dan garam dapur!"
+
+#### Adegan 7 (Menit `00:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Rasa Gula Manis
+Rasa Garam Asin
+* **Cari Elemen di Canva:** `sugar and salt bowls`
+* **Ucapan:** "Wah, gula terasa manis dan garam terasa asin di lidah!"
+
+#### Adegan 8 (Menit `00:42`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rasa Obat Pahit
+Berhati-hatilah Selalu
+* **Cari Elemen di Canva:** `bitter medicine bottle`
+* **Ucapan:** "Kalau obat cair ini rasanya sangat pahit sekali di lidahku!"
+
+#### Adegan 9 (Menit `00:46`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bersyukur Pada Tuhan
+Profil Pancasila Hebat
+* **Cari Elemen di Canva:** `happy praying kids`
+* **Ucapan:** "Hebat! Kita harus bersyukur pada Tuhan atas nikmat panca indera."
+
+#### Adegan 10 (Menit `00:54`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa Lagi
+Belajar Bersama Kak Adik
+* **Cari Elemen di Canva:** `waving kids cartoon`
+* **Ucapan:** "Sampai jumpa teman-teman! Mari belajar sains yang menyenangkan bersama kami lagi!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Bunyi Huruf: Petualangan Suara Hewan di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 12-12-2026 12:14 WIB | Durasi Audio: ±1.8 Menit*
 
