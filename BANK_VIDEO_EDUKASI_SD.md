@@ -1,3 +1,89 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Rimba Huruf: Petualangan Menemukan Suku Kata Pertama di Hutan Binatang Ajaib
+*Kurikulum Merdeka | Dibuat: 13-12-2026 08:24 WIB | Durasi Audio: ±1.8 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261213_0824_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Rimba_Huruf_.mp3`](./audio_siap_canva/20261213_0824_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Rimba_Huruf_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan kebutuhan Kurikulum Merdeka untuk video pembelajaran Bahasa Indonesia Fase A (Kelas 1).
+
+***
+
+**Judul Video:** 
+Menjelajah Rimba Huruf: Petualangan Menemukan Suku Kata Pertama di Hutan Binatang Ajaib | Bahasa Indonesia Kelas 1
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di petualangan seru Kurikulum Merdeka! 🌿✨
+
+Melalui video pembelajaran ini, siswa Kelas 1 (Fase A) akan diajak bertualang ke "Hutan Binatang Ajaib" untuk mengenal bentuk huruf dan mulai merangkai suku kata pertamanya. Belajar membaca kini menjadi lebih mengasyikkan dengan metode visual yang interaktif dan ramah anak.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengenali bentuk dan bunyi huruf, serta mampu merangkai huruf-huruf tersebut menjadi suku kata (K-V: Konsonan-Vokal) yang bermakna, khususnya melalui nama-nama hewan di dalam hutan.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*(Dapat diaplikasikan oleh Guru di kelas atau Orang Tua di rumah)*
+1. **"Pohon Huruf" Kreatif:** 
+   Ajak anak membuat pohon dari kardus bekas atau kertas manila. Gunting bentuk daun dan tuliskan berbagai suku kata di atasnya. Anak-anak diminta memetik daun yang "jatuh" dan membacanya dengan lantang sesuai arahan.
+2. **Berburu Kartu Hewan Sembunyi:** 
+   Sembunyikan kartu bergambar hewan (misal: B-U-K-U, K-U-C-I-N-G) di beberapa sudut ruangan. Minta anak mencari kartu tersebut, lalu bersama-sama mengeja suku kata awalnya (contoh: K-U dari Kucing) sebagai bentuk penguatan materi secara kinestetik.
+
+Dukung terus channel ini agar terus menghadirkan konten edukasi yang inspiratif. Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasinya**, ya! Tuliskan di kolom komentar bagaimana keseruan anak-anak saat belajar hari ini. 
+
+#KurikulumMerdeka #BelajarMembaca #BahasaIndonesiaKelas1 #FaseA #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Huruf\n- Jelajah hutan ajaib\n- Temukan suku kata
+* **Cari Elemen di Canva:** `kids forest animals cartoon`
+* **Ucapan:** "Halo Adik manis! Kita akan menjelajah Hutan Binatang Ajaib hari ini! Apakah kamu sudah siap mencari suku kata pertama bersama Kakak?"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Monyet Cerdik\n- Binatang di pohon\n- Suara hewan lucu
+* **Cari Elemen di Canva:** `cute monkey tree`
+* **Ucapan:** "Aku sudah siap sekali Kak! Wah, lihat ada monyet lucu di pohon tinggi itu! Suara apa yang sedang dia keluarkan ya?"
+
+#### Adegan 3 (Menit `00:22`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Mo\n- Huruf M dan O\n- Bunyi mo monyet
+* **Cari Elemen di Canva:** `alphabet letter mo`
+* **Ucapan:** "Dengar baik-baik ya Adik! Monyet itu bersuara mo-mo-mo! Huruf M dan O jika disatukan menjadi suku kata mo!"
+
+#### Adegan 4 (Menit `00:34`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong\n- Membantu sesama\n- Profil Pancasila
+* **Cari Elemen di Canva:** `helping friends kids`
+* **Ucapan:** "Oh begitu caranya! Mo untuk monyet yang pintar memanjat pohon! Mari kita bantu monyet mencari pisang kesukaannya bersama-sama!"
+
+#### Adegan 5 (Menit `00:44`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Jalan Setapak\n- Menyusuri hutan\n- Semangat belajar
+* **Cari Elemen di Canva:** `forest path cartoon`
+* **Ucapan:** "Pintar sekali Adikku sayang! Sikap suka menolong itu sesuai nilai Profil Pelajar Pancasila loh! Jalan lagi yuk menyusuri jalan setapak ini!"
+
+#### Adegan 6 (Menit `00:57`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan Besar\n- Belalai panjang\n- Di balik semak
+* **Cari Elemen di Canva:** `cute elephant bushes`
+* **Ucapan:** "Aduh Kak, lihat ke dalam semak-semak itu! Ada hewan bertubuh besar dengan belalai yang sangat panjang sekali! Siapa dia ya?"
+
+#### Adegan 7 (Menit `01:07`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Ga\n- Huruf G dan A\n- Bunyi ga gajah
+* **Cari Elemen di Canva:** `alphabet letter ga`
+* **Ucapan:** "Itulah gajah yang gagah berani! Kata gajah diawali dengan huruf G dan A! Mari kita ebut bersama menjadi suku kata ga!"
+
+#### Adegan 8 (Menit `01:20`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gajah Ramah\n- Menyapa teman\n- Ide menggambar
+* **Cari Elemen di Canva:** `friendly elephant kids`
+* **Ucapan:** "Wah, gajah itu menyapa kita dengan ramah! Aku jadi ingin menggambar gajah lucu di buku tulisku nanti!"
+
+#### Adegan 9 (Menit `01:28`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Evaluasi Belajar\n- Suku kata mo\n- Suku kata ga
+* **Cari Elemen di Canva:** `happy kids learning`
+* **Ucapan:** "Hebat hebat hebat! Kamu sudah bisa menemukan suku kata mo dan ga hari ini! Petualangan kita sungguh menyenangkan dan penuh ilmu baru!"
+
+#### Adegan 10 (Menit `01:41`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Penutup Ceria\n- Sampai jumpa\n- Belajar itu seru
+* **Cari Elemen di Canva:** `waving kids goodbye`
+* **Ucapan:** "Terima kasih ya Kakak tersayang! Sampai jumpa di petualangan seru berikutnya di Hutan Binatang Ajaib! Dadah semuanya!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menemukan Bunyi Unik Hewan di Kebun Binatang Nusantara
 *Kurikulum Merdeka | Dibuat: 13-12-2026 03:55 WIB | Durasi Audio: ±1.6 Menit*
 
