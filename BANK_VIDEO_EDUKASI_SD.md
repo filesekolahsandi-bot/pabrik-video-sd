@@ -1,3 +1,115 @@
+## Fase B (Kelas 4) - Matematika: Misteri Kelipatan dan Faktor: Petualangan Membagi Ransum Pendaki di Puncak Gunung Rinjani
+*Kurikulum Merdeka | Dibuat: 13-12-2026 23:59 WIB | Durasi Audio: ±2.1 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261213_2359_Fase_B_Kelas_4_Matematika_Misteri_Kelipatan_dan_Faktor_.mp3`](./audio_siap_canva/20261213_2359_Fase_B_Kelas_4_Matematika_Misteri_Kelipatan_dan_Faktor_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk Fase B (Kelas 4 SD):
+
+***
+
+**Judul Video:** 
+Misteri Kelipatan dan Faktor: Petualangan Membagi Ransum Pendaki di Puncak Gunung Rinjani | Matematika Kelas 4 Fase B
+
+**Deskripsi:**
+
+Halo, Sahabat Belajar! 🎒🏔️
+Pernahkah kamu membayangkan bagaimana para pendaki gunung membagi persediaan makanan mereka secara adil sebelum mendaki puncak tertinggi? 
+
+Di video ini, kita akan berpetualang ke Gunung Rinjani bersama Tim Pendaki Cilik untuk memecahkan "Misteri Kelipatan dan Faktor". Belajar matematika jadi terasa seperti petualangan nyata! Melalui kisah ini, siswa Kelas 4 (Fase B) akan memahami konsep kelipatan dan faktor bilangan dengan cara yang seru, visual, dan mudah diaplikasikan dalam kehidupan sehari-hari.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa diharapkan mampu:
+1. Menjelaskan dan menentukan kelipatan suatu bilangan cacah.
+2. Menjelaskan dan menentukan faktor suatu bilangan cacah.
+3. Menyelesaikan masalah kontekstual sehari-hari yang berkaitan dengan kelipatan dan faktor.
+
+🛠️ **Ide Aktivitas Proyek & Pendampingan:**
+
+*   **Untuk Guru (Aktivitas Kelas/Proyek Kelompok):**
+    *   *Judul Proyek: "Logistik Pendakian Rinjani"*
+    *   Bentuk kelompok, lalu berikan setiap kelompok sejumlah "bekal" (bisa menggunakan biji-bijian, kelereng, atau stik es krim sejumlah tertentu, misalnya 24 buah). Minta siswa untuk membagi rata bekal tersebut ke dalam beberapa kantong plastik untuk mengetahui semua kemungkinan *faktor* dari 24. Untuk *kelipatan*, buat permainan estafet langkah kaki pendaki (misalnya: setiap kelipatan 4, siswa harus berteriak "Puncak!").
+*   **Untuk Orang Tua (Pendampingan di Rumah):**
+    *   *Judul Aktivitas: "Membagi Bekal Piknik Keluarga"*
+    *   Ajak anak berbelanja atau menyiapkan camilan bersama (misalnya 12 buah kue). Tanyakan kepada anak: *"Jika kita ingin membaginya ke dalam 2 kotak sama rata, berapa isi tiap kotak? Bagaimana kalau 3 kotak?"* Cara ini membantu anak memahami konsep *faktor* secara visual dari benda-benda di dapur.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan NYALAKAN LONCENG NOTIFIKASI** agar tidak ketinggalan petualangan matematika seru berikutnya! Tulis di kolom komentar jika kamu punya pertanyaan seputar materi ini.
+
+#KurikulumMerdeka #MatematikaKelas4 #FaseB #KelipatanDanFaktor #BelajarSeru
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Persiapan Pendakian Rinjani
+- Menyiapkan ransum makanan
+- Menghitung jumlah perbekalan
+* **Cari Elemen di Canva:** `mountain camping, hiking backpack`
+* **Ucapan:** "Halo Adik manis! Kita sudah sampai di kaki Gunung Rinjani untuk berkemah! Tas ransum pendakian kita harus dibagi rata sebelum mulai mendaki ya!"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Misteri Ransum Makanan
+- Membawa biskuit cokelat
+- Membagi isi kantong
+* **Cari Elemen di Canva:** `chocolate biscuit, snack bag`
+* **Ucapan:** "Siap Kakak! Aku membawa banyak biskuit cokelat lezat di dalam tas ransumku! Berapa banyak biskuit yang harus kita masukkan ke dalam setiap kantong plastik?"
+
+#### Adegan 3 (Menit `00:24`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Apa Itu Kelipatan?
+- Hasil kali bilangan asli
+- Urutan angka berlipat
+* **Cari Elemen di Canva:** `math number, cute multiplication`
+* **Ucapan:** "Mari kita pelajari kelipatan bilangan matematika agar pembagiannya menjadi adil! Kelipatan adalah hasil kali suatu bilangan dengan bilangan asli secara berurutan."
+
+#### Adegan 4 (Menit `00:38`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Contoh Kelipatan Dua
+- Angka dua dan empat
+- Kelanjutan angka genap
+* **Cari Elemen di Canva:** `counting numbers, kids learning math`
+* **Ucapan:** "Oh begitu ya Kak! Kalau kelipatan angka dua berarti isinya dua, empat, enam, dan seterusnya ya? Wah, aku sudah mulai paham sekarang!"
+
+#### Adegan 5 (Menit `00:50`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mengenal Faktor Bilangan
+- Bilangan pembagi habis
+- Angka pembagi mutlak
+* **Cari Elemen di Canva:** `cute math symbol, division sign`
+* **Ucapan:** "Tepat sekali Adik hebat! Sekarang giliran kita memecahkan misteri faktor bilangan untuk membagi barang pendakian. Faktor adalah bilangan yang habis membagi suatu angka tertentu."
+
+#### Adegan 6 (Menit `01:06`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tantangan Dua Belas Biskuit
+- Jumlah biskuit total
+- Berbagi dengan adil
+* **Cari Elemen di Canva:** `sharing food, friends camping`
+* **Ucapan:** "Kalau Kakak punya dua belas biskuit, siapa saja teman pendaki yang bisa mendapat bagian sama banyak? Mari kita hitung bersama dengan teliti dan riang gembira!"
+
+#### Adegan 7 (Menit `01:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Faktor Angka Dua Belas
+- Pembagi angka dua belas
+- Daftar angka lengkap
+* **Cari Elemen di Canva:** `smart student, number block`
+* **Ucapan:** "Angka dua belas bisa dibagi dengan satu, dua, tiga, empat, enam, dan dua belas! Inilah yang dinamakan faktor dari bilangan dua belas, Adikku tersayang!"
+
+#### Adegan 8 (Menit `01:32`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Nilai Pancasila Gotong Royong
+- Bekerja sama kelompok
+- Menyelesaikan tugas bersama
+* **Cari Elemen di Canva:** `teamwork kids, helping each other`
+* **Ucapan:** "Hebat sekali matematika itu ya Kak! Kita bisa bekerja sama menyelesaikan masalah pembagian perbekalan ini dengan gotong royong yang sangat menyenangkan."
+
+#### Adegan 9 (Menit `01:41`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Manfaat Gotong Royong
+- Pekerjaan menjadi ringan
+- Selesai lebih cepat
+* **Cari Elemen di Canva:** `happy hikers, teamwork mountain`
+* **Ucapan:** "Betul sekali Adikku tercinta! Gotong royong membuat semua pekerjaan berat terasa menjadi sangat ringan. Ransum pendakian kita sudah siap dibawa mendaki gunung sekarang!"
+
+#### Adegan 10 (Menit `01:56`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Petualangan Selesai
+- Siap mendaki puncak
+- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `summit celebration, happy kids mountain`
+* **Ucapan:** "Yey pendakian ke puncak Gunung Rinjani siap dimulai! Sampai jumpa lagi teman-teman dalam petualangan matematika seru berikutnya ya!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Hewan: Menirukan Bunyi Unik di Kebun Binatang Ria
 *Kurikulum Merdeka | Dibuat: 13-12-2026 16:39 WIB | Durasi Audio: ±1.8 Menit*
 
