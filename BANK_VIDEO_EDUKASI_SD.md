@@ -1,3 +1,118 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menemukan Harta Karun Suku Kata di Kamar Tidur
+*Kurikulum Merdeka | Dibuat: 14-12-2026 03:47 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261214_0347_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3`](./audio_siap_canva/20261214_0347_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, rapi, dan sesuai dengan standar Kurikulum Merdeka:
+
+---
+
+🎬 **Petualangan Suara Huruf: Menemukan Harta Karun Suku Kata di Kamar Tidur** 🖈✨
+*Bahasa Indonesia - Fase A (Kelas 1 SD) | Kurikulum Merdeka*
+
+Halo Sahabat Edukasi dan Teman-Teman Kecil! 🖐️
+Selamat datang di petualangan membaca yang seru! Kali ini, kita akan menjadi "Detektif Kata" dan menjelajahi kamar tidur untuk menemukan harta karun berupa suara huruf dan suku kata. 
+
+Lewat video interaktif ini, belajar membaca tidak lagi membosankan! Anak-anak akan diajak mengenali bunyi huruf, merangkainya menjadi suku kata, hingga membaca nama benda-benda yang ada di sekitar kamar mereka (seperti: **ka-sur**, **ban-tal**, **me-ja**). Yuk, tonton videonya sampai selesai dan temukan semua harta karunnya! 💎📚
+
+---
+
+🎯 **Tujuan Pembelajaran:**
+1. **Mengenal & Merangkai:** Peserta didik mampu mengenali bunyi huruf (fonik) dan merangkainya menjadi suku kata sederhana dengan tepat.
+2. **Pengayaan Kosakata:** Peserta didik dapat mengidentifikasi dan membaca nama benda-benda di lingkungan terdekat (kamar tidur) secara mandiri dan percaya diri.
+
+---
+
+💡 **2 Ide Aktivitas Proyek / Pendampingan (Untuk Guru & Orang Tua):**
+
+📍 **1. Aktivitas Rumah (Orang Tua): *"Berburu Harta Karun Label Kamar"***
+* **Cara Bermain:** Orang tua menyiapkan kartu-kartu suku kata (contoh: *BAN* - *TAL*, *GU* - *LING*). Sembunyikan kartu tersebut di area kamar tidur. Minta anak menemukan pasangan suku kata yang tepat, membacanya nyaring-nyaring, lalu menempelkannya pada benda yang sesuai. 
+* **Manfaat:** Melatih sensorik, koordinasi gerak, dan pemahaman membaca berbasis benda nyata (*realia*).
+
+📍 **2. Aktivitas Sekolah (Guru): *"Denah Kamar Impianku"***
+* **Cara Bermain:** Guru meminta siswa menggambar benda kesayangan di kamar tidur mereka pada selembar kertas. Di bawah gambar, siswa diminta melengkapi titik-titik suku kata yang hilang (contoh: *Me - ...* [ja], *Ja - ...* [m]). Setelah selesai, siswa menceritakan gambarnya di depan kelas.
+* **Manfaat:** Melatih kreativitas, menulis permulaan, serta keberanian berbicara (aspek berbicara dan mempresentasikan).
+
+---
+
+👍 Jangan lupa untuk **LIKE, SHARE, dan SUBSCRIBE** agar tidak ketinggalan video pembelajaran seru lainnya! Selamat belajar! 🚀🌟
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #MediaPembelajaranSD
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Kamar Tidur
+• Mencari harta karun suku kata
+• Belajar membaca bersama Kakak
+* **Cari Elemen di Canva:** `kids bedroom, treasure chest, happy boy girl`
+* **Ucapan:** "Halo Adik manis! Hari ini kita berpetualang mencari harta karun di kamar tidur! Harta karun apa yang kita cari ya?"
+
+#### Adegan 2 (Menit `00:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kotak Misterius
+• Kotak di atas tempat tidur
+• Berisi teka-teki kata ajaib
+* **Cari Elemen di Canva:** `mystery box, bed room, curious kids`
+* **Ucapan:** "Hore! Aku suka berpetualang! Lihat Kakak, ada kotak misterius di atas tempat tidur! Buka sekarang yuk!"
+
+#### Adegan 3 (Menit `00:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Ba
+• Huruf B dan A
+• Menemukan benda berawalan ba
+* **Cari Elemen di Canva:** `alphabet letters, b letter, kids learning`
+* **Ucapan:** "Wah benar sekali! Petunjuk pertama adalah huruf B dan A dibaca ba. Benda apa di kamar yang berawalan ba ya?"
+
+#### Adegan 4 (Menit `00:35`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Menemukan Bantal
+• Bantal tidur yang empuk
+• Kata bantal berawalan ba
+* **Cari Elemen di Canva:** `soft pillow, bed, cute bedroom`
+* **Ucapan:** "Aku tahu jawabannya! Itu adalah bantal empuk tempat aku tidur setiap malam! Benar kan Kak?"
+
+#### Adegan 5 (Menit `00:43`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pujian Hebat
+• Adik anak yang pintar
+• Sikap gemar belajar bersama
+* **Cari Elemen di Canva:** `smart kids, thumbs up, cheerful siblings`
+* **Ucapan:** "Hebat sekali Adikku! Kamu sangat pintar menebak benda itu. Sekarang kita cari petunjuk kedua ya!"
+
+#### Adegan 6 (Menit `00:54`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suku Kata Bu
+• Huruf B dan U
+• Mencari benda buku cerita
+* **Cari Elemen di Canva:** `letter b, alphabet vector, reading book`
+* **Ucapan:** "Petunjuk kedua adalah huruf B dan U dibaca bu! Benda apa lagi ya di kamar ini?"
+
+#### Adegan 7 (Menit `01:01`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Meja Belajar
+• Tempat menyimpan buku
+• Rajin belajar setiap hari
+* **Cari Elemen di Canva:** `study desk, colorful books, school supplies`
+* **Ucapan:** "Coba lihat di atas meja belajar itu! Ada benda bersampul warna merah yang sangat menarik!"
+
+#### Adegan 8 (Menit `01:10`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Membaca Buku
+• Suku kata bu dan ku
+• Menjadi anak yang rajin
+* **Cari Elemen di Canva:** `reading book, cute kid reading, story book`
+* **Ucapan:** "Itu buku cerita bergambar kesayanganku! Kata bu dan kata ku dibaca buku! Aku suka membaca buku!"
+
+#### Adegan 9 (Menit `01:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Harta Karun Ketemu
+• Menyelesaikan misi belajar
+• Profil Pelajar Pancasila mandiri
+* **Cari Elemen di Canva:** `treasure found, success kids, gold coins`
+* **Ucapan:** "Kita berhasil menemukan semua harta karun suku kata hari ini! Kamu anak hebat yang mandiri!"
+
+#### Adegan 10 (Menit `01:28`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Penutup Ceria
+• Belajar membaca itu seru
+• Sampai jumpa di petualangan lain
+* **Cari Elemen di Canva:** `waving goodbye, happy kids, colorful confetti`
+* **Ucapan:** "Belajar membaca suku kata ternyata sangat seru dan menyenangkan! Sampai jumpa di petualangan seru berikutnya ya!"
+
+---
+
 ## Fase B (Kelas 4) - Matematika: Misteri Kelipatan dan Faktor: Petualangan Membagi Ransum Pendaki di Puncak Gunung Rinjani
 *Kurikulum Merdeka | Dibuat: 13-12-2026 23:59 WIB | Durasi Audio: ±2.1 Menit*
 
