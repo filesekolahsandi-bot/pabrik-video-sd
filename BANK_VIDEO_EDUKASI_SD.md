@@ -1,3 +1,88 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Hewan: Menirukan Bunyi Unik di Hutan Rimba
+*Kurikulum Merdeka | Dibuat: 13-12-2026 12:55 WIB | Durasi Audio: ±1.8 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261213_1255_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Hewan.mp3`](./audio_siap_canva/20261213_1255_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Hewan.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan Kurikulum Merdeka untuk video pembelajaran Bahasa Indonesia Kelas 1.
+
+***
+
+**Judul Video:** Petualangan Suara Hewan: Menirukan Bunyi Unik di Hutan Rimba | Bahasa Indonesia Kelas 1 (Fase A)
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Sahabat Belajar! 
+Selamat datang di petualangan seru ke Hutan Rimba! Melalui video pembelajaran Kurikulum Merdeka Fase A (Kelas 1) ini, anak-anak akan diajak mengenal berbagai hewan dan menirukan bunyi unik mereka. Kegiatan ini dirancang menyenangkan untuk melatih kemampuan menyimak, melafalkan bunyi bahasa (fonem), dan memperkaya kosa kata anak secara interaktif.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Siswa mampu menyimak dan mengidentifikasi berbagai suara/bunyi hewan di lingkungan sekitar.
+2. Siswa mampu melafalkan bunyi bahasa (suara hewan) dengan artikulasi yang jelas.
+3. Siswa mampu mengaitkan nama hewan dengan bunyi yang dihasilkannya.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas - Bermain Peran "Kebun Binatang"):** Ajak siswa membuat topeng hewan sederhana dari kertas. Secara bergiliran, minta siswa maju ke depan kelas memperagakan gerakan hewan tersebut dan mengeluarkan suaranya, sementara teman sekelas menebak nama hewannya. Ini melatih kepercayaan diri dan kemampuan berbicara (lisan).
+*   **Untuk Orang Tua (Pendampingan di Rumah - "Safari Suara di Rumah"):** Ajak anak mencari benda-benda atau hewan peliharaan di sekitar rumah, lalu tirukan bunyinya bersama-sama (misal: kucing *meong*, blender *brrrr*, pintu *kriek*). Diskusikan perbedaan suara tersebut untuk melatih kepekaan pendengaran anak.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Tulis di kolom komentar hewan apa yang paling disukai si kecil, ya! 
+
+---
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarSambilBermain #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Hutan Rimba\n1. Mengenal suara hewan\n2. Belajar sambil bermain
+* **Cari Elemen di Canva:** `forest animals cute, jungle trees vector`
+* **Ucapan:** "Halo Adik manis! Hari ini kita berpetualang ke hutan rimba yuk! Kita akan mendengarkan berbagai bunyi hewan yang unik sekali!"
+
+#### Adegan 2 (Menit `00:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Berpetualang\n1. Semangat belajar baru\n2. Mendengar suara hewan
+* **Cari Elemen di Canva:** `happy kids walking, adventure cute`
+* **Ucapan:** "Wah, seru sekali Kakak! Adik sudah siap mendengar suara hewan di hutan! Hewan apa yang pertama kita temui?"
+
+#### Adegan 3 (Menit `00:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara Gajah\n1. Gajah berbelalai panjang\n2. Menirukan suara trompet
+* **Cari Elemen di Canva:** `cute elephant vector, friendly elephant`
+* **Ucapan:** "Coba dengar suara itu! Ada hewan berbelalai panjang yang sedang berjalan! Bagaimana bunyi terompet gajah yang besar itu?"
+
+#### Adegan 4 (Menit `00:33`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Menirukan Gajah\n1. Suara keras dan unik\n2. Berani mencoba hal baru
+* **Cari Elemen di Canva:** `kids shouting happy, cute toddler smiling`
+* **Ucapan:** "Oh, itu suara gajah yang hebat! Adik bisa tirukan bunyinya, tut, tut, troet! Hebat kan Kakak suaranya?"
+
+#### Adegan 5 (Menit `00:44`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mandiri dan Berani\n1. Percaya diri bersuara\n2. Semangat belajar mandiri
+* **Cari Elemen di Canva:** `star badge vector, gold star cute`
+* **Ucapan:** "Hebat sekali Adikku! Sikap berani mencoba ini sesuai nilai Profil Pelajar Pancasila mandiri! Ayo kita cari hewan lain lagi!"
+
+#### Adegan 6 (Menit `00:56`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan di Pohon\n1. Suka melompat lincah\n2. Monyet si pemanjat
+* **Cari Elemen di Canva:** `cute monkey vector, banana tree cute`
+* **Ucapan:** "Lihat di atas pohon tinggi itu! Ada hewan lucu yang suka melompat! Hewan apa yang suka makan pisang itu?"
+
+#### Adegan 7 (Menit `01:05`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara Monyet\n1. Monyet sangat lincah\n2. Menirukan bunyi monyet
+* **Cari Elemen di Canva:** `funny monkey cute, jungle leaves vector`
+* **Ucapan:** "Benar sekali, itu adalah monyet yang lincah! Mari kita tirukan suara monyet bersama-sama, uk, uk, ah, ah!"
+
+#### Adegan 8 (Menit `01:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong\n1. Belajar bersama Kakak\n2. Saling menghargai teman
+* **Cari Elemen di Canva:** `kids playing together, happy friends cute`
+* **Ucapan:** "Seru sekali menirukan suara hewan bersama Kakak! Kita harus saling menghargai kegemaran teman kita juga ya!"
+
+#### Adegan 9 (Menit `01:25`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Cinta Lingkungan\n1. Hutan ciptaan Tuhan\n2. Bersyukur pada alam
+* **Cari Elemen di Canva:** `nature landscape cute, green forest vector`
+* **Ucapan:** "Betul sekali Adik pintar! Menjaga kebersamaan ini sesuai nilai gotong royong dan bernalar kritis! Hutan ini ciptaan Tuhan yang indah!"
+
+#### Adegan 10 (Menit `01:38`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Akhir Petualangan\n1. Menjaga alam sekitar\n2. Sampai jumpa lagi
+* **Cari Elemen di Canva:** `waving kids cute, goodbye vector`
+* **Ucapan:** "Mari kita jaga kelestarian hutan dan hewan bersama! Sampai jumpa di petualangan seru berikutnya teman-teman!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Rimba Huruf: Petualangan Menemukan Suku Kata Pertama di Hutan Binatang Ajaib
 *Kurikulum Merdeka | Dibuat: 13-12-2026 08:24 WIB | Durasi Audio: ±1.8 Menit*
 
