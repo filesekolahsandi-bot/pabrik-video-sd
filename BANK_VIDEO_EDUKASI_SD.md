@@ -1,3 +1,107 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Dunia Bunyi: Petualangan Menemukan Huruf Vokal di Hutan Rimba
+*Kurikulum Merdeka | Dibuat: 14-12-2026 20:43 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261214_2043_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Dunia_Bunyi_.mp3`](./audio_siap_canva/20261214_2043_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Dunia_Bunyi_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube untuk materi Kurikulum Merdeka Bahasa Indonesia Fase A (Kelas 1) yang menarik dan informatif:
+
+***
+
+**Judul Video:** Menjelajah Dunia Bunyi: Petualangan Menemukan Huruf Vokal di Hutan Rimba | Bahasa Indonesia Kelas 1 (Fase A)
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di petualangan seru Kurikulum Merdeka. 
+
+Di video ini, siswa kelas 1 (Fase A) akan diajak bertualang ke "Hutan Rimba" untuk mengenal dunia bunyi dan fokus pada pengenalan huruf vokal (A, I, U, E, O). Melalui metode audiovisual yang interaktif, anak-anak akan belajar mendengarkan bunyi, melafalkan, hingga menemukan huruf vokal dalam kata-kata sederhana dengan cara yang menyenangkan.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik mampu mengenali dan membedakan berbagai bunyi di lingkungan sekitar.
+2. Peserta didik mampu mengidentifikasi, melafalkan, dan menuliskan huruf vokal (A, I, U, E, O) dengan tepat.
+
+💡 **2 Ide Aktivitas Proyek/Pendampingan (untuk Guru & Orang Tua):**
+1. **"Safari Huruf Vokal di Rumah/Sekolah" (Aktivitas Proyek Mandiri):** 
+   Ajak anak berburu benda-benda di sekitar rumah atau kelas yang namanya diawali atau mengandung huruf vokal tertentu (Contoh: Buku untuk huruf U, Apel untuk huruf A). Minta anak menempelkan kertas bertuliskan huruf vokal pada benda tersebut.
+2. **"Tebak Suara Hutan" (Aktivitas Pendampingan Interaktif):** 
+   Putar berbagai rekaman suara hewan atau alam. Minta anak menirukan bunyinya, lalu sebutkan nama hewan tersebut dan bimbing anak untuk mengidentifikasi huruf vokal apa saja yang ada pada nama hewan itu (Contoh: S-**A**-NG-G-**U**-R = A dan U).
+
+Jangan lupa untuk *Like*, *Subscribe*, dan aktifkan lonceng notifikasi agar tidak ketinggalan video pembelajaran seru lainnya dari channel ini! Bagikan juga video ini kepada rekan guru dan orang tua murid lainnya.
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Hutan Bunyi
+- Masuk ke hutan rimba
+- Menemukan berbagai suara hewan
+* **Cari Elemen di Canva:** `jungle tree cartoon, cute kids walking`
+* **Ucapan:** "Halo Adik manis! Ayo kita masuk ke dalam Hutan Rimba Bunyi! Kita cari suara hewan yang unik hari ini ya?"
+
+#### Adegan 2 (Menit `00:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Burung
+- Burung bernyanyi di pohon
+- Menirukan suara alam
+* **Cari Elemen di Canva:** `cute bird vector, green forest canopy`
+* **Ucapan:** "Wah, seru sekali Kakak! Dengar itu, ada suara burung bernyanyi merdu di atas pohon! Burung apa itu ya?"
+
+#### Adegan 3 (Menit `00:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Huruf Vokal A
+- Mengenal huruf A
+- Burung hantu bijak
+* **Cari Elemen di Canva:** `cute owl cartoon, alphabet letter a`
+* **Ucapan:** "Itu suara burung hantu! Coba ucapkan huruf A bersama Kakak. A untuk burung hantu yang bijak!"
+
+#### Adegan 4 (Menit `00:31`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Profil Pancasila Mandiri
+- Berani mencari sendiri
+- Semangat belajar tinggi
+* **Cari Elemen di Canva:** `happy child exploring, magnifying glass`
+* **Ucapan:** "Aku bisa! Aaa! Wah, kita tunjukkan sifat mandiri dengan mencari huruf vokal sendiri ya Kak!"
+
+#### Adegan 5 (Menit `00:41`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara di Sungai
+- Menuju ke tepi sungai
+- Mendengar suara hewan lain
+* **Cari Elemen di Canva:** `river stream cartoon, cute monkey vector`
+* **Ucapan:** "Pintar sekali Adikku! Sekarang dengar suara di dekat sungai itu! Suara apakah yang berbunyi eek eek?"
+
+#### Adegan 6 (Menit `00:51`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Huruf Vokal E
+- Mengenal huruf E
+- Ekor monyet panjang
+* **Cari Elemen di Canva:** `cute monkey hanging, alphabet letter e`
+* **Ucapan:** "Itu suara monyet lucu di dahan pohon! Huruf apa yang ada di awal kata Ekor monyet?"
+
+#### Adegan 7 (Menit `00:58`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong Belajar
+- Saling membantu mengeja
+- Belajar bersama lebih seru
+* **Cari Elemen di Canva:** `kids teamwork cartoon, happy friends smiling`
+* **Ucapan:** "Tepat sekali Adik! Huruf E untuk ekor monyet! Kita saling membantu mengeja huruf ini dengan gembira ya!"
+
+#### Adegan 8 (Menit `01:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Beruang dan Madu
+- Beruang makan madu
+- Goa batu di hutan
+* **Cari Elemen di Canva:** `cute bear eating honey, rock cave cartoon`
+* **Ucapan:** "Lihat Kakak! Ada beruang besar sedang makan madu manis di dekat goa batu yang gelap itu!"
+
+#### Adegan 9 (Menit `01:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Huruf Vokal I
+- Mengenal huruf I
+- Beruang hitam hebat
+* **Cari Elemen di Canva:** `cute bear vector, alphabet letter i`
+* **Ucapan:** "Betul Adik! Huruf I untuk beruang hitam yang hebat! Mari kita sebutkan huruf I bersama-sama sekarang!"
+
+#### Adegan 10 (Menit `01:27`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Selesai Berpetualang
+- Berhasil belajar vokal
+- Pulang dengan gembira
+* **Cari Elemen di Canva:** `happy kids celebrating, forest exit cartoon`
+* **Ucapan:** "Huruf I! Aku sudah bisa semua huruf vokal! Terima kasih petualangan serunya hari ini, Kakak tercinta!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menangkap Hewan Unik yang Bersembunyi di Balik Suku Kata
 *Kurikulum Merdeka | Dibuat: 14-12-2026 17:20 WIB | Durasi Audio: ±1.5 Menit*
 
