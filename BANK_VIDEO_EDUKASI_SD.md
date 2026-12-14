@@ -1,3 +1,89 @@
+## Fase B (Kelas 4) - Bahasa Indonesia: Menjelajah Lorong Waktu: Aksi Cilik Menyusun Teks Petunjuk Pembuatan Mainan Tradisional
+*Kurikulum Merdeka | Dibuat: 14-12-2026 08:16 WIB | Durasi Audio: ±1.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261214_0816_Fase_B_Kelas_4_Bahasa_Indonesia_Menjelajah_Lorong_Waktu.mp3`](./audio_siap_canva/20261214_0816_Fase_B_Kelas_4_Bahasa_Indonesia_Menjelajah_Lorong_Waktu.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Tentu! Berikut adalah draf deskripsi YouTube yang menarik, informatif, dan sesuai dengan permintaan untuk video pembelajaran Kurikulum Merdeka Fase B (Kelas 4 SD).
+
+***
+
+**Judul Video (Saran):** Menjelajah Lorong Waktu: Aksi Cilik Menyusun Teks Petunjuk Pembuatan Mainan Tradisional | Bahasa Indonesia Fase B
+
+**Deskripsi Video:**
+
+Halo, Ayah, Bunda, serta Bapak dan Ibu Guru hebat! 
+
+Selamat datang di video pembelajaran Bahasa Indonesia Fase B (Kelas 4) Kurikulum Merdeka. Kali ini, kita akan "Menjelajah Lorong Waktu" bersama para Aksi Cilik untuk mengenal kembali keseruan permainan tradisional Nusantara, sekaligus belajar cara menyusun teks petunjuk pembuatannya dengan runtut dan mudah dipahami. 
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, peserta didik diharapkan mampu:
+1. Mengidentifikasi ciri-ciri dan unsur kebahasaan dalam teks petunjuk.
+2. Menyusun teks petunjuk cara membuat mainan tradisional (seperti engrang batok, otok-otok, atau kincir angin kertas) secara sistematis dan mandiri.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Proyek Kelas):** *“The Traditional Toy Workshop”*. Bagi siswa menjadi beberapa kelompok. Setiap kelompok diminta membuat satu mainan tradisional sederhana, lalu mendokumentasikan prosesnya dalam bentuk poster teks petunjuk bergambar yang dipajang di mading kelas.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Mengenang Masa Kecil”*. Ajak anak mencari dan membuat satu mainan tradisional menggunakan barang bekas di rumah berdasarkan teks petunjuk yang ada di buku atau internet, sekaligus berdiskusi tentang permainan masa kecil orang tua.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak guru dan siswa yang mendapatkan manfaatnya. Tuliskan di kolom komentar, apa mainan tradisional favoritmu?
+
+---
+
+#KurikulumMerdeka #BahasaIndonesiaKelas4 #FaseB #MainanTradisional #BelajarAsik
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mainan Tradisional! Otok-otok bambu seru!
+* **Cari Elemen di Canva:** `bamboo toy traditional cute`
+* **Ucapan:** "Halo Adik manis! Hari ini Kakak punya mainan tradisional loh! Mainan ini bernama otok-otok dari bambu!"
+
+#### Adegan 2 (Menit `00:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Cara Membuat! Penasaran sekali!
+* **Cari Elemen di Canva:** `curious kid boy flat`
+* **Ucapan:** "Wah, bunyi otok-otok itu sangat unik sekali Kak! Bagaimana ya cara membuat mainan ini?"
+
+#### Adegan 3 (Menit `00:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Teks Petunjuk! Panduan langkah kerja!
+* **Cari Elemen di Canva:** `writing guide kids flat`
+* **Ucapan:** "Kita bisa menyusun teks petunjuk pembuatannya Adikku sayang! Teks petunjuk sangat berguna untuk memandu langkah kerja kita!"
+
+#### Adegan 4 (Menit `00:29`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Alat Bahan! Persiapan awal penting!
+* **Cari Elemen di Canva:** `craft tools cute flat`
+* **Ucapan:** "Oh begitu ya Kak! Apakah kita harus menuliskan alat dan bahan terlebih dahulu?"
+
+#### Adegan 5 (Menit `00:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bernalar Kritis! Susun secara runtut!
+* **Cari Elemen di Canva:** `thinking girl smart flat`
+* **Ucapan:** "Betul sekali Adik! Kita tulis bambu, pisau, dan tali karet secara runtut. Ini melatih sikap bernalar kritis ya!"
+
+#### Adegan 6 (Menit `00:48`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kalimat Perintah! Jelas dan mudah!
+* **Cari Elemen di Canva:** `instruction checklist flat`
+* **Ucapan:** "Setelah itu, kita tulis langkah-langkah pembuatannya dengan kalimat perintah yang jelas ya Kak?"
+
+#### Adegan 7 (Menit `00:54`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bahasa Baku! Mudah dipahami!
+* **Cari Elemen di Canva:** `indonesian flag kids flat`
+* **Ucapan:** "Pintar sekali Adik! Kalimatnya harus padat dan menggunakan bahasa Indonesia yang baku serta mudah dipahami!"
+
+#### Adegan 8 (Menit `01:04`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong! Kerja sama seru!
+* **Cari Elemen di Canva:** `teamwork kids happy flat`
+* **Ucapan:** "Kakak, mari kita buat mainan ini bersama-sama sebagai wujud gotong royong kita di rumah!"
+
+#### Adegan 9 (Menit `01:10`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Teks Rapi! Hasil kerja hebat!
+* **Cari Elemen di Canva:** `papercraft cute vector`
+* **Ucapan:** "Wah, ide yang sangat hebat Adikku! Teks petunjuk buatan kita sudah tersusun dengan sangat rapi sekarang!"
+
+#### Adegan 10 (Menit `01:19`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Ayo Mencoba! Sampai jumpa lagi!
+* **Cari Elemen di Canva:** `wave goodbye kids flat`
+* **Ucapan:** "Teman-teman di rumah jangan lupa mencoba membuat teks petunjuk mainan tradisional ya! Sampai jumpa!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menemukan Harta Karun Suku Kata di Kamar Tidur
 *Kurikulum Merdeka | Dibuat: 14-12-2026 03:47 WIB | Durasi Audio: ±1.6 Menit*
 
