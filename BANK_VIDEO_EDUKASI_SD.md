@@ -1,3 +1,106 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Dunia Suku Kata: Petualangan Menemukan Suara Binatang di Hutan Rimba
+*Kurikulum Merdeka | Dibuat: 14-12-2026 12:39 WIB | Durasi Audio: ±1.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261214_1239_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Dunia_Suku_K.mp3`](./audio_siap_canva/20261214_1239_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Dunia_Suku_K.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Menjelajah Dunia Suku Kata: Petualangan Menemukan Suara Binatang di Hutan Rimba (Bahasa Indonesia Fase A - Kelas 1)
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di petualangan seru belajar membaca bersama Kurikulum Merdeka. 
+
+Di video ini, anak-anak kelas 1 (Fase A) akan diajak bertualang ke hutan rimba untuk mengenal dan merangkai suku kata (b-a, b-i, b-u, b-e, b-o) melalui suara-suara unik hewan. Belajar membaca jadi lebih menyenangkan, interaktif, dan mudah dipahami!
+
+🎯 **Tujuan Pembelajaran:**
+Peserta didik mampu mengenali, menggabungkan, dan melafalkan suku kata serta kata bermakna yang berkaitan dengan nama-nama binatang di sekitar mereka.
+
+💡 **Ide Aktivitas Proyek / Pendampingan (untuk Guru & Orang Tua):**
+1. **"Safari Suku Kata di Rumah/Sekolah":** 
+   Ajak anak membuat kartu huruf/suku kata sendiri dari kertas bekas. Minta mereka menempelkan kartu tersebut pada gambar atau mainan hewan favorit mereka, lalu minta anak mengeja suaranya (Contoh: Menempel suku kata "MEOW" atau "GUK-GUK" pada boneka kucing/anjing).
+2. **"Tebak Suara & Suku Kata":** 
+   Guru atau orang tua menirukan suara binatang tertentu, lalu anak harus menebak hewannya sekaligus menuliskan/menyebutkan suku kata awal dari nama hewan tersebut di papan tulis mini atau buku latihan.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE,** dan **SHARE** video ini agar semakin banyak anak Indonesia yang semangat belajar! Tuliskan di kolom komentar hewan apa lagi yang ingin kita jelajahi bersama di video selanjutnya.
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #BelajarMembaca #FaseA #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Suku Kata
+- Menjelajah hutan rimba
+- Mendengar suara binatang
+* **Cari Elemen di Canva:** `jungle tree animal cartoon`
+* **Ucapan:** "Halo Adik manis! Hari ini kita mau berpetualang seru ke hutan rimba! Kita akan mencari suara binatang yang unik sekali!"
+
+#### Adegan 2 (Menit `00:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Berpetualang
+- Semangat belajar tinggi
+- Rasa ingin tahu
+* **Cari Elemen di Canva:** `happy kids walking`
+* **Ucapan:** "Wah, aku sudah tidak sabar, Kak! Suara apa yang akan kita temukan duluan di dalam hutan?"
+
+#### Adegan 3 (Menit `00:19`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara Pertama
+- Hewan pemakan pisang
+- Suka melompat
+* **Cari Elemen di Canva:** `cute monkey banana`
+* **Ucapan:** "Coba dengar suara dari atas pohon itu! Ada hewan yang suka melompat dan memakan buah pisang!"
+
+#### Adegan 4 (Menit `00:28`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mengeja Kera
+- Huruf K dan E
+- Huruf R dan A
+* **Cari Elemen di Canva:** `alphabet letters kids`
+* **Ucapan:** "Oh, aku tahu! Itu suara kera! Mari kita eja suku kata hurufnya bersama-sama sekarang juga!"
+
+#### Adegan 5 (Menit `00:37`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Belajar Suku Kata
+- Gabungan huruf K-E
+- Gabungan huruf R-A
+* **Cari Elemen di Canva:** `speech bubble education`
+* **Ucapan:** "Pintar sekali Adikku! Kata KERA terdiri dari suku kata KE dan suku kata RA! Hebat bukan?"
+
+#### Adegan 6 (Menit `00:48`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Kedua
+- Berasal dari semak
+- Suara sangat nyaring
+* **Cari Elemen di Canva:** `bush leaves cartoon`
+* **Ucapan:** "Sekarang giliran aku yang mendengar suara dari semak-semak! Suaranya sangat nyaring dan mengagetkan kita!"
+
+#### Adegan 7 (Menit `00:55`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Menemukan Katak
+- Hewan warna hijau
+- Suka di dekat air
+* **Cari Elemen di Canva:** `cute green frog`
+* **Ucapan:** "Lihat itu! Ada katak hijau yang sedang melompat gembira di dekat kolam air yang jernih!"
+
+#### Adegan 8 (Menit `01:04`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mengeja Katak
+- Suku kata KA
+- Suku kata TAK
+* **Cari Elemen di Canva:** `writing pencil kids`
+* **Ucapan:** "Mari kita eja kata KATAK bersama-sama! KA-TAK menjadi satu kata yang sangat mudah diucapkan!"
+
+#### Adegan 9 (Menit `01:11`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong
+- Saling membantu
+- Belajar bersama
+* **Cari Elemen di Canva:** `teamwork kids happy`
+* **Ucapan:** "Kita hebat karena bisa bekerja sama dengan baik! Gotong royong membuat petualangan kita terasa sangat menyenangkan!"
+
+#### Adegan 10 (Menit `01:20`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa
+- Terus semangat belajar
+- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `waving kids goodbye`
+* **Ucapan:** "Sampai jumpa di petualangan suku kata berikutnya ya teman-teman! Tetap semangat belajar bahasa Indonesia setiap hari!"
+
+---
+
 ## Fase B (Kelas 4) - Bahasa Indonesia: Menjelajah Lorong Waktu: Aksi Cilik Menyusun Teks Petunjuk Pembuatan Mainan Tradisional
 *Kurikulum Merdeka | Dibuat: 14-12-2026 08:16 WIB | Durasi Audio: ±1.5 Menit*
 
