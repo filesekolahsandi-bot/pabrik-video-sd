@@ -1,3 +1,86 @@
+## Fase B (Kelas 4) - Bahasa Indonesia: Menjelajah Pulau Majas: Petualangan Menemukan Metafora dan Personifikasi di Hutan Kata
+*Kurikulum Merdeka | Dibuat: 15-12-2026 04:09 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261215_0409_Fase_B_Kelas_4_Bahasa_Indonesia_Menjelajah_Pulau_Majas_.mp3`](./audio_siap_canva/20261215_0409_Fase_B_Kelas_4_Bahasa_Indonesia_Menjelajah_Pulau_Majas_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan kebutuhan Anda untuk video Kurikulum Merdeka Fase B (Kelas 4 SD):
+
+***
+
+**Judul Video:** Menjelajah Pulau Majas: Petualangan Menemukan Metafora dan Personifikasi di Hutan Kata | Bahasa Indonesia Fase B (Kelas 4)
+
+**Deskripsi:**
+Selamat datang di "Hutan Kata", petualangan seru di Pulau Majas! Melalui video pembelajaran ini, siswa kelas 4 SD (Fase B) akan diajak berimajinasi dan belajar mengenal dua jenis majas yang sering digunakan dalam cerita, yaitu **Metafora** dan **Personifikasi**. Belajar bahasa Indonesia jadi lebih menyenangkan seperti sedang berpetualang!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Siswa mampu memahami pengertian majas metafora dan personifikasi.
+2. Siswa dapat mengidentifikasi kalimat bermajas metafora dan personifikasi dalam sebuah teks.
+3. Siswa mampu membuat kalimat sederhana menggunakan majas metafora dan personifikasi dengan bimbingan.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas Kelas): *"Pohon Majas"***
+    Ajak siswa membuat karya visual "Pohon Majas" di dinding kelas. Berikan daun kertas warna-warni di mana siswa harus menuliskan kalimat metafora (misal: *buku adalah jendela dunia*) atau personifikasi (misal: *angin malam membelai wajahku*), lalu tempelkan pada pohon tersebut sesuai kategorinya.
+*   **Untuk Orang Tua (Pendampingan di Rumah): *"Berburu Majas Sebelum Tidur"***
+    Saat membacakan buku cerita sebelum tidur untuk anak, ajak mereka mencari kalimat yang menggunakan majas (misal: *matahari tersenyum* atau *si jago merah*). Diskusikan bersama apa maksud dari kalimat tersebut agar imajinasi anak semakin berkembang.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan NYALAKAN LONCENG NOTIFIKASI** agar tidak ketinggalan video pembelajaran seru lainnya dari channel ini! Bagikan video ini kepada rekan guru dan orang tua lainnya yang membutuhkan.
+
+#KurikulumMerdeka #BahasaIndonesiaKelas4 #FaseB #BelajarAsik #MajasMetafora
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Majas\n- Jelajah Hutan Kata\n- Temukan Bahasa Indah
+* **Cari Elemen di Canva:** `kids jungle adventure map`
+* **Ucapan:** "Halo Adik manis! Selamat datang di Pulau Majas yang sangat indah! Kita akan berpetualang mencari kata-kata ajaib di hutan ini!"
+
+#### Adegan 2 (Menit `00:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Berpetualang\n- Semangat Belajar\n- Rasa Ingin Tahu
+* **Cari Elemen di Canva:** `happy children walking backpack`
+* **Ucapan:** "Hore! Aku sudah siap menjelajah Kakak! Benda apa saja yang akan kita temukan di dalam hutan kata ini?"
+
+#### Adegan 3 (Menit `00:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Majas Personifikasi\n- Benda Mati Hidup\n- Bersikap Seperti Manusia
+* **Cari Elemen di Canva:** `cute smiling tree waving`
+* **Ucapan:** "Lihat pohon tua itu Adik! Pohon itu melambaikan rantingnya seperti menyambut kedatangan kita! Itu namanya majas personifikasi loh!"
+
+#### Adegan 4 (Menit `00:34`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Arti Personifikasi\n- Tiru Sifat Manusia\n- Benda Mati Bergerak
+* **Cari Elemen di Canva:** `cartoon tree talking cute`
+* **Ucapan:** "Wah unik sekali! Apakah majas personifikasi membuat benda mati bisa bergerak dan berbicara seperti manusia Kak?"
+
+#### Adegan 5 (Menit `00:42`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Contoh Kalimat\n- Angin Membisik\n- Daun Menari-nari
+* **Cari Elemen di Canva:** `wind blowing leaves cartoon`
+* **Ucapan:** "Tepat sekali Adik! Contoh lainnya adalah angin malam yang membisikkan pesan rahasia kepada kita! Angin mana bisa membisikkan pesan?"
+
+#### Adegan 6 (Menit `00:54`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mandiri Belajar\n- Aktif Mencari Tahu\n- Berani Mencoba
+* **Cari Elemen di Canva:** `smart kid thinking bulb`
+* **Ucapan:** "Aku mengerti sekarang Kak! Sekarang giliran aku mencari jenis majas yang lain di hutan ini ya!"
+
+#### Adegan 7 (Menit `01:01`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bunga Emas\n- Bersinar Terang\n- Petunjuk Ajaib
+* **Cari Elemen di Canva:** `golden flower magic glowing`
+* **Ucapan:** "Silakan Adik tercinta! Coba lihat bunga tulip emas yang bersinar terang itu di dekat batu besar!"
+
+#### Adegan 8 (Menit `01:10`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Majas Metafora\n- Perbandingan Langsung\n- Makna Kiasan Indah
+* **Cari Elemen di Canva:** `crown flower cartoon king`
+* **Ucapan:** "Bunga itu adalah raja taman yang sangat berkuasa! Apakah memanggil bunga sebagai raja itu juga majas Kak?"
+
+#### Adegan 9 (Menit `01:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Hebat Sekali\n- Paham Metafora\n- Pintar Beranalogi
+* **Cari Elemen di Canva:** `smart kids high five`
+* **Ucapan:** "Pintar sekali Adikku! Bunga disebut raja karena sangat indah dan berkuasa di taman itu! Itu namanya majas metafora!"
+
+#### Adegan 10 (Menit `01:30`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong\n- Belajar Bersama\n- Hati Gembira
+* **Cari Elemen di Canva:** `kids celebrating success jump`
+* **Ucapan:** "Petualangan hari ini sangat seru dan menyenangkan Kak! Kita belajar majas personifikasi dan metafora bersama-sama!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Dunia Bunyi: Petualangan Menemukan Huruf Vokal di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 14-12-2026 20:43 WIB | Durasi Audio: ±1.6 Menit*
 
