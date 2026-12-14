@@ -1,3 +1,87 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menangkap Hewan Unik yang Bersembunyi di Balik Suku Kata
+*Kurikulum Merdeka | Dibuat: 14-12-2026 17:20 WIB | Durasi Audio: ±1.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261214_1720_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3`](./audio_siap_canva/20261214_1720_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube untuk Kurikulum Merdeka Bahasa Indonesia Fase A (Kelas 1):
+
+***
+
+**Judul Video:** Petualangan Suara Huruf: Menangkap Hewan Unik yang Bersembunyi di Balik Suku Kata 🐾🔤
+
+Selamat datang di ruang belajar yang seru dan interaktif! Video pembelajaran ini dirancang khusus untuk siswa Kelas 1 SD (Fase A) berdasarkan prinsip Kurikulum Merdeka. 
+
+Di video ini, anak-anak akan diajak berpetualang menebak suara huruf dan merangkai suku kata untuk "menangkap" berbagai hewan unik yang bersembunyi. Belajar membaca jadi terasa seperti bermain game!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengenali bentuk dan bunyi huruf, merangkai suku kata (K-V / Konsonan-Vokal), serta melatih kemampuan fonik (kesadaran fonemik) untuk membaca kata-kata sederhana yang berkaitan dengan nama-nama hewan.
+
+💡 **Ide Aktivitas Proyek / Pendampingan (untuk Guru & Orang Tua):**
+1. **"Berburu Hewan di Rumah" (Aktivitas Mandiri/Kelompok):** Ajak anak mencari benda-benda di sekitar rumah atau kelas yang berawalan dari suku kata tertentu (misalnya: "bi" untuk *buku*, "ka" untuk *kardus*). Minta mereka menuliskan suku kata tersebut pada selembar kertas berbentuk hewan kesukaan mereka.
+2. **"Tebak Suara Misterius" (Pendampingan Interaktif):** Orang tua atau guru melafalkan bunyi awal sebuah hewan secara terputus-putus (contoh: /M/ - /U/ - /C/ - /A/), lalu minta anak menebak hewan apa yang dimaksud dan menuliskan suku kata awalnya di papan tulis atau buku gambar.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak anak Indonesia yang semangat belajar membaca dengan cara yang menyenangkan!
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #BelajarMembaca #FaseA #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Suara Huruf\n- Cari hewan tersembunyi\n- Belajar suku kata seru
+* **Cari Elemen di Canva:** `kids adventure forest cute`
+* **Ucapan:** "Halo Adik manis! Kita mau berburu hewan unik di hutan suku kata loh! Apakah kamu sudah siap bertualang hari ini?"
+
+#### Adegan 2 (Menit `00:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Menjelajah\n- Bawa semangat belajar\n- Berani mencoba hal baru
+* **Cari Elemen di Canva:** `happy boy backpack vector`
+* **Ucapan:** "Aku sudah siap Kakak! Tas penjelajahku sudah penuh dengan semangat belajar yang sangat tinggi!"
+
+#### Adegan 3 (Menit `00:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Me Ku\n- Dengarkan suara hewan\n- Tebak suku kata awal
+* **Cari Elemen di Canva:** `green bush vector cute`
+* **Ucapan:** "Coba dengar suara di balik semak itu! Bunyinya m-e me dan k-u ku. Hewan apakah itu?"
+
+#### Adegan 4 (Menit `00:29`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Menemukan Kucing\n- Suara meong yang manis\n- Hewan berbulu lembut
+* **Cari Elemen di Canva:** `cute cat hiding`
+* **Ucapan:** "Wah, itu suara meong! Pasti ada seekor kucing lucu yang sedang bersembunyi di sana!"
+
+#### Adegan 5 (Menit `00:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mengeja Kata Kucing\n- Huruf K dan G\n- Ucapkan dengan lantang
+* **Cari Elemen di Canva:** `alphabet letters kids`
+* **Ucapan:** "Hebat sekali tebakanmu! Kata kucing diawali dengan huruf K dan diakhiri huruf G. Mari kita eja bersama!"
+
+#### Adegan 6 (Menit `00:48`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suku Kata Be Be\n- Cari di dekat pohon\n- Hewan air yang lucu
+* **Cari Elemen di Canva:** `big green tree vector`
+* **Ucapan:** "K-u-c-i-n-g dibaca kucing! Kakak, lihat pohon besar itu punya suku kata b-e-b-e!"
+
+#### Adegan 7 (Menit `00:55`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bebek Berenang\n- Suka bermain di air\n- Hidup rukun bersama
+* **Cari Elemen di Canva:** `big green tree vector
+PERAN: KAKAK
+DIALOG: Pintar sekali Adikku! Itu adalah bebek yang suka berenang di kolam jernih bersama keluarganya!
+KOTAK_BIRU: Bebek Berenang\n- Suka bermain di air\n- Hidup rukun bersama
+KATA_KUNCI_CANVA: cute duck swimming`
+* **Ucapan:** "Pintar sekali Adikku! Itu adalah bebek yang suka berenang di kolam jernih bersama keluarganya!"
+
+#### Adegan 8 (Menit `01:04`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Ciptaan Tuhan\n- Sayangi semua hewan\n- Sikap saling menghargai
+* **Cari Elemen di Canva:** `cute duck walking`
+* **Ucapan:** "Bebek itu berjalan woy woy lucu sekali! Kita harus saling menghargai semua hewan ciptaan Tuhan ya Kak!"
+
+#### Adegan 9 (Menit `01:12`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Nilai Pancasila\n- Sayang makhluk hidup\n- Berakhlak mulia selalu
+* **Cari Elemen di Canva:** `kids love animals`
+* **Ucapan:** "Benar sekali kata Adik! Menyayangi makhluk hidup adalah contoh pengamalan nilai Pancasila yang mulia."
+
+#### Adegan 10 (Menit `01:21`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Petualangan Selesai\n- Belajar itu sangat seru\n- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `kids waving goodbye`
+* **Ucapan:** "Petualangan hari ini sangat menyenangkan! Sampai jumpa di penulisan suku kata seru berikutnya ya teman-teman!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Dunia Suku Kata: Petualangan Menemukan Suara Binatang di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 14-12-2026 12:39 WIB | Durasi Audio: ±1.5 Menit*
 
