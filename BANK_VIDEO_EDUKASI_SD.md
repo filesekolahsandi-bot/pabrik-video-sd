@@ -1,3 +1,107 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Suku Kata: Misi Kereta Huruf Mencari Kata Pertama di Stasiun Ceria
+*Kurikulum Merdeka | Dibuat: 16-12-2026 00:18 WIB | Durasi Audio: ±2.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261216_0018_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Suku_Kata_Mi.mp3`](./audio_siap_canva/20261216_0018_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Suku_Kata_Mi.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk Fase A (Kelas 1 SD):
+
+***
+
+**Judul Video:** 
+Menjelajah Suku Kata: Misi Kereta Huruf Mencari Kata Pertama di Stasiun Ceria | Bahasa Indonesia Fase A
+
+**Deskripsi Video:**
+
+All aboard! 🚂 Selamat datang di "Stasiun Ceria"! Di video pembelajaran Bahasa Indonesia Fase A (Kelas 1 SD) Kurikulum Merdeka ini, anak-anak akan diajak berpetualang bersama **Kereta Huruf** untuk merangkai huruf-huruf vokal dan konsonan menjadi suku kata, lalu menemukan kata pertama mereka. Belajar membaca jadi terasa seperti sebuah permainan seru!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengenal bunyi huruf, menggabungkan huruf menjadi suku kata (merangkai bunyi), dan membaca kata-kata bermakna sederhana yang sering ditemui sehari-hari dengan lancar dan percaya diri.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*(Bisa dilakukan oleh Guru di kelas atau Orang Tua di rumah)*
+1. **"Gerbong Kereta Kata" (Kriya & Literasi):** 
+   Ajak anak membuat gerbong kereta dari kardus bekas atau kertas origami. Tuliskan berbagai suku kata pada setiap gerbong. Minta anak "menghubungkan" gerbong-gerbong tersebut untuk membentuk kata yang utuh (contoh: *ba-ju*, *bu-ku*).
+2. **"Berburu Kata di Rumah" (Aktivitas Gerak):** 
+   Tempelkan kartu-kartu suku kata di beberapa sudut ruangan. Berikan "misi" kepada anak untuk mencari suku kata tertentu, lalu menggabungkannya menjadi nama benda yang ada di dekat mereka (misalnya mencari suku kata *pi* dan *su* untuk membentuk kata *pisu* / pisau).
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan petualangan seru berikutnya di Stasiun Ceria! Bagikan juga video ini kepada guru dan orang tua lainnya.
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #BelajarMembaca #SukuKata #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Stasiun Ceria
+- Mengenal huruf dan suara
+- Naik Kereta Huruf Ceria
+* **Cari Elemen di Canva:** `cute train station, cartoon train, happy kids vector`
+* **Ucapan:** "Halo teman teman selamat datang di Stasiun Ceria yang sangat seru! Hari ini kita akan naik Kereta Huruf untuk berpetualang bersama. Apakah kamu sudah siap mencari suku kata pertama kita hari ini?"
+
+#### Adegan 2 (Menit `00:16`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Apa Itu Suku Kata
+- Bunyi kata yang diucapkan
+- Dipotong menjadi bagian kecil
+* **Cari Elemen di Canva:** `kid clapping hands, colorful letters, educational background`
+* **Ucapan:** "Wah aku sudah sangat tidak sabar untuk naik kereta ini! Tapi Kakak bisakah menjelaskan apa itu yang dimaksud dengan suku kata? Ayo kita bertepuk tangan bersama untuk menghitung potongan kata tersebut!"
+
+#### Adegan 3 (Menit `00:28`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Pertama
+- Huruf B bertemu huruf A
+- Dibaca menjadi suku kata BA
+* **Cari Elemen di Canva:** `train carriage, letter B and A, bright colors`
+* **Ucapan:** "Suku kata adalah bagian bunyi kata saat kita mengucapkannya dengan jelas! Lihat gerbong pertama sudah datang membawa huruf B dan huruf A! Jika kita gabungkan huruf B dan A maka bunyinya menjadi BA!"
+
+#### Adegan 4 (Menit `00:46`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Membentuk Kata BAJU
+- Gabungkan suku kata BA dan JU
+- Menjadi kata utuh BAJU
+* **Cari Elemen di Canva:** `cartoon shirt, word building blocks, train game`
+* **Ucapan:** "Hore aku bisa membunyikan suku kata BA dengan sangat keras dan jelas! Sekarang ada gerbong kedua yang membawa suku kata JU di belakangnya. Jika suku kata BA dan JU digabung maka menjadi kata BAJU!"
+
+#### Adegan 5 (Menit `01:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila
+- Bernalar kritis saat membaca
+- Gotong royong menyelesaikan misi
+* **Cari Elemen di Canva:** `kids teamwork, train tracks, cute icon`
+* **Ucapan:** "Hebat sekali Adik bisa berpikir kritis dan menjawab dengan sangat tepat! Kereta Huruf terus berjalan dan memasuki area stasiun yang kedua sekarang. Mari kita kerja sama untuk menemukan suku kata baru di gerbong ini!"
+
+#### Adegan 6 (Menit `01:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suku Kata BO
+- Huruf B bertemu huruf O
+- Membentuk suku kata BO
+* **Cari Elemen di Canva:** `letter B letter O, toy train carriage, elementary illustration`
+* **Ucapan:** "Lihat Kakak ada huruf B dan O pada gerbong kereta yang ini! Jika kita gabungkan huruf B dan O maka bunyinya akan menjadi BO! Apakah gerbong berikutnya membawa suku kata LA untuk mainan kita?"
+
+#### Adegan 7 (Menit `01:30`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Membentuk Kata BOLA
+- Suku kata BO ditambah LA
+- Menjadi kata utuh BOLA
+* **Cari Elemen di Canva:** `soccer ball cartoon, happy boy reading, train flat vector`
+* **Ucapan:** "Tebakan Adik benar sekali karena gerbong selanjutnya memang membawa suku kata LA! Sekarang coba gabungkan suku kata BO dan LA secara mandiri dan cepat! Kata apakah yang berhasil kita ciptakan dari dua suku kata itu?"
+
+#### Adegan 8 (Menit `01:48`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Belajar Mandiri
+- Percaya diri membaca kata
+- Semangat latihan membaca suku kata
+* **Cari Elemen di Canva:** `kids playing ball, letter blocks, rainbow background`
+* **Ucapan:** "Hasil gabungan suku kata BO dan LA adalah kata BOLA yang seru! Aku merasa semakin percaya diri untuk membaca berbagai kata lainnya di stasiun! Ayo teman teman kita bantu Kereta Huruf menyusun kata kata selanjutnya!"
+
+#### Adegan 9 (Menit `02:02`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Rangkuman Kata
+- Kata BAJU dari BA dan JU
+- Kata BOLA dari BO dan LA
+* **Cari Elemen di Canva:** `star badge, completed puzzle, train station banner`
+* **Ucapan:** "Luar biasa kita sudah berhasil menemukan kata BAJU dan kata BOLA hari ini! Kalian semua anak hebat yang selalu bernalar kritis serta senang bekerja sama! Misi Kereta Huruf di Stasiun Ceria telah selesai dengan sangat sempurna!"
+
+#### Adegan 10 (Menit `02:20`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pesan Penutup
+- Rajin berlatih membaca di rumah
+- Sampai jumpa di petualangan berikutnya
+* **Cari Elemen di Canva:** `waving kids cartoon, train departing, school colorful illustration`
+* **Ucapan:** "Sampai jumpa di petualangan Kereta Huruf pada stasiun berikutnya ya teman teman! Jangan lupa untuk terus berlatih membaca suku kata di rumah secara mandiri! Mari kita ucapkan salam ceria bersama sama sebelum kereta berangkat!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Hewan: Menirukan Bunyi Unik di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 15-12-2026 20:24 WIB | Durasi Audio: ±2.0 Menit*
 
