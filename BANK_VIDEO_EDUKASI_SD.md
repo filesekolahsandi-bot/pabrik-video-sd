@@ -1,3 +1,85 @@
+## Fase A (Kelas 1) - IPAS: Petualangan Panca Indra: Menemukan Rahasia Tekstur dan Rasa di Kebun Sekolah
+*Kurikulum Merdeka | Dibuat: 15-12-2026 08:17 WIB | Durasi Audio: ±1.9 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261215_0817_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indra_Menemukan_R.mp3`](./audio_siap_canva/20261215_0817_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indra_Menemukan_R.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan informatif untuk video pembelajaran Kurikulum Merdeka Fase A (Kelas 1) mata pelajaran IPAS:
+
+***
+
+**Judul Video:** Petualangan Panca Indra: Menemukan Rahasia Tekstur dan Rasa di Kebun Sekolah | IPAS Kelas 1 Kurikulum Merdeka
+
+**Deskripsi:**
+Halo Ayah, Bunda, dan Bapak/Ibu Guru hebat! 
+
+Selamat datang di petualangan seru bersama Kurikulum Merdeka! Di video kali ini, siswa Fase A (Kelas 1) akan diajak berpetualang langsung ke kebun sekolah untuk mengenali dan memaksimalkan fungsi panca indra. Melalui pengalaman nyata, anak-anak akan belajar membedakan berbagai tekstur permukaan benda dan mengenali berbagai macam rasa dengan cara yang menyenangkan dan interaktif.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Siswa dapat mengidentifikasi bagian-bagian panca indra dan fungsinya (khususnya peraba dan pengecap).
+2. Siswa mampu mendeskripsikan sifat benda berdasarkan tekstur (halus, kasar, keras, lunak) dan rasa (manis, asin, asam, pahit) dari objek nyata di sekitar mereka.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Proyek "Sentuh & Tebak"):** Ajak siswa membuat "Kotak Misteri Tekstur" di kelas. Masukkan benda-benda dari kebun sekolah (batu, daun kasar, buah berduri lembut, batang pohon) ke dalam kotak tertutup. Secara bergantian, siswa meraba benda tersebut tanpa melihat, lalu mendeskripsikan teksturnya di depan kelas.
+*   **Untuk Orang Tua (Pendampingan "Wisata Rasa di Dapur"):** Ajak anak melakukan uji rasa sederhana menggunakan bahan-bahan yang aman di dapur (gula, garam, jeruk nipis, cokelat hitam). Minta anak menutup mata, mencicipi, lalu mengekspresikan dan mengelompokkan rasa tersebut (manis, asin, asam, pahit) sambil berdiskusi tentang lidah sebagai indra pengecap.
+
+Jangan lupa untuk *Like, Comment, Subscribe*, dan bagikan video ini agar semakin banyak guru dan orang tua yang terbantu dalam mendampingi proses belajar anak!
+
+#KurikulumMerdeka #IPASKelas1 #FaseA #BelajarSambilBermain #PancaIndra
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Panca Indra\n- Mengenal fungsi panca indra\n- Belajar sambil bermain
+* **Cari Elemen di Canva:** `kids garden school cartoon`
+* **Ucapan:** "Halo Adik manis! Selamat pagi di kebun sekolah yang indah ini! Hari ini kita akan menjelajahi panca indra kita loh. Siapkah kamu berpetualang seru bersama Kakak?"
+
+#### Adegan 2 (Menit `00:16`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Semangat Belajar\n- Antusiasme tinggi\n- Mandiri menjelajah
+* **Cari Elemen di Canva:** `happy boy backpack`
+* **Ucapan:** "Aku sangat siap Kakak! Tas kecilku sudah penuh dengan rasa semangat yang tinggi. Benda apa yang akan kita temukan pertama kali di kebun ini?"
+
+#### Adegan 3 (Menit `00:26`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Peraba Kulit\n- Merasakan permukaan benda\n- Kulit alat peraba
+* **Cari Elemen di Canva:** `kids touching tree`
+* **Ucapan:** "Coba pegang permukaan batang pohon mangga tua di sebelah kiri itu! Bagaimana rasanya di ujung jari tanganmu yang mulus?"
+
+#### Adegan 4 (Menit `00:37`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tekstur Kasar\n- Kulit mendeteksi tekstur\n- Bersyukur atas ciptaan Tuhan
+* **Cari Elemen di Canva:** `tree bark texture kids`
+* **Ucapan:** "Wah, kulit batangnya terasa sangat kasar dan keras sekali Kakak! Kulitku bisa merasakan perbedaan tekstur dengan sangat jelas dan hebat!"
+
+#### Adegan 5 (Menit `00:46`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Berbagai Tekstur\n- Tekstur halus dan kasar\n- Mengamati ciptaan alam
+* **Cari Elemen di Canva:** `cute strawberry cute`
+* **Ucapan:** "Pintar sekali Adikku tercinta! Sekarang coba raba buah stroberi kecil yang berbulu halus ini. Apakah teksturnya sama seperti batang pohon tadi?"
+
+#### Adegan 6 (Menit `01:00`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tekstur Halus\n- Kepekaan kulit tangan\n- Menjaga kebersihan tubuh
+* **Cari Elemen di Canva:** `holding fruit cute`
+* **Ucapan:** "Berbeda sekali Kakak! Buah stroberi ini terasa lembut dan ada bintik kecil yang menggelitik. Kulit jari tanganku pintar sekali ya!"
+
+#### Adegan 7 (Menit `01:09`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pengecap Lidah\n- Lidah merasakan makanan\n- Mengenal berbagai rasa
+* **Cari Elemen di Canva:** `kids eating orange`
+* **Ucapan:** "Betul sekali Adik hebat! Sekarang kita beralih ke indra pengecap lidah kita. Coba cicipi sepotong buah jeruk manis segar ini!"
+
+#### Adegan 8 (Menit `01:22`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rasa Jeruk\n- Manis dan asam\n- Gotong royong berbagi makanan
+* **Cari Elemen di Canva:** `sweet fruit vector`
+* **Ucapan:** "Nyam nyam nyam! Rasanya manis dan ada sedikit asam yang menyegarkan lidahku! Lidahku langsung tahu ini buah jeruk yang enak!"
+
+#### Adegan 9 (Menit `01:32`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Anugerah Tuhan\n- Syukur panca indra\n- Profil Pelajar Pancasila
+* **Cari Elemen di Canva:** `praying kids cute`
+* **Ucapan:** "Hebat! Lidah kita bisa merasakan manis, asin, asam, dan pahit. Kita harus merawat tubuh kita sebagai anugerah Tuhan Yang Maha Esa."
+
+#### Adegan 10 (Menit `01:47`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sayangi Tubuh\n- Hidup sehat ceria\n- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `waving kids cartoon`
+* **Ucapan:** "Aku akan selalu menjaga kesehatan tubuh dan panca indranku dengan baik! Sampai jumpa di petualangan seru berikutnya ya teman-teman!"
+
+---
+
 ## Fase B (Kelas 4) - Bahasa Indonesia: Menjelajah Pulau Majas: Petualangan Menemukan Metafora dan Personifikasi di Hutan Kata
 *Kurikulum Merdeka | Dibuat: 15-12-2026 04:09 WIB | Durasi Audio: ±1.6 Menit*
 
