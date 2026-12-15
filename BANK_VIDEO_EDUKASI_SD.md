@@ -1,3 +1,103 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Huruf Ajaib: Menemukan Bunyi Suku Kata Pertama di Hutan Binatang Sahabat
+*Kurikulum Merdeka | Dibuat: 16-12-2026 04:00 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261216_0400_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Huruf_Ajaib.mp3`](./audio_siap_canva/20261216_0400_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Huruf_Ajaib.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan Kurikulum Merdeka untuk video pembelajaran Bahasa Indonesia Kelas 1 (Fase A):
+
+***
+
+**Judul Video:** Petualangan Huruf Ajaib: Menemukan Bunyi Suku Kata Pertama di Hutan Binatang Sahabat 🌳🐯
+
+Selamat datang di petualangan seru bersama **Bahasa Indonesia Kelas 1 - Fase A Kurikulum Merdeka!** Di video ini, anak-anak akan diajak berpetualang ke "Hutan Binatang Sahabat" untuk mengenali dan melafalkan bunyi suku kata pertama (seperti *ba-, bi-, bu-, be-, bo-* atau *pa-, pi-, pu-, pe-, po-*) melalui cerita yang interaktif dan menyenangkan. 
+
+🎯 **Tujuan Pembelajaran:**
+Peserta didik mampu mengenali, melafalkan, dan merangkai bunyi suku kata pertama pada suatu kata, serta mengaitkannya dengan benda atau hewan di sekitar dengan tepat dan percaya diri.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+1. **Untuk Guru (Aktivitas Kelompok - *Pohon Suku Kata*):**
+   Ajak siswa membuat "Pohon Suku Kata" di kelas menggunakan karton. Minta setiap kelompok menempelkan gambar hewan dan menuliskan suku kata pertamanya di daun kertas, lalu membacakannya di depan kelas secara bergantian.
+2. **Untuk Orang Tua (Pendampingan di Rumah - *Berburu Kata di Dapur*):**
+   Ajak anak bermain "Berburu Harta Karun Suku Kata" saat menyiapkan makanan. Tunjuk benda di dapur (misalnya: **pi**-sang, **bu**-ku, **to**-mat) dan minta anak menyebutkan suku kata pertamanya sambil bertepuk tangan.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video petualangan belajar seru berikutnya! Tuliskan di kolom komentar hewan apa saja yang tadi berhasil ditemukan, ya! 
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Huruf
+- Masuk ke hutan
+- Cari bunyi hewan
+* **Cari Elemen di Canva:** `forest animals kids cartoon`
+* **Ucapan:** "Halo Adik manis! Ayo kita masuk ke Hutan Binatang Sahabat yang indah ini! Kita akan mencari bunyi suku kata pertama dari hewan di sini ya!"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan Berbelalai
+- Belalai yang panjang
+- Suka menyiram bunga
+* **Cari Elemen di Canva:** `cute elephant vector`
+* **Ucapan:** "Wah, Kakak lihat itu! Ada hewan berbelalai panjang yang sedang menyiram bunga! Siapa namanya ya?"
+
+#### Adegan 3 (Menit `00:22`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Nama Hewan
+- Hewan bernama gajah
+- Suara yang lantang
+* **Cari Elemen di Canva:** `happy elephant`
+* **Ucapan:** "Itu adalah gajah pintar! Coba kita sebutkan nama hewannya bersama-sama dengan suara yang lantang!"
+
+#### Adegan 4 (Menit `00:31`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suku Kata Pertama
+- Bunyi awal ga
+- Dari kata gajah
+* **Cari Elemen di Canva:** `alphabet letter g`
+* **Ucapan:** "GA-JAH! Wah, suku kata pertamanya adalah GA ya Kak! Betul sekali bukan?"
+
+#### Adegan 5 (Menit `00:40`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Anak Pintar
+- Menebak dengan tepat
+- Belajar dengan ceria
+* **Cari Elemen di Canva:** `smart kids cheering`
+* **Ucapan:** "Pintar sekali Adikku! Kamu hebat sudah bisa menebak bunyi suku kata pertama dengan tepat dan ceria!"
+
+#### Adegan 6 (Menit `00:49`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan Pemandu
+- Suka melompat pohon
+- Membawa pisang manis
+* **Cari Elemen di Canva:** `cute monkey banana`
+* **Ucapan:** "Lihat ke atas pohon itu Kak! Ada hewan suka melompat dan membawa pisang kuning yang manis!"
+
+#### Adegan 7 (Menit `00:56`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong
+- Monyet yang lincah
+- Jaga kebersihan hutan
+* **Cari Elemen di Canva:** `monkey cleaning forest`
+* **Ucapan:** "Itu adalah monyet yang lincah! Mari kita bantu monyet memungut sampah agar hutannya tetap bersih ya!"
+
+#### Adegan 8 (Menit `01:06`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suku Kata Mo
+- Bunyi awal mo
+- Belajar bahasa seru
+* **Cari Elemen di Canva:** `alphabet letter m`
+* **Ucapan:** "MO-NYET! Suku kata pertamanya adalah MO! Wah, aku sangat senang belajar bahasa Indonesia hari ini!"
+
+#### Adegan 9 (Menit `01:15`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila
+- Cinta tanah air
+- Peduli lingkungan
+* **Cari Elemen di Canva:** `kids planting trees`
+* **Ucapan:** "Menjaga alam adalah wujud cinta pada tanah air kita! Kamu sudah jadi anak mandiri yang peduli lingkungan!"
+
+#### Adegan 10 (Menit `01:25`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Akhir Petualangan
+- Sampai jumpa lagi
+- Belajar itu asyik
+* **Cari Elemen di Canva:** `kids waving goodbye`
+* **Ucapan:** "Asyik sekali berpetualang hari ini! Sampai jumpa di petualangan huruf ajaib berikutnya ya teman-teman semua!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Suku Kata: Misi Kereta Huruf Mencari Kata Pertama di Stasiun Ceria
 *Kurikulum Merdeka | Dibuat: 16-12-2026 00:18 WIB | Durasi Audio: ±2.6 Menit*
 
