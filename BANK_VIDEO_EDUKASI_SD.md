@@ -1,3 +1,88 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Hewan: Menirukan Bunyi Unik di Hutan Rimba
+*Kurikulum Merdeka | Dibuat: 15-12-2026 12:33 WIB | Durasi Audio: ±1.4 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261215_1233_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Hewan.mp3`](./audio_siap_canva/20261215_1233_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Hewan.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan Kurikulum Merdeka untuk video pembelajaran Bahasa Indonesia Fase A (Kelas 1).
+
+***
+
+**Judul Video:** Petualangan Suara Hewan: Menirukan Bunyi Unik di Hutan Rimba | Bahasa Indonesia Kelas 1 SD
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru! Selamat datang di channel pembelajaran interaktif. 
+
+Ajak buah hati berpetualang ke hutan rimba bersama video "Petualangan Suara Hewan"! Melalui video ini, anak-anak tidak hanya diajak mengenal berbagai macam hewan, tetapi juga melatih kemampuan menyimak, mendengarkan perbedaan bunyi, dan melafalkan kosakata baru dengan cara yang seru dan menyenangkan. Video ini dirancang khusus untuk mendukung capaian pembelajaran Bahasa Indonesia Fase A (Kelas 1 SD) dalam Kurikulum Merdeka.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik mampu menyimak dan mengidentifikasi berbagai macam bunyi/suara hewan di sekitar dengan tepat.
+2. Peserta didik mampu melafalkan kembali bunyi bahasa (onomatope) dan kosakata nama hewan dengan artikulasi yang jelas.
+3. Peserta didik mampu menceritakan kembali pengalaman atau hewan favorit mereka secara lisan sederhana.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas):** *“Tebak Siapa Aku?”* - Bagi siswa menjadi beberapa kelompok kecil. Guru akan memperagakan atau memperdengarkan suara hewan tanpa melihatkan gambarnya, lalu kelompok secara bergantian menebak nama hewan tersebut dan memperagakan gerakannya di depan kelas. Ini melatih konsentrasi dan kepercayaan diri siswa.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Safari Suara Rumah & Hutan”* - Ajak anak berjalan-jalan di sekitar rumah atau kebun. Minta anak mendengarkan suara hewan (kucing, burung, ayam) lalu tirukan bersama. Ajak anak membuat buku gambar mini "Koleksi Suara Hewan Favoritku" di mana mereka menggambar hewan dan menuliskan tiruan bunyi suaranya (contoh: *Kukuruyuk*, *Meow*).
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Tuliskan di kolom komentar: apa hewan favorit si kecil?
+
+---
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #BelajarDariRumah #PendidikanAnak #MediaPembelajaranSD
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Suara | 1. Mengenal suara hewan, 2. Belajar menirukan bunyi
+* **Cari Elemen di Canva:** `forest animals cute, jungle trees vector`
+* **Ucapan:** "Halo Adik manis! Selamat pagi menjelang siang di hutan rimba. Hari ini kita mau belajar apa ya?"
+
+#### Adegan 2 (Menit `00:11`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Unik | 1. Berkeliling hutan hijau, 2. Mendengar bunyi satwa
+* **Cari Elemen di Canva:** `happy kids walking, green bush vector`
+* **Ucapan:** "Wah, Adik sudah siap Kakak! Kita mau mendengarkan suara hewan apa saja di sini?"
+
+#### Adegan 3 (Menit `00:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Hewan Besar | 1. Bertubuh sangat besar, 2. Memiliki belalai panjang
+* **Cari Elemen di Canva:** `cute elephant, gray animal vector`
+* **Ucapan:** "Coba dengar suara itu! Siapa yang bisa menebak hewan bertubuh besar berwarna abu-abu ini?"
+
+#### Adegan 4 (Menit `00:27`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Gajah | 1. Bunyi toet toet, 2. Hewan berbelalai panjang
+* **Cari Elemen di Canva:** `elephant trumpeting, cartoon elephant`
+* **Ucapan:** "Oh itu suara Gajah! Suaranya berbunyi toet toet yang sangat keras dan lucu!"
+
+#### Adegan 5 (Menit `00:33`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Hewan Lincah | 1. Suka melompat pohon, 2. Sangat aktif bergerak
+* **Cari Elemen di Canva:** `funny monkey, jungle branches`
+* **Ucapan:** "Hebat sekali Adikku! Sekarang kita dengar suara hewan lain yang suka melompat di pohon."
+
+#### Adegan 6 (Menit `00:42`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Kera | 1. Bunyi kuk kuk kuk, 2. Suka makan pisang
+* **Cari Elemen di Canva:** `monkey hanging, banana tree vector`
+* **Ucapan:** "Itu pasti suara Kera! Kera berbunyi kuk kuk kuk sambil bergelantungan di dahan pohon!"
+
+#### Adegan 7 (Menit `00:48`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Nilai Pancasila | 1. Beriman kepada Tuhan, 2. Menyayangi ciptaanNya
+* **Cari Elemen di Canva:** `praying child, nature background`
+* **Ucapan:** "Pintar sekali! Menyimak suara hewan dengan baik adalah wujud rasa syukur kepada ciptaan Tuhan."
+
+#### Adegan 8 (Menit `00:58`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Jaga Alam | 1. Melestarikan hutan, 2. Melindungi satwa
+* **Cari Elemen di Canva:** `planting trees, save earth vector`
+* **Ucapan:** "Iya Kakak! Kita harus selalu menjaga kelestarian alam dan semua hewan di hutan ini."
+
+#### Adegan 9 (Menit `01:05`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Ayo Menirukan | 1. Tirukan suara gajah, 2. Tirukan suara kera
+* **Cari Elemen di Canva:** `kids laughing, children playing`
+* **Ucapan:** "Betul sekali Adik manis! Ayo kita tirukan suara gajah dan kera bersama-sama sekarang juga!"
+
+#### Adegan 10 (Menit `01:14`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Selesai Belajar | 1. Hati gembira, 2. Sampai jumpa lagi
+* **Cari Elemen di Canva:** `waving goodbye, happy kids vector`
+* **Ucapan:** "Asyik sekali! Toet toet dan kuk kuk kuk! Sampai jumpa di petualangan seru berikutnya ya!"
+
+---
+
 ## Fase A (Kelas 1) - IPAS: Petualangan Panca Indra: Menemukan Rahasia Tekstur dan Rasa di Kebun Sekolah
 *Kurikulum Merdeka | Dibuat: 15-12-2026 08:17 WIB | Durasi Audio: ±1.9 Menit*
 
