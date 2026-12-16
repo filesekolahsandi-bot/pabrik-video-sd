@@ -1,3 +1,98 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Hutan Huruf: Petualangan Menemukan Suku Kata Pertama yang Hilang di Pohon Rimbun
+*Kurikulum Merdeka | Dibuat: 16-12-2026 11:41 WIB | Durasi Audio: ±2.2 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261216_1141_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Hutan_Huruf_.mp3`](./audio_siap_canva/20261216_1141_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Hutan_Huruf_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Tentu, ini draf deskripsi YouTube yang menarik, edukatif, dan sesuai dengan semangat Kurikulum Merdeka:
+
+---
+
+**[VIDEO PEMBELAJARAN SD] Menjelajah Hutan Huruf: Petualangan Menemukan Suku Kata Pertama yang Hilang di Pohon Rimbun 🌳🦁🔤**
+
+Halo Sahabat Kecil, Bapak/Ibu Guru, dan Orang Tua Hebat! 👋
+
+Selamat datang di petualangan seru "Menjelajah Hutan Huruf"! Di video ini, siswa Kelas 1 SD akan diajak berpetualang ke dalam hutan rimbun untuk membantu hewan-hewan lucu menemukan **suku kata pertama** dari nama mereka yang hilang. 
+
+Video ini disusun berdasarkan **Kurikulum Merdeka - Fase A (Kelas 1 SD)** mata pelajaran Bahasa Indonesia, menggunakan pendekatan bermain sambil belajar yang interaktif dan menyenangkan!
+
+---
+
+🎯 **TUJUAN PEMBELAJARAN SINGKAT:**
+1. Peserta didik dapat mengidentifikasi dan memisahkan suku kata pertama (seperti *ba-, ca-, da-*) dari nama benda atau hewan.
+2. Peserta didik dapat merangkai suku kata awal dengan suku kata berikutnya untuk membaca kata sederhana secara lancar dan percaya diri.
+
+---
+
+💡 **2 IDE AKTIVITAS PROYEK / PENDAMPINGAN (Untuk Guru & Orang Tua):**
+
+**1. Pohon Suku Kata Rimbun (Aktivitas Kreasi di Kelas/Rumah)**
+* **Cara Bermain:** Buat gambar pohon besar dari kertas karton dan tempel di dinding. Gunting kertas berbentuk daun dan tuliskan berbagai suku kata pertama di atasnya (misal: *Ma, Ga, Ku, Pi*). Sediakan gambar hewan/benda tanpa huruf depan. Minta anak menempelkan "daun suku kata" yang tepat pada gambar benda tersebut (Contoh: Daun *"MA"* ditempel di atas gambar *"-CAN"*).
+* **Manfaat:** Melatih motorik halus dan pemahaman konsep suku kata awal secara visual.
+
+**2. Berburu Suku Kata di "Hutan" Halaman (Permainan Outdoor)**
+* **Cara Bermain:** Sembunyikan kartu-kartu berisi suku kata di antara tanaman di halaman rumah atau taman sekolah. Berikan anak "Peta Gambar" (misal: gambar *Babi*, *Batu*, *Baju*). Anak bertugas menjadi "Detektif Hutan" yang harus mencari kartu suku kata awal yang cocok (yaitu suku kata *"BA"*) untuk menyelesaikan misinya.
+* **Manfaat:** Menggabungkan aktivitas fisik dengan belajar membaca, membuat anak tetap aktif dan tidak bosan.
+
+---
+
+📌 Jangan lupa untuk **LIKE, SHARE, dan SUBSCRIBE** agar tidak ketinggalan video petualangan belajar menarik lainnya! Tulis di kolom komentar ya, suku kata apa yang paling disukai si kecil hari ini? 💬
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #MediaPembelajaranSD
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Pagi Hari\n- Menjelajah Hutan Huruf\n- Bermain tebak suku kata
+* **Cari Elemen di Canva:** `morning forest kids, cute brother sister vector`
+* **Ucapan:** "Halo Adik manis! Selamat pagi di Hutan Huruf yang sangat indah ini! Hari ini kita akan bermain tebak suku kata bersama pohon ajaib. Apakah Adik sudah siap berpetualang seru?"
+
+#### Adegan 2 (Menit `00:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pohon Ajaib\n- Daun bentuk abjad\n- Tas ajaib belajar
+* **Cari Elemen di Canva:** `magic alphabet tree, school kids backpack`
+* **Ucapan:** "Halo Kakak! Aku sudah siap membawa tas ajaibku untuk belajar. Lihatlah pohon rimbun itu! Daunnya berbentuk huruf abjad yang sangat warna-warni!"
+
+#### Adegan 3 (Menit `00:29`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Hilang\n- Buah pohon ajaib\n- Membantu sesama
+* **Cari Elemen di Canva:** `sad plant cute, green tree vector`
+* **Ucapan:** "Betul sekali Adik! Pohon itu bernama Pohon Suku Kata. Tapi sayang sekali, ada satu suku kata yang hilang dari buahnya. Bisakah kita membantu pohon itu menemukannya?"
+
+#### Adegan 4 (Menit `00:47`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong\n- Bekerja sama\n- Suka menolong teman
+* **Cari Elemen di Canva:** `teamwork kids, helping each other`
+* **Ucapan:** "Tentu saja Kakak! Kita harus bekerja sama agar suku kata itu kembali. Sikap suka menolong ini sesuai dengan nilai gotong royong Pancasila!"
+
+#### Adegan 5 (Menit `00:57`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Belajar Huruf\n- Huruf B dan A\n- Bunyi suku kata BA
+* **Cari Elemen di Canva:** `letter block ba, cute alphabets`
+* **Ucapan:** "Pintar sekali Adikku! Sekarang coba lihat buah pertama yang jatuh ke tanah. Ada huruf B dan huruf A di sana. Bunyinya menjadi ba!"
+
+#### Adegan 6 (Menit `01:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kata Berawalan BA\n- Baju dan badut\n- Tebakan cerdas
+* **Cari Elemen di Canva:** `cute clown shirt, kids guessing`
+* **Ucapan:** "Wah, aku tahu kata yang berawalan ba! Contohnya adalah kata baju dan kata badut. Apakah tebakanku sudah benar, Kakak?"
+
+#### Adegan 7 (Menit `01:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata BI\n- Huruf B dan I\n- Bunyi suku kata BI
+* **Cari Elemen di Canva:** `letter block bi, smiling children`
+* **Ucapan:** "Hebat! Tebakanmu seratus persen benar, Adik tersayang! Sekarang giliran buah kedua yang memiliki huruf B dan huruf I. Bagaimana bunyi suku kata itu?"
+
+#### Adegan 8 (Menit `01:39`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kata Berawalan BI\n- Bibi dan bisa\n- Belajar membaca
+* **Cari Elemen di Canva:** `happy girl reading, cute aunt vector`
+* **Ucapan:** "Bunyinya adalah bi! Kata yang memakai suku kata bi adalah bibi dan bisa. Aku senang sekali bisa membaca suku kata ini!"
+
+#### Adegan 9 (Menit `01:49`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pohon Tersenyum\n- Buah sudah lengkap\n- Hutan kembali asri
+* **Cari Elemen di Canva:** `happy green tree, smiling forest`
+* **Ucapan:** "Lihatlah sekarang! Pohon Suku Kata sudah tersenyum bahagia karena kita berhasil. Semua buah ajaibnya sudah lengkap kembali di dahan yang rimbun!"
+
+#### Adegan 10 (Menit `02:03`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Selesai Belajar\n- Petualangan seru\n- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `kids waving goodbye, happy ending vector`
+* **Ucapan:** "Hore! Belajar membaca suku kata bersama Kakak sangat menyenangkan! Mari kita berterima kasih kepada Pohon Huruf dan bersiap untuk petualangan besok!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Hewan: Menirukan Bunyi Unik di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 16-12-2026 07:57 WIB | Durasi Audio: ±1.7 Menit*
 
