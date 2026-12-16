@@ -1,3 +1,87 @@
+## Fase A (Kelas 1) - IPAS: Misteri Lima Panca Indera: Petualangan Menjelajah Rasa dan Waktu Makan Siang di Sekolah
+*Kurikulum Merdeka | Dibuat: 16-12-2026 15:48 WIB | Durasi Audio: ±2.3 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261216_1548_Fase_A_Kelas_1_IPAS_Misteri_Lima_Panca_Indera_Petualang.mp3`](./audio_siap_canva/20261216_1548_Fase_A_Kelas_1_IPAS_Misteri_Lima_Panca_Indera_Petualang.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk Fase A (Kelas 1 SD):
+
+***
+
+**Judul Video:** Misteri Lima Panca Indera: Petualangan Menjelajah Rasa dan Waktu Makan Siang di Sekolah | IPAS Kelas 1 Fase A
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! 
+
+Selamat datang di petualangan seru bersama Kurikulum Merdeka! Di video kali ini, kita akan menemani anak-anak Kelas 1 SD menjelajahi "Misteri Lima Panca Indera" melalui momen yang paling mereka sukai: waktu makan siang di sekolah. Bagaimana lidah kita merasakan manisnya buah? Bagaimana hidung mencium harumnya makanan? Mari belajar sains dengan cara yang menyenangkan dan dekat dengan kehidupan sehari-hari!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik dapat mengenali, mengidentifikasi, dan mendeskripsikan fungsi anggota tubuh (lima panca indera) serta mengaitkannya dengan pengalaman nyata saat makan dan beraktivitas sehari-hari.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+
+1. **Untuk Guru (Proyek Kelas - "Tebak Rasa & Aroma"):**
+   Ajak siswa membuat "Misteri Box" berisi beberapa makanan/benda aman (seperti jeruk, garam, gula, daun mint). Secara bergiliran dengan mata tertutup, siswa menggunakan indera pengecap, pembau, dan peraba untuk menebak benda tersebut, lalu mencatatnya di lembar kerja sederhana.
+2. **Untuk Orang Tua (Pendampingan di Rumah - "Jurnal Makan Siangku"):**
+   Saat mendampingi anak makan siang di rumah, ajak mereka berdiskusi menggunakan 5 panca indera. Tanyakan: *"Bagaimana tekstur makanannya? Apa rasanya? Bagaimana aromanya?"* Ini melatih anak menyadari fungsi tubuh mereka secara sadar (*mindful*).
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak guru dan orang tua yang terbantu dalam mendampingi proses belajar anak. Tulis di kolom komentar ide video selanjutnya yang ingin dibahas!
+
+#KurikulumMerdeka #IPASKelas1 #PancaIndera #BelajarMenyenangkan #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mengenal Panca Indera | Alat indera manusia | Petualangan waktu makan
+* **Cari Elemen di Canva:** `school lunch children`
+* **Ucapan:** "Halo teman-teman kelas satu yang hebat dan cerdas! Bel sekolah sudah berbunyi tanda waktu makan siang! Mari kita bersiap petualangan mengenal lima panca indera!"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kebiasaan Makan Sehat | Cuci tangan bersih | Berdoa sebelum makan
+* **Cari Elemen di Canva:** `kids washing hands`
+* **Ucapan:** "Asyik, perutku sudah berbunyi nyaring tanda sangat lapar! Sebelum makan, kita harus mencuci tangan sampai bersih! Jangan lupa berdoa bersama terlebih dahulu ya, Kak!"
+
+#### Adegan 3 (Menit `00:26`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Indera Penglihat | Mata untuk melihat | Warna makanan sehat
+* **Cari Elemen di Canva:** `eye cartoon lunchbox`
+* **Ucapan:** "Lihatlah bekal makanan kita yang berwarna-warni indah ini! Mata adalah indera penglihat utama bagi tubuh kita! Mata membantu kita melihat warna nasi, sayur, dan buah!"
+
+#### Adegan 4 (Menit `00:42`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Indera Pencium | Hidung menghirup aroma | Bau harum makanan
+* **Cari Elemen di Canva:** `nose smell soup`
+* **Ucapan:** "Wah, aroma sup ayam hangat ini harum sekali! Hidung adalah alat indera penciuman yang hebat sekali! Apakah kamu bisa mencium wangi dari makananmu juga?"
+
+#### Adegan 5 (Menit `00:53`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Indera Pengecap | Lidah merasakan makanan | Manis asin asam pahit
+* **Cari Elemen di Canva:** `tasting food tongue`
+* **Ucapan:** "Sekarang mari kita cicipi rasa sup yang lezat! Lidah adalah indera pengecap rasa pada tubuh kita! Lidah bisa merasakan manis, asin, asam, dan pahit!"
+
+#### Adegan 6 (Menit `01:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Indera Peraba | Kulit merasakan suhu | Panas dingin dan halus
+* **Cari Elemen di Canva:** `hand touching bowl`
+* **Ucapan:** "Aduh, mangkuk sup ini terasa hangat di tangan! Kulit pada tubuh kita adalah indera peraba yang peka! Kulit bisa merasakan suhu panas, dingin, dan juga kasar!"
+
+#### Adegan 7 (Menit `01:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Indera Pendengar | Telinga mendengarkan suara | Suara makanan renyah
+* **Cari Elemen di Canva:** `ear listening sound`
+* **Ucapan:** "Kriuk! Dengar suara kerupuk yang renyah sekali ini! Telinga adalah alat indera pendengar kita yang berguna! Telinga membantu kita mendengar suara saat mengunyah makanan!"
+
+#### Adegan 8 (Menit `01:37`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila | Bernalar kritis bersyukur | Menjaga kesehatan tubuh
+* **Cari Elemen di Canva:** `happy children thinking`
+* **Ucapan:** "Jadi semua panca indera bekerja sama saat kita makan? Luar biasa sekali tubuh indah ciptaan Tuhan ini ya! Kita harus selalu bersyukur dan menjaga kesehatan tubuh kita!"
+
+#### Adegan 9 (Menit `01:48`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Semangat Gotong Royong | Rapikan kotak makan | Menjaga kebersihan kelas
+* **Cari Elemen di Canva:** `kids cleaning table`
+* **Ucapan:** "Betul sekali, wah kamu sangat pintar dan bernalar kritis! Mari kita rapikan kembali tempat makan secara bersama-sama! Gotong royong membersihkan meja membuat kelas kita selalu bersih!"
+
+#### Adegan 10 (Menit `02:04`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Rangkuman Panca Indera | Lima indera tubuh | Tantangan tebak rasa
+* **Cari Elemen di Canva:** `children wave goodbye`
+* **Ucapan:** "Selesai sudah petualangan panca indera kita hari ini! Coba tebak rasa makanan favorit bersama teman baikmu! Sampai jumpa di petualangan seru dan menyenangkan berikutnya!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Hutan Huruf: Petualangan Menemukan Suku Kata Pertama yang Hilang di Pohon Rimbun
 *Kurikulum Merdeka | Dibuat: 16-12-2026 11:41 WIB | Durasi Audio: ±2.2 Menit*
 
