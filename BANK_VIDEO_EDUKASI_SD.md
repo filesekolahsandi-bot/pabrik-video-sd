@@ -1,3 +1,97 @@
+## Fase C (Kelas 5) - Pendidikan Pancasila: Misi Rahasia Detektif Pancasila: Menjaga Hak dan Kewajiban di Rumah Pohon
+*Kurikulum Merdeka | Dibuat: 16-12-2026 23:32 WIB | Durasi Audio: ±2.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261216_2332_Fase_C_Kelas_5_Pendidikan_Pancasila_Misi_Rahasia_Detekt.mp3`](./audio_siap_canva/20261216_2332_Fase_C_Kelas_5_Pendidikan_Pancasila_Misi_Rahasia_Detekt.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draft deskripsi YouTube yang menarik, edukatif, dan sesuai dengan standar Kurikulum Merdeka:
+
+---
+
+🔍 **Misi Rahasia Detektif Pancasila: Menjaga Hak dan Kewajiban di Rumah Pohon** 🔍
+
+Halo Agen Muda Kelas 5! 🕵️‍♂️🕵️‍♀️ 
+Selamat datang di markas besar Detektif Pancasila! Dalam episode kali ini, kita mendapatkan misi rahasia untuk memecahkan misteri di Rumah Pohon. Bersama-sama, kita akan belajar bagaimana cara menjaga keseimbangan antara **Hak dan Kewajiban** di rumah, sekolah, dan lingkungan sekitar.
+
+Apakah kamu siap menjadi Detektif Pancasila yang tangguh dan bertanggung jawab? Yuk, tonton videonya sampai selesai dan selesaikan misinya! 🚀
+
+---
+
+🎯 **TUJUAN PEMBELAJARAN (Fase C - Kelas 5):**
+1. Peserta didik mampu mengidentifikasi dan membedakan konsep **Hak** dan **Kewajiban** secara tepat dalam kehidupan sehari-hari.
+2. Peserta didik dapat menampilkan sikap bertanggung jawab dalam memenuhi kewajiban serta menghormati hak orang lain di lingkungan rumah dan sekolah.
+
+---
+
+💡 **IDE AKTIVITAS PROYEK & PENDAMPINGAN (Untuk Guru & Orang Tua):**
+
+**1. [Untuk Guru] Proyek "Buku Catatan Detektif Sekolah" (Aktivitas Kelompok)**
+* **Cara Bermain:** Guru membagi siswa menjadi beberapa kelompok detektif. Setiap kelompok diberi tugas mengamati lingkungan sekolah selama 1 hari untuk mencatat 3 pelaksanaan kewajiban (misal: piket kelas, mengantre) dan 3 pemenuhan hak (misal: menggunakan perpustakaan, mendengarkan penjelasan guru).
+* **Output:** Siswa membuat laporan sederhana berbentuk "Jurnal Detektif" dan mempresentasikannya di depan kelas.
+
+**2. [Untuk Orang Tua] Proyek "Papan Misi Rumah Pohon" (Aktivitas di Rumah)**
+* **Cara Bermain:** Orang tua bersama anak membuat papan kesepakatan visual di rumah yang dibagi menjadi dua kolom: "Misi Saya" (Kewajiban: merapikan tempat tidur, belajar) dan "Reward Saya" (Hak: waktu bermain *game*, memilih menu makan malam). 
+* **Tujuan:** Mengajarkan anak secara langsung bahwa hak akan diperoleh setelah kewajiban dilaksanakan dengan penuh tanggung jawab.
+
+---
+
+📌 **Jangan lupa LIKE, SHARE, dan SUBSCRIBE untuk misi-misi seru berikutnya!** 
+
+#KurikulumMerdeka #PendidikanPancasila #Kelas5SD #HakDanKewajiban #ProfilPelajarPancasila
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Detektif Pancasila / 1. Menjaga Rumah Pohon / 2. Memahami Hak dan Kewajiban
+* **Cari Elemen di Canva:** `treehouse kids detective`
+* **Ucapan:** "Halo semua kawan Detektif Cilik di seluruh Indonesia! Selamat datang di dalam Rumah Pohon Pancasila kita! Apakah kamu siap menjalankan misi rahasia yang sangat seru?"
+
+#### Adegan 2 (Menit `00:14`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Masalah di Rumah Pohon / 1. Sampah berserakan di lantai / 2. Kewajiban belum dilaksanakan
+* **Cari Elemen di Canva:** `messy room illustration`
+* **Ucapan:** "Wah, coba lihat tempat di dalam rumah pohon ini Kak! Mengapa ada sampah biskuit dan buku berserakan di lantai? Siapa yang lupa membersihkan tempat bermain hebat kita ini?"
+
+#### Adegan 3 (Menit `00:26`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pengertian Kewajiban / 1. Sesuatu yang wajib dilakukan / 2. Dilaksanakan dengan penuh tanggung jawab
+* **Cari Elemen di Canva:** `kids cleaning duties`
+* **Ucapan:** "Inilah tugas pertama kita sebagai seorang Detektif Pancasila! Sebelum menuntut hak, kita harus melaksanakan kewajiban terlebih dahulu! Kewajiban adalah sesuatu yang wajib kita lakukan dengan penuh tanggung jawab!"
+
+#### Adegan 4 (Menit `00:44`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pelaksanaan Kewajiban / 1. Gotong royong membersihkan ruangan / 2. Merapikan buku dan sampah
+* **Cari Elemen di Canva:** `kids cleaning together`
+* **Ucapan:** "Aku siap melaksanakan tugas penting ini sekarang wahai Kakak! Mari kita gotong royong membersihkan rumah pohon ini bersama-sama! Aku menyapu lantai dan Kakak merapikan buku di rak ya!"
+
+#### Adegan 5 (Menit `00:55`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pengertian Hak / 1. Sesuatu yang layak diterima / 2. Diperoleh setelah kewajiban selesai
+* **Cari Elemen di Canva:** `clean treehouse happy`
+* **Ucapan:** "Wah, kamu sangat hebat dalam menjalankan kewajiban penting ini! Sekarang rumah pohon kita sudah menjadi bersih dan sangat nyaman! Setelah kewajiban selesai, saatnya kita mendapatkan hak kita bersama!"
+
+#### Adegan 6 (Menit `01:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Contoh Hak Anak / 1. Bermain dengan aman dan nyaman / 2. Membaca buku cerita kesukaan
+* **Cari Elemen di Canva:** `happy kid reading`
+* **Ucapan:** "Hore, sekarang aku tahu contoh hak kita di rumah pohon! Kita berhak bermain dengan nyaman dan membaca buku cerita kesukaan! Apakah hak dan kewajiban harus selalu dilaksanakan secara seimbang Kak?"
+
+#### Adegan 7 (Menit `01:26`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Keseimbangan Hak Kewajiban / 1. Harus berjalan seimbang dan selaras / 2. Menciptakan kerukunan hidup bersama
+* **Cari Elemen di Canva:** `balance scale kids`
+* **Ucapan:** "Tentu saja harus seimbang wahai Adikku yang sangat pintar! Jika kita hanya menuntut hak saja, suasana akan menjadi tidak rukun! Bernalar kritis membantu kita paham pentingnya keseimbangan hak dan kewajiban!"
+
+#### Adegan 8 (Menit `01:44`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Misi Berhasil / 1. Rumah pohon bersih dan nyaman / 2. Hak dan kewajiban seimbang
+* **Cari Elemen di Canva:** `kid detective badge`
+* **Ucapan:** "Berarti misi rahasia detektif kita hari ini berhasil dengan sukses! Kita sudah menjaga kebersihan dan mendapat tempat bermain yang nyaman! Aku siap menjadi anak berakhlak mulia di mana saja berada!"
+
+#### Adegan 9 (Menit `01:57`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila / 1. Mengutamakan kewajiban sebelum hak / 2. Berakhlak mulia dan bertanggung jawab
+* **Cari Elemen di Canva:** `pancasila student character`
+* **Ucapan:** "Jawabanmu benar sekali wahai adikku yang sangat cerdas! Mengutamakan kewajiban sebelum hak adalah ciri utama Pelajar Pancasila sejati! Mari selalu ingatkan teman di rumah dan sekolah dengan santun!"
+
+#### Adegan 10 (Menit `02:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pesan Detektif Pancasila / 1. Lakukan kewajiban dengan penuh tanggung jawab / 2. Nikmati hak dengan bijak dan seimbang
+* **Cari Elemen di Canva:** `kids waving illustration`
+* **Ucapan:** "Siap, aku siap laksanakan pesan berharga ini wahai Kakak! Salam Detektif Pancasila untuk teman hebat di seluruh Indonesia! Laksanakan kewajibanmu dulu baru dapatkan hakmu secara seimbang ya!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Misi Rahasia Suku Kata: Petualangan Menemukan Hewan Misterius di Hutan Huruf
 *Kurikulum Merdeka | Dibuat: 16-12-2026 19:48 WIB | Durasi Audio: ±2.5 Menit*
 
