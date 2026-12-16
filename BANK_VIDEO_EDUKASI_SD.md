@@ -1,3 +1,105 @@
+## Fase B (Kelas 4) - Matematika: Misteri Suhu Ruangan: Petualangan Termometer Ajaib di Istana Es yang Mencair
+*Kurikulum Merdeka | Dibuat: 17-12-2026 03:31 WIB | Durasi Audio: ±1.7 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261217_0331_Fase_B_Kelas_4_Matematika_Misteri_Suhu_Ruangan_Petualan.mp3`](./audio_siap_canva/20261217_0331_Fase_B_Kelas_4_Matematika_Misteri_Suhu_Ruangan_Petualan.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi video YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk Fase B (Kelas 4 SD):
+
+***
+
+**Judul Video:** Misteri Suhu Ruangan: Petualangan Termometer Ajaib di Istana Es yang Mencair | Matematika Fase B (Kelas 4)
+
+**Deskripsi:**
+Pernahkah kalian membayangkan bagaimana rasanya berada di istana es yang tiba-tiba mencair? 🧊✨ 
+Bergabunglah dalam petualangan seru bersama "Termometer Ajaib" untuk memecahkan misteri perubahan suhu ruangan! Melalui video pembelajaran ini, siswa kelas 4 SD (Fase B) akan diajak untuk memahami konsep dasar pengukuran suhu menggunakan termometer, membaca skala suhu, serta mengaitkannya dengan kehidupan sehari-hari secara menyenangkan dan Kontekstual sesuai semangat **Kurikulum Merdeka**.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Mengenal alat ukur suhu (termometer) dan satuannya.
+2. Membaca dan menuliskan besar suhu ruangan atau benda dengan tepat.
+3. Memahami pengaruh perubahan suhu terhadap suatu benda (mencair/membeku).
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas):** *“Detektif Termometer”*. Ajak siswa berkeliling sekolah untuk mengukur suhu di berbagai tempat (di bawah pohon, di dalam kelas, di dekat jendela yang terkena matahari) menggunakan termometer. Minta mereka mencatat dan membandingkan hasil pengukurannya dalam bentuk tabel sederhana.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Eksperimen Es Batu”*. Dampingi anak mengamati es batu yang ditarik keluar dari freezer dan dibiarkan di suhu ruang. Gunakan termometer (jika ada) atau amati perubahan wujudnya setiap 5 menit sambil berdiskusi tentang bagaimana suhu lingkungan mempengaruhi es tersebut.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan NYALAKAN LONCENG NOTIFIKASI** agar tidak ketinggalan video petualangan matematika seru lainnya! Tulis di kolom komentar benda apa lagi yang ingin kita ukur suhunya! 🌡️👇
+
+#KurikulumMerdeka #MatematikaKelas4 #BelajarMatematika #FaseB #TermometerAjaib
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misteri Suhu Ruangan
+• Suhu adalah ukuran panas suatu benda.
+• Alat pengukurnya adalah termometer.
+* **Cari Elemen di Canva:** `thermometer ice castle kids`
+* **Ucapan:** "Halo Adik manis! Lihatlah Istana Es kita mencair karena suhu ruangan ini terlalu panas! Bisakah kita menyelamatkan es itu dengan bantuan termometer ajaib ini?"
+
+#### Adegan 2 (Menit `00:15`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mengenal Termometer Ruangan
+• Perhatikan angka pada garis termometer.
+• Angka menunjukkan besar suhu udara.
+* **Cari Elemen di Canva:** `kids reading thermometer science`
+* **Ucapan:** "Wah, termometer ini punya angka-angka unik! Bagaimana cara membaca suhu di dalam ruangan ajaib ini, Kakak?"
+
+#### Adegan 3 (Menit `00:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Cara Membaca Suhu
+• Lihat posisi permukaan cairan merah.
+• Baca angka yang sejajar dengan cairan.
+* **Cari Elemen di Canva:** `red liquid thermometer closeup`
+* **Ucapan:** "Caranya sangat mudah, Adikku! Kamu harus melihat ujung cairan merah di dalam pipa kaca termometer itu dengan teliti!"
+
+#### Adegan 4 (Menit `00:34`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suhu Tiga Puluh Derajat
+• Angka 30 derajat Celsius cukup hangat.
+• Udara hangat membuat es mudah mencair.
+* **Cari Elemen di Canva:** `melting ice cube cartoon`
+* **Ucapan:** "Oh begitu! Cairannya berhenti tepat di angka tiga puluh derajat Celsius! Apakah angka itu membuat es kita cepat mencair, Kak?"
+
+#### Adegan 5 (Menit `00:44`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Perubahan Wujud Benda
+• Suhu tinggi membuat es mencair.
+• Suhu rendah membuat air membeku.
+* **Cari Elemen di Canva:** `sun ice cube melting`
+* **Ucapan:** "Betul sekali, Adik cerdas! Suhu tinggi membuat es mencair, sedangkan suhu rendah membuat air membeku menjadi es batu kembali!"
+
+#### Adegan 6 (Menit `00:57`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong Menyelamatkan Es
+• Bekerja sama membuat pekerjaan cepat selesai.
+• Sifat gotong royong adalah Profil Pancasila.
+* **Cari Elemen di Canva:** `kids teamwork cooperation`
+* **Ucapan:** "Kalau begitu, mari kita bekerja sama memindahkan sisa es ke tempat yang lebih dingin agar istana es kita selamat!"
+
+#### Adegan 7 (Menit `01:03`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Menurunkan Suhu Ruangan
+• Kipas angin membantu menyejukkan udara.
+• Suhu ruangan menjadi lebih rendah.
+* **Cari Elemen di Canva:** `electric fan kids room`
+* **Ucapan:** "Ide yang luar biasa! Kita letakkan di dekat kipas angin ini agar suhunya turun dan esnya tidak mencair lagi, ya!"
+
+#### Adegan 8 (Menit `01:14`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suhu Dua Puluh Derajat
+• Angka 20 derajat Celsius terasa sejuk.
+• Es berhenti mencair pada suhu sejuk.
+* **Cari Elemen di Canva:** `happy kids winter ice`
+* **Ucapan:** "Hore, suhu di termometer sekarang turun ke angka dua puluh derajat Celsius! Istana es kita jadi aman kembali, Kak!"
+
+#### Adegan 9 (Menit `01:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Berpikir Kritis dan Bersyukur
+• Bernalar kritis menyelesaikan masalah suhu.
+• Bersyukur adalah nilai Profil Pancasila.
+* **Cari Elemen di Canva:** `smart kids happy learning`
+* **Ucapan:** "Kamu hebat sekali sudah berpikir kritis dan teliti menggunakan termometer hari ini! Kita harus selalu bersyukur kepada Tuhan atas ilmu baru ini, ya!"
+
+#### Adegan 10 (Menit `01:36`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa Kembali
+• Belajar matematika itu sangat menyenangkan.
+• Sampai jumpa di petualangan berikutnya.
+* **Cari Elemen di Canva:** `kids wave goodbye cartoon`
+* **Ucapan:** "Sampai jumpa di petualangan matematika seru berikutnya, teman-teman! Tetaplah semangat belajar sains setiap hari di rumah ya!"
+
+---
+
 ## Fase C (Kelas 5) - Pendidikan Pancasila: Misi Rahasia Detektif Pancasila: Menjaga Hak dan Kewajiban di Rumah Pohon
 *Kurikulum Merdeka | Dibuat: 16-12-2026 23:32 WIB | Durasi Audio: ±2.5 Menit*
 
