@@ -1,3 +1,96 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Misi Rahasia Suku Kata: Petualangan Menemukan Hewan Misterius di Hutan Huruf
+*Kurikulum Merdeka | Dibuat: 16-12-2026 19:48 WIB | Durasi Audio: ±2.5 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261216_1948_Fase_A_Kelas_1_Bahasa_Indonesia_Misi_Rahasia_Suku_Kata_.mp3`](./audio_siap_canva/20261216_1948_Fase_A_Kelas_1_Bahasa_Indonesia_Misi_Rahasia_Suku_Kata_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, rapi, dan sesuai dengan standar Kurikulum Merdeka:
+
+---
+
+**Judul Video:** Misi Rahasia Suku Kata: Petualangan Menemukan Hewan Misterius di Hutan Huruf 🌲🦁
+
+**[DESKRIPSI VIDEO]**
+Halo Sahabat Edukasi dan Adik-Adik Hebat! 👋✨
+
+Selamat datang di petualangan seru **"Misi Rahasia Suku Kata"**! Kali ini, adik-adik Kelas 1 SD akan diajak menjelajahi *Hutan Huruf* yang penuh misteri. Tugas kalian adalah membantu Detektif Huruf menyatukan suku kata yang terpisah untuk mengungkap nama hewan-hewan misterius yang bersembunyi di dalam hutan! 
+
+Video ini dirancang khusus untuk pembelajaran Bahasa Indonesia Fase A (Kelas 1) dengan pendekatan bermain sambil belajar yang interaktif dan menyenangkan. Yuk, siapkan matamu yang jeli dan suaramu yang nyaring, kita selesaikan misinya bersama! 🔍📚
+
+---
+
+🎯 **TUJUAN PEMBELAJARAN (Fase A - Kelas 1):**
+1. Peserta didik mampu mengenali, mengeja, dan merangkai kombinasi suku kata (K-V dan K-V-K) menjadi kata yang bermakna (nama hewan).
+2. Peserta didik dapat meningkatkan keterampilan membaca nyaring *(fluent reading)* dan memperkaya kosakata baru dengan cara yang menyenangkan.
+
+---
+
+💡 **2 IDE AKTIVITAS PROYEK / PENDAMPINGAN (Untuk Guru & Orang Tua):**
+
+1. **Aktivitas Sekolah: "Berburu Suku Kata di Hutan Kelas" (Offline Scavenger Hunt)**
+   * **Cara Bermain:** Guru menyembunyikan kartu-kartu suku kata (misal: *BA*, *TANG*, *KU*, *CING*) di sudut-sudut kelas. Siswa dibagi menjadi kelompok "Detektif Kecil" untuk mencari kartu tersebut dan mencocokkannya di papan tulis hingga membentuk nama hewan yang utuh.
+2. **Aktivitas Rumah: "Kotak Rahasia Hewan Misterius" (Bersama Orang Tua)**
+   * **Cara Bermain:** Orang tua menyiapkan kotak bekas yang diisi gulungan kertas berisi suku kata. Anak mengambil 2-3 gulungan secara acak, merangkainya menjadi nama hewan, lalu menyuarakan bunyi hewan tersebut atau menggambarkannya di buku gambar.
+
+---
+
+📌 Jangan lupa *LIKE*, *SHARE*, dan *SUBSCRIBE* agar tidak ketinggalan petualangan seru lainnya! Selamat belajar! 🚀
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarSukuKata #MediaPembelajaranSD
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Hutan Huruf | 1. Membaca suku kata | 2. Menemukan hewan misterius
+* **Cari Elemen di Canva:** `magic forest cartoon, cute boy girl explorer`
+* **Ucapan:** "Halo adik-adik semua, selamat datang di Hutan Huruf yang sangat ajaib! Hari ini kita mendapat misi rahasia untuk menemukan hewan misterius. Apakah kamu sudah siap berpetualang bersama Kakak dan Adik?"
+
+#### Adegan 2 (Menit `00:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mengenal Suku Kata | 1. Potongan bunyi kata | 2. Digabung menjadi kata
+* **Cari Elemen di Canva:** `tree with paper clue cartoon, kids holding magnifying glass`
+* **Ucapan:** "Wah, Adik sudah tidak sabar ingin memulai petualangan seru ini! Lihat, ada potongan kertas suku kata yang menempel di pohon! Mari kita kumpulkan bersama agar bisa menemukan petunjuk pertama!"
+
+#### Adegan 3 (Menit `00:30`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Menggabungkan Suku Kata | 1. GA ditambah JAH | 2. Menjadi kata GAJAH
+* **Cari Elemen di Canva:** `syllable cards red, cute elephant cartoon`
+* **Ucapan:** "Coba perhatikan dua potongan suku kata warna merah di bawah ini! Ada suku kata GA dan ada juga suku kata JAH. Jika kita gabungkan kedua suku kata ini, jadi kata apa?"
+
+#### Adegan 4 (Menit `00:46`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila | 1. Bernalar kritis | 2. Teliti membaca petunjuk
+* **Cari Elemen di Canva:** `elephant illustration, jungle river cartoon`
+* **Ucapan:** "Wah, kalau digabung menjadi kata GAJAH yang bertubuh sangat besar! Hebat sekali, kita berhasil menemukan hewan pertama dengan bernalar kritis! Mari kita cari potongan suku kata berikutnya di dekat sungai!"
+
+#### Adegan 5 (Menit `01:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Tebak Hewan Kedua | 1. Suku kata KU | 2. Suku kata DA
+* **Cari Elemen di Canva:** `brown horse running cartoon, river jungle landscape`
+* **Ucapan:** "Lihat di seberang sungai, ada dua kartu suku kata lagi! Kartu pertama berbunyi KU dan kartu kedua berbunyi DA. Ayo tebak, hewan apa yang lari sangat cepat ini?"
+
+#### Adegan 6 (Menit `01:15`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong | 1. Bekerja sama | 2. Menyelesaikan misi bersama
+* **Cari Elemen di Canva:** `kids high five cartoon, cute running horse`
+* **Ucapan:** "Adik tahu jawabannya, pasti hewan itu bernama KUDA yang suka berlari! Kita harus bekerja sama dengan baik untuk menyelesaikan semua misi rahasia! Sekarang tinggal satu hewan misterius lagi yang belum kita temukan!"
+
+#### Adegan 7 (Menit `01:29`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Tiga Suku Kata | 1. KE + LIN + CI | 2. Menjadi KELINCI
+* **Cari Elemen di Canva:** `three puzzle pieces paper, cute rabbit cartoon`
+* **Ucapan:** "Petunjuk terakhir ini memiliki tiga potongan suku kata yang sangat unik! Ada suku kata KE, lalu LIN, dan yang terakhir adalah CI. Mari kita susun secara mandiri agar menjadi nama hewan!"
+
+#### Adegan 8 (Menit `01:47`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kemandirian Belajar | 1. Membaca secara mandiri | 2. Menyusun kata dengan tepat
+* **Cari Elemen di Canva:** `cute white rabbit carrot, happy kids celebrating`
+* **Ucapan:** "Jika tiga suku kata itu disusun, dibaca menjadi kata KELINCI! Hewan lucu yang suka melompat dan makan wortel yang segar ini! Hore, kita sudah berhasil menemukan semua hewan di Hutan Huruf!"
+
+#### Adegan 9 (Menit `02:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Rangkuman Kata | 1. GA-JAH, KU-DA, KE-LIN-CI | 2. Gemar membaca setiap hari
+* **Cari Elemen di Canva:** `animals collection flat, open book magic spark`
+* **Ucapan:** "Kalian luar biasa sudah membaca suku kata GAJAH, KUDA, dan KELINCI! Membaca suku kata itu ternyata sangat mudah dan menyenangkan sekali, kan? Teruslah berlatih membaca di rumah agar makin pintar dan mandiri!"
+
+#### Adegan 10 (Menit `02:19`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila | 1. Cerdas dan bernalar kritis | 2. Berakhlak mulia dan ceria
+* **Cari Elemen di Canva:** `kids waving goodbye cartoon, indonesia kids cartoon`
+* **Ucapan:** "Sampai jumpa di petualangan seru Hutan Huruf pada episode berikutnya! Jangan lupa untuk selalu semangat belajar membaca suku kata bersama-sama ya! Mari kita menjadi anak Indonesia yang cerdas dan berakhlak mulia!"
+
+---
+
 ## Fase A (Kelas 1) - IPAS: Misteri Lima Panca Indera: Petualangan Menjelajah Rasa dan Waktu Makan Siang di Sekolah
 *Kurikulum Merdeka | Dibuat: 16-12-2026 15:48 WIB | Durasi Audio: ±2.3 Menit*
 
