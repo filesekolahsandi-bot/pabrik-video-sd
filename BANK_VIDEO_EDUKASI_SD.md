@@ -1,3 +1,108 @@
+## Fase B (Kelas 4) - Matematika: Misteri Kelipatan dan Faktor: Petualangan Membagi Ransum Pendaki di Puncak Gunung Rinjani
+*Kurikulum Merdeka | Dibuat: 17-12-2026 15:43 WIB | Durasi Audio: ±1.7 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261217_1543_Fase_B_Kelas_4_Matematika_Misteri_Kelipatan_dan_Faktor_.mp3`](./audio_siap_canva/20261217_1543_Fase_B_Kelas_4_Matematika_Misteri_Kelipatan_dan_Faktor_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** Misteri Kelipatan dan Faktor: Petualangan Membagi Ransum Pendaki di Puncak Gunung Rinjani [Matematika Fase B - Kelas 4]
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Sahabat Belajar! 🎒✨ 
+Pernahkah kalian membayangkan bagaimana cara para pendaki gunung membagi bekal (ransum) mereka secara adil selama perjalanan? Di video ini, kita akan berpetualang ke Gunung Rinjani sambil memecahkan "Misteri Kelipatan dan Faktor" bersama Kak [Nama Anda/Channel]. 
+
+Melalui cerita petualangan yang seru dan kontekstual, belajar matematika di Kurikulum Merdeka jadi terasa dekat dengan kehidupan sehari-hari. Cocok untuk siswa Kelas 4 SD (Fase B).
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa diharapkan mampu:
+1. Menjelaskan dan menentukan kelipatan suatu bilangan cacah.
+2. Menjelaskan dan menentukan faktor suatu bilangan cacah.
+3. Menyelesaikan masalah kontekstual sehari-hari yang berkaitan dengan kelipatan dan faktor dengan antusias.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas):** *“Toko Bekal Pendaki”*. Buat simulasi toko kecil di kelas. Siswa dibagi menjadi kelompok pendaki dan penjaga toko. Mereka harus mengemas logistik (misalnya biskuit atau permen) ke dalam beberapa kantong dengan jumlah sama rata (penerapan konsep **Faktor**) dan menghitung stok logistik yang bertambah setiap kelipatan hari pendakian (penerapan konsep **Kelipatan**).
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Membagi Jatah Camilan Keluarga”*. Ajak anak menyiapkan camilan (misalnya 12 buah kue). Tanyakan kepada anak, "Jika kita ingin membaginya ke dalam piring tanpa sisa, ada berapa cara (piring) yang bisa kita gunakan?" Ajak anak mengeksplorasi pembagian tersebut untuk memahami konsep faktor secara nyata di dapur.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak guru dan siswa yang terbantu dalam belajar matematika yang menyenangkan! 🏔️🔢
+
+#KurikulumMerdeka #MatematikaKelas4 #FaseB #BelajarMatematika #MerdekaBelajar
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Rinjani
+- Persiapan mendaki gunung
+- Belajar matematika seru
+* **Cari Elemen di Canva:** `mountain camping kids`
+* **Ucapan:** "Halo Adik manis! Kita sudah sampai di kaki Gunung Rinjani untuk berkemah! Tas ransum pendaki ini harus kita bagi rata dengan adil ya!"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Tugas Pendaki Cilik
+- Membagi ransum makanan
+- Menghitung jumlah perbekalan
+* **Cari Elemen di Canva:** `kids hiking backpack`
+* **Ucapan:** "Asyik sekali! Tapi Kakak, bagaimana cara membagi semua makanan ini supaya adil untuk semua pendaki? Aku bingung sekali!"
+
+#### Adegan 3 (Menit `00:23`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misteri Kelipatan
+- Hasil kali suatu bilangan
+- Lompatan angka yang teratur
+* **Cari Elemen di Canva:** `water bottles counting`
+* **Ucapan:** "Tenang saja Adik! Kita bisa memakai ilmu kelipatan bilangan untuk menghitung persediaan air minum kita! Coba lihat botol air ini!"
+
+#### Adegan 4 (Menit `00:36`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hitung Kelipatan Tiga
+- Angka tiga dan enam
+- Sembilan dan dua belas
+* **Cari Elemen di Canva:** `numbers math kids`
+* **Ucapan:** "Wah, angka berapa saja yang harus kita hitung untuk persediaan tiga hari ke depan ya Kak?"
+
+#### Adegan 5 (Menit `00:42`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Barisan Kelipatan
+- Angka bertambah secara tetap
+- Konsep matematika dasar
+* **Cari Elemen di Canva:** `green checkmark vector`
+* **Ucapan:** "Pintar sekali Adikku! Kelipatan tiga adalah tiga, enam, sembilan, dua belas, dan seterusnya tanpa henti! Kita harus teliti ya!"
+
+#### Adegan 6 (Menit `00:56`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mengenal Faktor
+- Pembagi suatu angka tertentu
+- Hasil sisa pembagian nol
+* **Cari Elemen di Canva:** `puzzle pieces kids`
+* **Ucapan:** "Kalau kelipatan sudah jelas, sekarang apa gunanya ilmu faktor bilangan untuk pendakian kita ini Kak?"
+
+#### Adegan 7 (Menit `01:02`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Batang Cokelat Pendaki
+- Total dua belas cokelat
+- Siap dibagi rata kelompok
+* **Cari Elemen di Canva:** `chocolate bar sweet`
+* **Ucapan:** "Faktor adalah bilangan yang bisa membagi habis suatu angka tanpa sisa! Perhatikan dua belas batang cokelat di tas ini!"
+
+#### Adegan 8 (Menit `01:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Faktor Angka Dua Belas
+- Bisa membagi habis dua belas
+- Perkalian yang menghasilkan angka itu
+* **Cari Elemen di Canva:** `happy school kids`
+* **Ucapan:** "Berarti angka satu, dua, tiga, empat, enam, dan dua belas adalah faktor dari dua belas ya Kak?"
+
+#### Adegan 9 (Menit `01:21`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong
+- Bekerja sama dengan baik
+- Saling membantu sesama teman
+* **Cari Elemen di Canva:** `teamwork kids happy`
+* **Ucapan:** "Hebat sekali! Kerja sama kita membuat semua tugas kelompok selesai dengan cepat dan sangat adil!"
+
+#### Adegan 10 (Menit `01:31`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mandiri dan Bernalar Kritis
+- Paham konsep kelipatan faktor
+- Siap menjelajah gunung tinggi
+* **Cari Elemen di Canva:** `waving kids goodbye`
+* **Ucapan:** "Belajar matematika di alam bebas ternyata sangat menyenangkan! Sampai jumpa di petualangan seru berikutnya ya teman-teman!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Bunyi Huruf: Petualangan Suara Hewan Ajaib di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 17-12-2026 11:37 WIB | Durasi Audio: ±1.6 Menit*
 
