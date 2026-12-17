@@ -1,3 +1,105 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Huruf Ajaib: Menemukan Bunyi Hewan di Hutan Rimba
+*Kurikulum Merdeka | Dibuat: 18-12-2026 03:31 WIB | Durasi Audio: ±1.3 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261218_0331_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Huruf_Ajaib.mp3`](./audio_siap_canva/20261218_0331_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Huruf_Ajaib.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan kebutuhan Anda untuk video pembelajaran Bahasa Indonesia Kurikulum Merdeka Fase A (Kelas 1):
+
+***
+
+**Judul Video:** Petualangan Huruf Ajaib: Menemukan Bunyi Hewan di Hutan Rimba | Bahasa Indonesia Kelas 1
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel pembelajaran interaktif Kurikulum Merdeka. 
+
+Di video ini, siswa kelas 1 (Fase A) akan diajak bertualang ke Hutan Rimba bersama "Huruf Ajaib" untuk mengenal bentuk huruf, melafalkan bunyi huruf, dan mencocokkannya dengan suara-suara hewan yang ada di sekitar kita. Belajar membaca jadi terasa seperti bermain!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengenali bentuk dan bunyi huruf abjad (fokus pada huruf vokal dan konsonan awal), serta merangkai bunyi huruf menjadi suku kata sederhana berdasarkan tiruan bunyi hewan (onomakope) dengan tepat dan antusias.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+1. **Bagi Guru (Proyek Kelas - "Pohon Bunyi Hewan"):** Ajak siswa membuat poster "Pohon Huruf". Setiap anak menempelkan gambar hewan favorit mereka dan menuliskan bunyi/suara hewan tersebut di bawahnya, lalu membacakannya di depan kelas untuk melatih kemampuan berbicara dan fonik.
+2. ** bagi Orang Tua (Pendampingan di Rumah - "Safari Huruf di Rumah"):** Ajak anak mencari benda-benda di rumah yang namanya berawalan huruf tertentu (misal: "K" untuk Kucing mainan, "B" untuk Buku). Minta anak menirukan suara atau sifat benda/hewan tersebut untuk memperkuat ingatan visual dan auditori mereka.
+
+Jangan lupa untuk **LIKE, SUBSCRIBE, dan SHARE** video ini agar semakin banyak guru dan orang tua yang terbantu dalam mendampingi proses belajar anak. Tuliskan di kolom komentar hewan apa yang paling disukai si kecil!
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Hutan
+- Menjelajah hutan rimba
+- Mendengar suara hewan
+* **Cari Elemen di Canva:** `jungle animal kids`
+* **Ucapan:** "Halo Adik manis! Kita mau berpetualang mencari suara hewan di hutan rimba yang ajaib ini!"
+
+#### Adegan 2 (Menit `00:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Misterius
+- Suara menggelegar
+- Hewan raja hutan
+* **Cari Elemen di Canva:** `cute lion cute`
+* **Ucapan:** "Wah, seru sekali! Kakak, suara apa itu yang terdengar sangat keras di sana?"
+
+#### Adegan 3 (Menit `00:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Huruf S
+- Suara singa
+- Hewan pemberani
+* **Cari Elemen di Canva:** `alphabet letter s`
+* **Ucapan:** "Itu suara Singa yang gagah perkasa! Singa mengaum dengan huruf S di awal katanya!"
+
+#### Adegan 4 (Menit `00:24`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sikap Mandiri
+- Berani mencoba
+- Semangat belajar
+* **Cari Elemen di Canva:** `happy children jump`
+* **Ucapan:** "Hebat sekali! Aku juga ingin menirukan suara singa yang hebat itu bersama Kakak!"
+
+#### Adegan 5 (Menit `00:31`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pohon Pisang
+- Tempat bersembunyi
+- Hewan suka melompat
+* **Cari Elemen di Canva:** `banana tree cute`
+* **Ucapan:** "Pintar sekali Adikku! Sekarang coba dengar suara gemerisik di dekat pohon pisang itu!"
+
+#### Adegan 6 (Menit `00:39`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Huruf M
+- Suara monyet
+- Hewan lincah
+* **Cari Elemen di Canva:** `funny monkey cute`
+* **Ucapan:** "Hihihi, itu suara Monyet yang sedang tertawa! Monyet suka melompat ke sana kemari!"
+
+#### Adegan 7 (Menit `00:46`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong
+- Suka berbagi
+- Saling menolong
+* **Cari Elemen di Canva:** `sharing food kids`
+* **Ucapan:** "Wah, monyet itu suka berbagi buah pisang dengan temannya! Sikap yang sangat terpuji ya!"
+
+#### Adegan 8 (Menit `00:55`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sungai Jernih
+- Air yang segar
+- Hewan besar
+* **Cari Elemen di Canva:** `river nature cute`
+* **Ucapan:** "Lihat ke sungai itu Kak! Ada hewan besar yang sedang berendam di dalam air!"
+
+#### Adegan 9 (Menit `01:01`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Huruf K
+- Suara kuda nil
+- Hewan air besar
+* **Cari Elemen di Canva:** `cute hippo water`
+* **Ucapan:** "Itu adalah Kuda Nil yang lucu! Kuda Nil mengeluarkan bunyi cetar membahana di air!"
+
+#### Adegan 10 (Menit `01:10`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Selesai Belajar
+- Senang dan ceria
+- Sampai jumpa lagi
+* **Cari Elemen di Canva:** `happy kids wave`
+* **Ucapan:** "Belajar bunyi hewan di hutan rimba sungguh menyenangkan! Sampai jumpa di petualangan berikutnya!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Rimba Huruf: Misi Menemukan Jejak Suku Kata Pertama di Hutan Kata
 *Kurikulum Merdeka | Dibuat: 17-12-2026 19:38 WIB | Durasi Audio: ±1.8 Menit*
 
