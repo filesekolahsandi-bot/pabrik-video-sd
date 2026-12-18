@@ -1,3 +1,103 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Hutan Huruf: Petualangan Menemukan Suku Kata Pertama yang Hilang
+*Kurikulum Merdeka | Dibuat: 18-12-2026 15:42 WIB | Durasi Audio: ±1.2 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261218_1542_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Hutan_Huruf_.mp3`](./audio_siap_canva/20261218_1542_Fase_A_Kelas_1_Bahasa_Indonesia_Menjelajah_Hutan_Huruf_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan kebutuhan Anda untuk video pembelajaran Bahasa Indonesia Kelas 1 (Fase A) Kurikulum Merdeka:
+
+***
+
+Selamat datang di "Hutan Huruf"! 🌲✨ 
+
+Di video petualangan ini, adik-adik kelas 1 akan diajak bertualang bersama Maskot kita untuk memecahkan misteri: **"Menemukan Suku Kata Pertama yang Hilang!"** Belajar merangkai huruf menjadi suku kata kini terasa sangat seru dan menyenangkan, dirancang khusus sesuai dengan capaian pembelajaran Bahasa Indonesia Fase A Kurikulum Merdeka.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengenali bentuk dan bunyi huruf, serta mampu merangkai huruf-huruf konsonan dan vokal menjadi suku kata pertama (contoh: *ba, bi, bu, be, bo* / *pa, pi, pu, pe, po*) dengan tepat dan percaya diri.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas Kelas): "Pohon Suku Kata Ajaib"**
+    Ajak siswa membuat pohon dari karton di depan kelas. Berikan setiap anak daun kertas berisi satu huruf. Minta mereka bekerja dalam kelompok untuk "memanen" huruf vokal dan konsonan, lalu menempelkannya di batang pohon untuk membentuk suku kata yang hilang sesuai instruksi guru.
+*   **Untuk Orang Tua (Pendampingan di Rumah): "Berburu Suku Kata di Dapur"**
+    Ajak anak mencari benda-benda di rumah (misal: *bo-tol*, *pi-sang*, *bu-ku*). Minta anak menuliskan suku kata pertama dari benda tersebut di atas kertas tempel (*sticky notes*) dan menempelkannya kembali ke benda aslinya. Belajar jadi terasa nyata dan dekat dengan keseharian!
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasinya** agar tidak ketinggalan petualangan seru berikutnya di Hutan Huruf! Tulis di kolom komentar kata apa saja yang berhasil anak-anak temukan hari ini ya! 👇
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Huruf
+- Ayo mulai menjelajah
+- Cari huruf yang hilang
+* **Cari Elemen di Canva:** `kids forest letters`
+* **Ucapan:** "Halo Adik manis! Selamat pagi! Mari kita jelajahi Hutan Huruf yang ajaib ini!"
+
+#### Adegan 2 (Menit `00:10`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Berpetualang
+- Semangat belajar tinggi
+- Bantu Adik mencari
+* **Cari Elemen di Canva:** `happy boy pointing`
+* **Ucapan:** "Hore! Aku sudah siap Kak! Huruf apa yang akan kita temukan hari ini?"
+
+#### Adegan 3 (Menit `00:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Huruf Ajaib
+- Temukan huruf B
+- Temukan huruf A
+* **Cari Elemen di Canva:** `big green tree`
+* **Ucapan:** "Lihat pohon besar itu! Ada huruf B dan A yang sedang bersembunyi di sana!"
+
+#### Adegan 4 (Menit `00:25`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suku Kata Ba
+- Huruf B dan A
+- Dibaca Ba
+* **Cari Elemen di Canva:** `alphabet letters ba`
+* **Ucapan:** "Wah benar Kak! Kalau huruf B dan A dibaca menjadi apa ya?"
+
+#### Adegan 5 (Menit `00:31`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suku Kata Ba
+- Suku kata pertama
+- Sebutkan contohnya
+* **Cari Elemen di Canva:** `smart children learning
+===ADEGANC===
+PERAN: ADIK
+DIALOG: Baju! Bantal! Dan juga Bapa! Semuanya berawalan suku kata BA kan Kak?
+KOTAK_BIRU: Contoh Kata Ba
+- Kata baju
+- Kata bantal
+KATA_KUNCI_CANVA: cute clothes pillow`
+* **Ucapan:** "Pintar sekali Adikku! Itu namanya suku kata BA! Coba sebutkan kata yang berawalan BA!"
+
+#### Adegan 6 (Menit `00:42`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mandiri Cerdas
+- Rajin belajar
+- Anak hebat
+* **Cari Elemen di Canva:** `gold star award`
+* **Ucapan:** "Hebat betul! Kamu anak yang mandiri dan rajin belajar setiap hari!"
+
+#### Adegan 7 (Menit `00:49`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong
+- Belajar bersama
+- Saling membantu
+* **Cari Elemen di Canva:** `happy siblings smiling`
+* **Ucapan:** "Terima kasih Kak! Aku senang bisa belajar membaca bersama Kakak tersayang!"
+
+#### Adegan 8 (Menit `00:55`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Keranjang Ilmu
+- Kumpul suku kata
+- Jaga kebersamaan
+* **Cari Elemen di Canva:** `picnic basket cute`
+* **Ucapan:** "Sama-sama Adik! Mari kita simpan suku kata BA ini ke dalam keranjang kita!"
+
+#### Adegan 9 (Menit `01:03`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sampai Jumpa
+- Petualangan selesai
+- Ketemu lagi nanti
+* **Cari Elemen di Canva:** `waving kids goodbye`
+* **Ucapan:** "Sampai jumpa di petualangan huruf berikutnya ya! Dadah teman-teman semua!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menangkap Hewan Unik di Hutan Bunyi
 *Kurikulum Merdeka | Dibuat: 18-12-2026 11:39 WIB | Durasi Audio: ±1.9 Menit*
 
