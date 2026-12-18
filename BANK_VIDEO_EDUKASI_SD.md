@@ -1,3 +1,89 @@
+## Fase A (Kelas 1) - IPAS: Petualangan Panca Indera: Misteri Detektif Cilik Meraba Tekstur Rahasia di Kotak Ajaib
+*Kurikulum Merdeka | Dibuat: 18-12-2026 19:39 WIB | Durasi Audio: ±2.2 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261218_1939_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_De.mp3`](./audio_siap_canva/20261218_1939_Fase_A_Kelas_1_IPAS_Petualangan_Panca_Indera_Misteri_De.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik, edukatif, dan sesuai dengan format Kurikulum Merdeka untuk video pembelajaran Anda:
+
+***
+
+**Judul Video:** Petualangan Panca Indera: Misteri Detektif Cilik Meraba Tekstur Rahasia di Kotak Ajaib | IPAS Fase A Kelas 1
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Guru hebat! Selamat datang di channel kami. 
+
+Dalam video pembelajaran IPAS Fase A (Kelas 1 SD) Kurikulum Merdeka ini, anak-anak akan diajak menjadi "Detektif Cilik" yang memecahkan misteri menggunakan salah satu panca indera, yaitu indera peraba (kulit). Melalui aktivitas seru menebak tekstur benda rahasia di dalam kotak ajaib, siswa belajar mengenal berbagai jenis permukaan benda secara kontekstual dan menyenangkan.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa diharapkan dapat:
+1. Mengenal fungsi bagian tubuh (kulit) sebagai indera peraba.
+2. Mengidentifikasi dan membedakan berbagai macam tekstur benda (kasar, halus, keras, lunak, basah, kering).
+3. Mengembangkan rasa ingin tahu dan kemampuan mengkomunikasikan hasil pengamatan sederhana.
+
+💡 **Ide Aktivitas Proyek / Pendampingan (Untuk Guru & Orang Tua):**
+1. **"Kotak Misteri Rumah" (Aktivitas Mandiri/Kelompok):** 
+   * *Cara:* Siapkan sebuah kotak bekas sepatu yang dilubangi sedikit di bagian sampingnya. Masukkan benda-benda dengan tekstur berbeda secara bergantian (misal: kapas, batu halus, spons cuci piring, kulit jeruk). Minta anak memasukkan tangan, meraba, menebak bendanya, lalu mendeskripsikan teksturnya tanpa melihat.
+2. **"Jelajah Tekstur Alam" (Proyek Luar Kelas):**
+   * *Cara:* Ajak anak berjalan-jalan di sekitar rumah atau sekolah. Minta mereka mencari dan meraba 5 benda berbeda (batang pohon, daun, tembok, pasir, dll). Catat atau gambar temuan tersebut pada lembar kerja sederhana, lalu kelompokkan mana yang permukaannya kasar dan halus.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video petualangan belajar seru lainnya! Bagikan juga video ini ke grup kelas atau sesama orang tua pendamping belajar.
+
+#KurikulumMerdeka #IPASKelas1 #PancaIndera #BelajarSeru #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Topik Hari Ini: Detektif Panca Indera - Kulit kita hebat merasakan tekstur benda di sekitar!
+* **Cari Elemen di Canva:** `kids detectives magnifying glass mystery box`
+* **Ucapan:** "Halo Adik manis! Selamat datang di markas besar detektif cilik kita! Hari ini kita akan bermain game seru meraba benda misterius! Apakah kamu sudah siap menjadi detektif hebat?"
+
+#### Adegan 2 (Menit `00:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kotak Ajaib Misteri: Berisi berbagai macam benda dengan tekstur berbeda di dalamnya!
+* **Cari Elemen di Canva:** `mystery box surprise red cloth`
+* **Ucapan:** "Wah, aku sudah sangat siap, Kakak! Apa isi kotak ajaib yang ditutup kain merah itu? Hatiku berdebar kencang karena penasaran sekali!"
+
+#### Adegan 3 (Menit `00:27`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Nilai Pancasila: Berdoa sebelum belajar dan bersyukur atas nikmat indera peraba!
+* **Cari Elemen di Canva:** `praying children diverse cartoon kids`
+* **Ucapan:** "Tenang dulu, Adikku sayang! Sebelum mulai, kita harus berdoa kepada Tuhan Yang Maha Esa agar diberi kemudahan. Ini sesuai nilai beriman dan bertakwa kepada Tuhan Yang Maha Esa!"
+
+#### Adegan 4 (Menit `00:44`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Bersiap Meraba: Masukkan tangan perlahan tanpa mengintip ke dalam kotak!
+* **Cari Elemen di Canva:** `cute boy reaching hand into box`
+* **Ucapan:** "Baik, Kakak! Aku berdoa dulu dalam hati ya. Sekarang, bolehkah aku memasukkan tanganku ke dalam lubang kotak ajaib ini?"
+
+#### Adegan 5 (Menit `00:55`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Indera Peraba: Kulit kita merasakan halus, kasar, keras, atau lembut!
+* **Cari Elemen di Canva:** `child touching texture smooth rough`
+* **Ucapan:** "Silakan coba raba benda pertama dengan hati-hati ya! Gunakan permukaan kulit tanganmu untuk merasakan permukaan benda itu! Bagaimanakah rasanya di tanganmu?"
+
+#### Adegan 6 (Menit `01:09`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Ciri Benda Pertama: Teksturnya halus, lembut, dan hangat di kulit tangan!
+* **Cari Elemen di Canva:** `soft fluffy teddy bear toy`
+* **Ucapan:** "Wah, permukaannya terasa sangat halus dan lembut sekali, Kak! Benda ini juga terasa hangat saat aku usap! Apakah ini boneka bulu?"
+
+#### Adegan 7 (Menit `01:20`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Nilai Pancasila: Gotong royong dan bekerja sama menyelesaikan misi bersama!
+* **Cari Elemen di Canva:** `teamwork kids high five happy`
+* **Ucapan:** "Pintar sekali Adikku! Tebakanmu benar karena kamu fokus merabanya. Hebatnya lagi, kita tadi bekerja sama dengan baik untuk menyelesaikan misi ini! Ini namanya gotong royong!"
+
+#### Adegan 8 (Menit `01:38`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Misi Berhasil: Senang belajar sains bersama Kakak di rumah!
+* **Cari Elemen di Canva:** `happy children celebrating success`
+* **Ucapan:** "Yeay, kita berhasil menyelesaikan misi pertama! Aku senang sekali bisa belajar sambil bermain seperti ini. Apakah masih ada benda lain di dalam kotak?"
+
+#### Adegan 9 (Menit `01:49`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Nilai Pancasila: Mandiri mencoba tantangan baru dengan keberanian tinggi!
+* **Cari Elemen di Canva:** `confident boy learning independently`
+* **Ucapan:** "Masih ada satu benda lagi yang lebih menantang! Ayo kita raba bersama-sama dengan mandiri tanpa bantuan orang lain! Siapa yang mau coba duluan?"
+
+#### Adegan 10 (Menit `02:02`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Benda Kedua: Kulit buah durian yang keras dan tajam bergerigi!
+* **Cari Elemen di Canva:** `spiky durian fruit cartoon vector`
+* **Ucapan:** "Biar aku saja yang coba meraba benda kedua ini, Kak! Kulitku merasakan permukaan yang keras dan bergerigi tajam. Ini pasti kulit buah durian yang lezat!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Hutan Huruf: Petualangan Menemukan Suku Kata Pertama yang Hilang
 *Kurikulum Merdeka | Dibuat: 18-12-2026 15:42 WIB | Durasi Audio: ±1.2 Menit*
 
