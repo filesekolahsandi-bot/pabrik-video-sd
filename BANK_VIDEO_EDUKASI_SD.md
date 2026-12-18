@@ -1,3 +1,125 @@
+## Fase B (Kelas 4) - Pendidikan Pancasila: Menjaga Keharmonisan Norma di Sekolah: Aksi Cilik Penegak Aturan di Taman Bermain
+*Kurikulum Merdeka | Dibuat: 18-12-2026 23:32 WIB | Durasi Audio: ±1.0 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261218_2332_Fase_B_Kelas_4_Pendidikan_Pancasila_Menjaga_Keharmonisa.mp3`](./audio_siap_canva/20261218_2332_Fase_B_Kelas_4_Pendidikan_Pancasila_Menjaga_Keharmonisa.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah rancangan deskripsi YouTube yang menarik, informatif, dan sesuai dengan kaidah Kurikulum Merdeka:
+
+---
+
+**[JUDUL VIDEO]**
+Menjaga Keharmonisan Norma di Sekolah: Aksi Cilik Penegak Aturan di Taman Bermain | Pendidikan Pancasila Kelas 4 SD (Fase B)
+
+---
+
+**[DESKRIPSI VIDEO]**
+
+Halo Sahabat Edukasi! 👋✨
+
+Pernahkah kalian melihat teman yang berebut perosotan atau tidak mau mengantre saat bermain di sekolah? Mengapa ya, aturan itu sangat penting bahkan saat kita sedang bermain? 🤔💬
+
+Dalam video pembelajaran **Pendidikan Pancasila Fase B (Kelas 4)** kali ini, kita akan belajar bersama tentang **"Menjaga Keharmonisan Norma di Sekolah: Aksi Cilik Penegak Aturan di Taman Bermain"**. Anak-anak akan diajak memahami bahwa norma dan aturan bukan diciptakan untuk mengekang, melainkan untuk menjaga kedamaian, keadilan, dan kegembiraan bersama!
+
+Mari menjadi "Pahlawan Cilik Penegak Aturan" yang siap menciptakan lingkungan sekolah yang aman dan harmonis! 🛡️🏫
+
+---
+
+🎯 **TUJUAN PEMBELAJARAN (SINGKAT):**
+1. Peserta didik dapat mengidentifikasi bentuk-bentuk norma/aturan yang berlaku di lingkungan sekolah (khususnya saat berinteraksi di area bermain).
+2. Peserta didik mampu menampilkan sikap patuh terhadap norma serta memahami dampak positif dari penegakan aturan demi menjaga keharmonisan bersama.
+
+---
+
+💡 **IDE AKTIVITAS PROYEK & PENDAMPINGAN (Untuk Guru & Orang Tua):**
+
+📍 **1. Proyek Sekolah (Untuk Guru): "Detektif Norma & Poster Kesepakatan Main"**
+* **Aktivitas:** Guru mengajak siswa melakukan observasi di taman bermain/lapangan sekolah saat jam istirahat. Siswa mencatat perilaku mana yang sesuai norma dan yang melanggar.
+* **Luaran:** Secara berkelompok, siswa membuat **"Poster Kesepakatan Bermain yang Aman & Adil"** berisi gambar dan slogan sederhana (misal: *"Antre Itu Keren!", "Main Bergantian, Berteman Makin Bagus"*). Poster ini lalu ditempel di area bermain sekolah.
+
+📍 **2. Pendampingan di Rumah (Untuk Orang Tua): "Jurnal Pahlawan Aturan Akhir Pekan"**
+* **Aktivitas:** Saat mendampingi anak bermain di taman kota atau *playground* publik pada akhir pekan, orang tua mengajak anak berdiskusi singkat: *"Apa aturan bermain di sini? Apa yang terjadi jika kita tidak bergantian?"*
+* **Luaran:** Anak diminta mencatat 1 pengalaman di mana ia berhasil menjadi "Penegak Aturan" (misal: mau mengalah, mengingatkan adik/teman dengan sopan, atau mengantre) ke dalam buku jurnal harian sederhana dan menceritakannya kepada orang tua.
+
+---
+
+📌 Jangan lupa untuk **LIKE, COMMENT, SHARE,** dan **SUBSCRIBE** agar tidak ketinggalan video pembelajaran seru Kurikulum Merdeka lainnya! 🔔
+
+#KurikulumMerdeka #PendidikanPancasilaKelas4 #FaseB #NormaSekolah #MerdekaBelajar
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pagi yang Ceria di Sekolah!
+- Menyapa teman dengan senyum ramah
+- Datang tepat waktu sebelum bel berbunyi
+* **Cari Elemen di Canva:** `happy kids school morning`
+* **Ucapan:** "Halo Adik manis! Kenapa kamu cemberut sendirian di taman sekolah?"
+
+#### Adegan 2 (Menit `00:07`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Masalah di Taman Bermain!
+- Beni melanggar aturan antrean ayunan
+- Perilaku tidak adil membuat sedih
+* **Cari Elemen di Canva:** `sad child playground swing`
+* **Ucapan:** "Aku sedih karena Beni menyerobot antrean ayunan tadi pagi Kak!"
+
+#### Adegan 3 (Menit `00:12`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pentingnya Norma Sekolah!
+- Aturan dibuat untuk kebaikan bersama
+- Menciptakan suasana belajar yang tertib
+* **Cari Elemen di Canva:** `school rules learning kids`
+* **Ucapan:** "Oh begitu ceritanya! Kenapa kita harus mematuhi aturan di sekolah?"
+
+#### Adegan 4 (Menit `00:19`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Manfaat Aturan Sekolah!
+- Melindungi hak setiap siswa bermain
+- Menjaga keadilan di lingkungan sekolah
+* **Cari Elemen di Canva:** `kids playing safely park`
+* **Ucapan:** "Agar semua siswa merasa aman dan adil saat bermain ya Kak?"
+
+#### Adegan 5 (Menit `00:24`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong Tertib!
+- Saling bekerja sama mematuhi norma
+- Menciptakan lingkungan sekolah harmonis
+* **Cari Elemen di Canva:** `teamwork kids collaboration`
+* **Ucapan:** "Tepat sekali Adikku! Itulah wujud gotong royong menjaga ketertiban bersama."
+
+#### Adegan 6 (Menit `00:32`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Cara Menegur yang Baik!
+- Menggunakan bahasa yang sopan
+- Menyampaikan dengan nada suara lembut
+* **Cari Elemen di Canva:** `friendly communication kids talking`
+* **Ucapan:** "Bagaimana cara kita menegur Beni tanpa membuat dia marah Kak?"
+
+#### Adegan 7 (Menit `00:37`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Musyawarah untuk Mufakat!
+- Menyelesaikan masalah dengan kepala dingin
+- Mencari solusi secara bersama-sama
+* **Cari Elemen di Canva:** `kids chatting smiling together`
+* **Ucapan:** "Ajak dia bicara dengan senyuman dan ingatkan jadwal antrean bergantian!"
+
+#### Adegan 8 (Menit `00:43`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Aksi Cilik Dimulai!
+- Berani bertindak untuk kebenaran
+- Semangat memperbaiki kesalahan teman
+* **Cari Elemen di Canva:** `kids walking together adventure`
+* **Ucapan:** "Wah ide bagus Kak! Mari kita temui Beni sekarang juga!"
+
+#### Adegan 9 (Menit `00:48`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Profil Pelajar Pancasila!
+- Bernalar kritis dalam menyelesaikan masalah
+- Mandiri dan peduli pada sesama
+* **Cari Elemen di Canva:** `proud smart kids learning`
+* **Ucapan:** "Hebat sekali semangat bernalar kritis milikmu Adikku tersayang!"
+
+#### Adegan 10 (Menit `00:54`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Sekolah Harmonis dan Damai!
+- Damai karena disiplin mematuhi aturan
+- Bahagia bermain bersama seluruh teman
+* **Cari Elemen di Canva:** `happy diverse kids playing`
+* **Ucapan:** "Yeay! Sekolah kita jadi damai karena kita taat norma!"
+
+---
+
 ## Fase A (Kelas 1) - IPAS: Petualangan Panca Indera: Misteri Detektif Cilik Meraba Tekstur Rahasia di Kotak Ajaib
 *Kurikulum Merdeka | Dibuat: 18-12-2026 19:39 WIB | Durasi Audio: ±2.2 Menit*
 
