@@ -1,3 +1,108 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Hewan: Menirukan Bunyi Unik di Kebun Binatang Nusantara
+*Kurikulum Merdeka | Dibuat: 19-12-2026 03:27 WIB | Durasi Audio: ±2.1 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261219_0327_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Hewan.mp3`](./audio_siap_canva/20261219_0327_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Hewan.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan Kurikulum Merdeka untuk video pembelajaran Bahasa Indonesia Fase A (Kelas 1).
+
+***
+
+**Judul Video:** Petualangan Suara Hewan: Menirukan Bunyi Unik di Kebun Binatang Nusantara 🦁🦜
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel pembelajaran interaktif. 
+
+Dalam video ini, anak-anak akan diajak berpetualang seru ke Kebun Binatang Nusantara untuk mengenal berbagai hewan asli Indonesia melalui suara unik mereka. Video ini dirancang khusus untuk siswa Fase A (Kelas 1 SD) Mata Pelajaran Bahasa Indonesia, dengan fokus melatih kemampuan menyimak, melafalkan bunyi bahasa, dan memperkaya kosakata nama hewan.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik mampu menyimak dan mengidentifikasi berbagai suara/bunyi hewan dengan tepat.
+2. Peserta didik mampu menirukan bunyi dan melafalkan nama-nama hewan dengan artikulasi yang jelas.
+3. Peserta didik mampu menceritakan kembali pengalaman sederhana terkait hewan yang disukai menggunakan kalimat lisan yang runtut.
+
+💡 **Ide Aktivitas Proyek & Pendampingan (untuk Guru & Orang Tua):**
+1. **"Tebak Siapa Aku?" (Aktivitas di Kelas/Rumah):** 
+   Guru atau orang tua menirukan suara salah satu hewan dari video, lalu siswa diminta menebak nama hewannya dan menceritakan ciri-cirinya secara singkat. Aktivitas ini melatih kemampuan menyimak dan berbicara aktif.
+2. **"Buku Mini Kebun Binatangku" (Proyek Kreatif):** 
+   Ajak anak menggambar 3 hewan favorit mereka dari video, menuliskan nama hewannya di bawah gambar (dengan bimbingan), dan menuliskan tiruan bunyinya (Contoh: *Meong, Kwek-kwek, Roarr*). Hasilnya dijilid menjadi buku cerita mini buatan anak sendiri.
+
+Jangan lupa untuk Like, Subscribe, dan bagikan video ini agar lebih banyak anak Indonesia yang bisa belajar dengan gembira! Tulis di kolom komentar hewan apa yang paling disukai si Kecil, ya! 
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #BelajarSambilBermain #FaseA #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Suara Hewan
+• Jalan-jalan ke kebun binatang
+• Mendengar suara hewan nusantara
+* **Cari Elemen di Canva:** `zoo animal kids vector`
+* **Ucapan:** "Halo Adik manis! Hari ini kita jalan-jalan virtual ke kebun binatang yuk! Kita mau dengar suara hewan asli Indonesia yang unik sekali loh!"
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Berpetualang
+• Hewan lucu Indonesia
+• Semangat belajar bersama
+* **Cari Elemen di Canva:** `happy kids waving`
+* **Ucapan:** "Asyik sekali Kakak! Adik sudah tidak sabar mendengar suara hewan yang lucu! Hewan apa dulu yang mau kita kunjungi sekarang?"
+
+#### Adegan 3 (Menit `00:22`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Burung Rangkong
+• Burung khas nusantara
+• Suara tok tok tok
+* **Cari Elemen di Canva:** `hornbill bird cute`
+* **Ucapan:** "Lihat ke sana Adik! Itu ada burung rangkong besar di atas pohon tinggi! Coba tirukan suara burung rangkong bersama Kakak sekarang ya!"
+
+#### Adegan 4 (Menit `00:35`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Menirukan Bunyi Hewan
+• Suara burung rangkong
+• Tok tok tok keras
+* **Cari Elemen di Canva:** `kids imitating animal`
+* **Ucapan:** "Wah suara burung itu unik sekali ya! Tok! Tok! Tok! Begitu bukan bunyi suaranya Kakak? Adik bisa menirukannya dengan sangat baik!"
+
+#### Adegan 5 (Menit `00:50`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Bersyukur pada Tuhan
+• Menghargai hewan ciptaanNya
+• Profil Pelajar Pancasila
+* **Cari Elemen di Canva:** `thankful kids pray`
+* **Ucapan:** "Pintar sekali Adik! Menghargai keragaman hewan ciptaan Tuhan adalah wujud rasa syukur kita. Mari kita lanjut ke kandang hewan berikutnya ya!"
+
+#### Adegan 6 (Menit `01:04`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan di Kolam
+• Bertubuh besar abu-abu
+• Suka berendam air
+* **Cari Elemen di Canva:** `cute hippo water`
+* **Ucapan:** "Lihat di dalam air itu Kak! Ada hewan bertubuh besar dan berkulit abu-abu! Hewan apakah yang sedang berendam di dalam kolam itu?"
+
+#### Adegan 7 (Menit `01:13`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Badak Bercula Satu
+• Hewan langka Indonesia
+• Suara dengkuran besar
+* **Cari Elemen di Canva:** `rhinoceros cute vector`
+* **Ucapan:** "Itulah badak bercula satu dari pulau Jawa! Suara dengkuran badak sangat besar seperti ngorok! Mari tirukan suara badak bersama-sama dengan gembira!"
+
+#### Adegan 8 (Menit `01:27`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Meniru Suara Badak
+• Suara dengkuran unik
+• Belajar sambil bermain
+* **Cari Elemen di Canva:** `kids laughing happy`
+* **Ucapan:** "Uhuk! Uhuk! Begitu ya suara badak yang sedang berendam! Adik suka sekali menirukan berbagai suara hewan nusantara ini!"
+
+#### Adegan 9 (Menit `01:39`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong Alam
+• Menjaga hewan langka
+• Kerja sama yang baik
+* **Cari Elemen di Canva:** `kids planting tree`
+* **Ucapan:** "Hebat sekali Adik! Kita harus bersama-sama menjaga kelestarian hewan langka Indonesia. Kerja sama kita merawat alam sangat membanggakan sekali!"
+
+#### Adegan 10 (Menit `01:52`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Akhir Petualangan
+• Melindungi hewan bumi
+• Sampai jumpa lagi
+* **Cari Elemen di Canva:** `kids waving goodbye`
+* **Ucapan:** "Siap Kakak! Adik berjanji akan selalu melindungi hewan di bumi kita tercinta! Sampai jumpa di petualangan seru berikutnya ya teman-teman!"
+
+---
+
 ## Fase B (Kelas 4) - Pendidikan Pancasila: Menjaga Keharmonisan Norma di Sekolah: Aksi Cilik Penegak Aturan di Taman Bermain
 *Kurikulum Merdeka | Dibuat: 18-12-2026 23:32 WIB | Durasi Audio: ±1.0 Menit*
 
