@@ -1,3 +1,89 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menangkap Hewan Unik di Hutan Bunyi
+*Kurikulum Merdeka | Dibuat: 18-12-2026 11:39 WIB | Durasi Audio: ±1.9 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261218_1139_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3`](./audio_siap_canva/20261218_1139_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube untuk video pembelajaran Kurikulum Merdeka yang menarik dan informatif:
+
+***
+
+**Judul Video:** Petualangan Suara Huruf: Menangkap Hewan Unik di Hutan Bunyi | Bahasa Indonesia Kelas 1 (Fase A)
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel pembelajaran interaktif. 
+
+Di video ini, anak-anak akan diajak berpetualang seru ke "Hutan Bunyi" untuk mengenali, melafalkan, and mengasosiasikan bunyi huruf abjad melalui karakter hewan unik yang menggemaskan. Video ini dirancang khusus sesuai dengan **Kurikulum Merdeka Fase A (Kelas 1 SD)** untuk membangun fondasi literasi dini yang menyenangkan.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+1. Peserta didik mampu mengenali dan melafalkan bunyi huruf (fonem) vokal dan konsonan dengan tepat.
+2. Peserta didik mampu mengaitkan bunyi huruf dengan benda atau hewan di sekitar mereka.
+3. Meningkatkan kemampuan menyimak dan merespons instruksi lisan secara aktif.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas Kelas): *Kebun Binatang Huruf*** 
+    Ajak siswa membuat topeng hewan favorit dari kardus bekas yang mewakili huruf tertentu (contoh: Topeng "K" untuk Kangguru). Secara bergiliran, minta siswa maju ke depan kelas dan memperagakan suara serta gerakan hewan tersebut sambil menyebutkan huruf awalnya.
+*   **Untuk Orang Tua (Pendampingan di Rumah): *Berburu Harta Karun Bunyi*** 
+    Ajak anak berkeliling rumah untuk mencari benda-benda yang berawalan dari huruf tertentu yang baru saja dipelajari di video (misalnya mencari benda berhuruf "B" seperti *buku*, *bantal*, atau *baju*). Minta anak menyebutkan nama benda dan bunyi huruf depannya dengan lantang.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video petualangan belajar seru berikutnya! Tulis di kolom komentar hewan apa yang paling disukai anak-anak hari ini.
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Suara | 1. Berangkat ke hutan | 2. Siap mendengarkan
+* **Cari Elemen di Canva:** `forest kids, happy sister, morning nature`
+* **Ucapan:** "Halo Adik manis! Selamat pagi! Mari kita pergi ke Hutan Bunyi! Kita akan bermain tebak suara hewan bersama. Apakah kamu sudah siap?"
+
+#### Adegan 2 (Menit `00:16`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Topi Rimba | 1. Memakai topi lucu | 2. Hati gembira
+* **Cari Elemen di Canva:** `little boy, jungle explorer, cute hat`
+* **Ucapan:** "Aku sudah siap Kakak! Aku membawa topi rimba kesayanganku. Hewan apa yang akan kita temui di sana? Hore, aku sangat gembira!"
+
+#### Adegan 3 (Menit `00:28`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara Sapi | 1. Mendengar suara | 2. Hewan pemakan rumput
+* **Cari Elemen di Canva:** `cow grass, farm animals, green meadow`
+* **Ucapan:** "Coba dengar suara itu! Suara apakah yang berbunyi Moook? Hewan apakah yang suka makan rumput hijau di padang rumput?"
+
+#### Adegan 4 (Menit `00:39`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Huruf S | 1. Mengenal huruf S | 2. Belajar mengeja
+* **Cari Elemen di Canva:** `alphabet letter s, cute cow, speech bubble`
+* **Ucapan:** "Itu suara Sapi Kakak! Huruf depan Sapi adalah huruf S. S seperti kata Sapi dan Suka! Betul kan kataku?"
+
+#### Adegan 5 (Menit `00:50`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Berakhlak Mulia | 1. Anak pintar | 2. Menyayangi hewan
+* **Cari Elemen di Canva:** `smart child, praising, cute animals`
+* **Ucapan:** "Hebat sekali Adikku! Kamu sangat pintar mengingat huruf. Sapi juga makhluk ciptaan Tuhan yang harus kita sayangi selalu ya."
+
+#### Adegan 6 (Menit `01:03`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Suara Bebek | 1. Mendengar bebek | 2. Berenang di air
+* **Cari Elemen di Canva:** `cute duck, pond water, yellow duckling`
+* **Ucapan:** "Wah, ada suara lain lagi Kakak! Bunyinya Kwek Kwek Kwek! Hewan berparuh kuning ini sangat suka berenang di kolam jernih."
+
+#### Adegan 7 (Menit `01:13`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Huruf B | 1. Mengenal huruf B | 2. Membaca kata
+* **Cari Elemen di Canva:** `alphabet letter b, cute duck, reading book`
+* **Ucapan:** "Itu adalah Bebek! Huruf depan Bebek adalah huruf B. B seperti kata B eb ek dan Buku cerita kita."
+
+#### Adegan 8 (Menit `01:25`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Gotong Royong | 1. Meniru bersama | 2. Bermain gembira
+* **Cari Elemen di Canva:** `kids playing together, fun learning, happy children`
+* **Ucapan:** "Mari kita tirukan suara Bebek bersama Kakak! Kwek kwek kwek! Seru sekali belajar bersama di hutan ini! Aku senang!"
+
+#### Adegan 9 (Menit `01:36`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mandiri | 1. Belajar mandiri | 2. Jawaban tepat
+* **Cari Elemen di Canva:** `proud sister, smart boy, gold star`
+* **Ucapan:** "Kita sudah belajar huruf S dan huruf B. Mandiri sekali adikku karena bisa menjawab dengan cepat dan tepat."
+
+#### Adegan 10 (Menit `01:46`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Selesai Berpetualang | 1. Pulang ke rumah | 2. Sampai jumpa
+* **Cari Elemen di Canva:** `waving goodbye, happy kids, sunset forest`
+* **Ucapan:** "Terima kasih Kakak tersayang! Besok kita berpetualang lagi ya. Sampai jumpa teman-teman semua di petualangan seru berikutnya!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Menjelajah Bunyi Huruf: Petualangan Suara Hewan di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 18-12-2026 07:39 WIB | Durasi Audio: ±1.3 Menit*
 
