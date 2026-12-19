@@ -1,3 +1,88 @@
+## Fase B (Kelas 4) - Matematika: Misteri Kelipatan dan Faktor: Petualangan Menata Barisan Kelereng Ajaib di Lapangan Desa
+*Kurikulum Merdeka | Dibuat: 19-12-2026 11:30 WIB | Durasi Audio: ±1.4 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261219_1130_Fase_B_Kelas_4_Matematika_Misteri_Kelipatan_dan_Faktor_.mp3`](./audio_siap_canva/20261219_1130_Fase_B_Kelas_4_Matematika_Misteri_Kelipatan_dan_Faktor_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan informatif untuk video pembelajaran Kurikulum Merdeka:
+
+***
+
+**Judul Video:** 
+Misteri Kelipatan dan Faktor: Petualangan Menata Barisan Kelereng Ajaib di Lapangan Desa | Matematika Fase B (Kelas 4)
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru hebat! Selamat datang di channel pembelajaran interaktif Kurikulum Merdeka. 
+
+Pernahkah anak-anak kesulitan memahami konsep kelipatan dan faktor? Di video ini, kita akan mengubah konsep matematika yang abstrak menjadi petualangan yang seru dan nyata! Melalui kisah "Misteri Kelereng Ajaib di Lapangan Desa", siswa kelas 4 (Fase B) akan diajak memecahkan teka-teki pembagian kelompok dan pola barisan kelereng. Belajar matematika jadi terasa seperti bermain game detektif!
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Melalui video ini, siswa diharapkan mampu:
+1. Menemukan dan memahami konsep kelipatan dari suatu bilangan cacah.
+2. Menentukan faktor dari suatu bilangan melalui pengelompokan benda konkret.
+3. Menyelesaikan masalah kontekstual sehari-hari yang berkaitan dengan kelipatan dan faktor.
+
+💡 **Ide Aktivitas Proyek & Pendampingan:**
+*   **Untuk Guru (Aktivitas di Kelas):** *“Kontes Formasi Barisan”* — Bagi siswa ke dalam beberapa kelompok dan beri mereka jumlah kelereng atau biji-bijian yang sama (misal: 24 butir). Tantang mereka untuk membuat barisan formasi sebanyak mungkin (misal: 4 baris isi 6, 3 baris isi 8). Dari sini, siswa secara visual akan menemukan konsep faktor dan kelipatan bersama kelompoknya.
+*   **Untuk Orang Tua (Pendampingan di Rumah):** *“Tantangan Toko Buah”* — Saat merapikan buah atau mainan di rumah, ajak anak mengelompokkannya. Contoh: "Kita punya 12 buah jeruk, bisa dibagi rata ke berapa piring ya tanpa sisa?" Aktivitas ini melatih logika faktor menggunakan benda nyata di sekitar rumah.
+
+Jangan lupa untuk **Like, Subscribe, dan Nyalakan Lonceng Notifikasi** agar tidak ketinggalan video pembelajaran seru lainnya! Bagikan juga video ini ke grup kelas atau sesama pendidik.
+
+#KurikulumMerdeka #MatematikaKelas4 #FaseB #KelipatanDanFaktor #BelajarSeru
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Kelereng Ajaib | 1. Siapkan kotak kelereng, 2. Mulai menata barisan
+* **Cari Elemen di Canva:** `kids counting, marble jar, village park`
+* **Ucapan:** "Halo Adik manis! Lihatlah kotak kelereng ajaib ini! Kita harus menata barisan kelereng untuk festival desa hari ini!"
+
+#### Adegan 2 (Menit `00:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Jumlah Kelereng | 1. Hitung jumlah total, 2. Pisahkan warna merah
+* **Cari Elemen di Canva:** `cute boy, red marbles, counting fingers`
+* **Ucapan:** "Asyik sekali Kakak! Berapa banyak kelereng merah yang harus kita rapikan di lapangan?"
+
+#### Adegan 3 (Menit `00:18`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Barisan Kelereng | 1. Total dua belas buah, 2. Susun sama panjang
+* **Cari Elemen di Canva:** `line of balls, math kids, rows of items`
+* **Ucapan:** "Ada dua belas kelereng merah! Mari kita susun dalam beberapa baris sama panjang ya!"
+
+#### Adegan 4 (Menit `00:26`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Pembagian Baris | 1. Dua baris rapi, 2. Enam kelereng per baris
+* **Cari Elemen di Canva:** `divide elements, math blocks, two groups`
+* **Ucapan:** "Wah, apakah dua belas bisa dibagi menjadi dua baris berisi enam kelereng?"
+
+#### Adegan 5 (Menit `00:32`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Arti Faktor | 1. Pembagi habis suatu bilangan, 2. Pasangan angka ajaib
+* **Cari Elemen di Canva:** `smart girl, lightbulb idea, math equation`
+* **Ucapan:** "Pintar sekali Adikku! Dua dan enam adalah faktor dari bilangan dua belas!"
+
+#### Adegan 6 (Menit `00:40`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Mencari Faktor Lain | 1. Cek angka tiga, 2. Cek angka empat
+* **Cari Elemen di Canva:** `thinking child, question mark, math symbols`
+* **Ucapan:** "Kalau begitu, apakah angka tiga dan empat juga merupakan faktor dari dua belas, Kak?"
+
+#### Adegan 7 (Menit `00:46`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong Angka | 1. Saling melengkapi, 2. Hasil perkalian sama
+* **Cari Elemen di Canva:** `teamwork kids, puzzle pieces, math cooperation`
+* **Ucapan:** "Tepat sekali! Tiga kali empat adalah dua belas. Itulah sifat gotong royong dalam perkalian matematika!"
+
+#### Adegan 8 (Menit `00:57`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kelipatan Angka | 1. Ambil kelereng biru, 2. Lompatan angka tiga
+* **Cari Elemen di Canva:** `jumping frog, numbers line, blue marbles`
+* **Ucapan:** "Sekarang giliran kelereng biru! Kita lompatkan angkanya dengan kelipatan tiga ya, Kak!"
+
+#### Adegan 9 (Menit `01:04`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Pola Kelipatan | 1. Tiga dan enam, 2. Sembilan dan dua belas
+* **Cari Elemen di Canva:** `independent child, happy jumping, numbers pattern`
+* **Ucapan:** "Hebat! Tiga, enam, sembilan, dan dua belas! Kamu sangat mandiri memahami pola kelipatan ini!"
+
+#### Adegan 10 (Menit `01:17`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Kelereng Selesai | 1. Barisan sangat rapi, 2. Hati gembira belajar
+* **Cari Elemen di Canva:** `celebration kids, school festival, happy children`
+* **Ucapan:** "Yeay! Semua kelereng sudah rapi di lapangan! Belajar matematika bersama Kakak sangat menyenangkan dan mudah!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Bunyi Huruf: Misi Menemukan Suara Hewan yang Hilang di Hutan Rimba
 *Kurikulum Merdeka | Dibuat: 19-12-2026 07:38 WIB | Durasi Audio: ±1.4 Menit*
 
