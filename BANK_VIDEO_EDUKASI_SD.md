@@ -1,3 +1,87 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Misi Rahasia Suku Kata: Petualangan Menemukan Bunyi Hewan di Kebun Binatang
+*Kurikulum Merdeka | Dibuat: 19-12-2026 23:28 WIB | Durasi Audio: ±1.6 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261219_2328_Fase_A_Kelas_1_Bahasa_Indonesia_Misi_Rahasia_Suku_Kata_.mp3`](./audio_siap_canva/20261219_2328_Fase_A_Kelas_1_Bahasa_Indonesia_Misi_Rahasia_Suku_Kata_.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube yang menarik dan sesuai dengan Kurikulum Merdeka untuk video pembelajaran Bahasa Indonesia Fase A (Kelas 1).
+
+***
+
+**Judul Video:** Misi Rahasia Suku Kata: Petualangan Menemukan Bunyi Hewan di Kebun Binatang
+
+**Deskripsi:**
+Halo, Ayah, Bunda, dan Bapak/Ibu Guru serta Adik-adik hebat Kelas 1! 
+
+Selamat datang di petualangan seru Bahasa Indonesia Fase A Kurikulum Merdeka! Hari ini, kita mendapat "Misi Rahasia" untuk memecahkan misteri suku kata dari berbagai suara hewan yang ada di kebun binatang. Melalui video ini, anak-anak akan belajar merangkai huruf menjadi suku kata dan kata bermakna dengan cara yang menyenangkan, interaktif, dan penuh imajinasi.
+
+🎯 **Tujuan Pembelajaran Singkat:**
+Peserta didik mampu mengenali bentuk huruf, merangkai suku kata (K-V: Konsonan-Vokal), dan melafalkan bunyi bahasa (suku kata awal pada nama hewan) dengan tepat serta percaya diri sesuai dengan capaian pembelajaran Bahasa Indonesia Fase A.
+
+💡 **Ide Aktivitas Proyek / Pendampingan (untuk Guru & Orang Tua):**
+1. **"Detektif Suku Kata di Rumah" (Aktivitas Pendampingan):** 
+   Ajak anak mencari 3 benda di sekitar rumah (misal: *bo-la*, *me-ja*, *bu-ku*). Minta anak menuliskan namanya di kertas kecil, lalupotong menjadi bagian suku kata dan minta mereka menyusunnya kembali sambil membunyikannya.
+2. **"Kebun Binatang Mini" (Ide Proyek Kreatif):** 
+   Minta anak menggambar hewan favorit mereka. Di bawah gambar, bimbing mereka menuliskan suku kata awal dari hewan tersebut (contoh: gambar Kucing, tulis **KU-** di depannya) lalu ceritakan bunyi hewan tersebut bersama-sama.
+
+Jangan lupa untuk *Like*, *Subscribe*, dan nyalakan lonceng notifikasinya agar tidak ketinggalan misi seru berikutnya! Tulis di kolom komentar hewan apa lagi yang su サイ harus kita pecahkan suku katanya. Selamat belajar!
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #FaseA #BelajarMembaca #SukuKata
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Misi Rahasia Suku Kata: 1. Perhatikan bunyi hewan. 2. Gabungkan suku kata mereka.
+* **Cari Elemen di Canva:** `zoo animals cute, kids binoculars, cartoon jungle`
+* **Ucapan:** "Halo Adik manis! Kita punya misi rahasia seru hari ini di kebun binatang! Kamu siap membantu Kakak mencari suku kata hewan?"
+
+#### Adegan 2 (Menit `00:12`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Siap Berpetualang: 1. Pasang telinga baik-baik. 2. Temukan hewan pertama.
+* **Cari Elemen di Canva:** `happy boy cartoon, excited kid, zoo entrance`
+* **Ucapan:** "Asyik sekali! Adik sudah siap menjalankan misi rahasia ini! Hewan apa yang akan kita temui pertama kali, Kak?"
+
+#### Adegan 3 (Menit `00:22`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Tebak Bunyi Hewan: 1. Suara meong yang lucu. 2. Hewan berbulu lembut.
+* **Cari Elemen di Canva:** `cute cat vector, orange cat, animal sound`
+* **Ucapan:** "Coba dengar suara itu! M-E-O-N-G! Binatang berbulu lembut apa yang suka minum susu di rumah kita?"
+
+#### Adegan 4 (Menit `00:33`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Belajar Suku Kata: 1. Ku ditambah cing. 2. Membaca kata kucing.
+* **Cari Elemen di Canva:** `spelling letters kids, cute cat sitting, alphabet blocks`
+* **Ucapan:** "Itu suara kucing yang menggemaskan! Huruf K-U digabung dengan C-I-N-G menjadi kata kucing!"
+
+#### Adegan 5 (Menit `00:40`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong: 1. Saling membantu bersama. 2. Menyelesaikan misi bersama.
+* **Cari Elemen di Canva:** `teamwork kids, high five cartoon, happy siblings`
+* **Ucapan:** "Pintar sekali Adik! Kita harus saling bekerja sama agar misi rahasia ini cepat selesai dengan baik."
+
+#### Adegan 6 (Menit `00:50`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan Berbelalai Panjang: 1. Bertubuh sangat besar. 2. Memiliki belalai unik.
+* **Cari Elemen di Canva:** `cute elephant, safari animal, jungle cartoon`
+* **Ucapan:** "Lihat ke sebelah sana, Kak! Ada hewan besar berbelalai panjang yang sedang berjalan pelan!"
+
+#### Adegan 7 (Menit `00:57`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Mengeja Kata Gajah: 1. Suku kata ga. 2. Suku kata jah.
+* **Cari Elemen di Canva:** `big elephant vector, kids learning reading, education vector`
+* **Ucapan:** "Betul sekali, itu adalah gajah! Mari kita eja bersama kata gajah menjadi G-A dan J-A-H!"
+
+#### Adegan 8 (Menit `01:08`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Beriman dan Bertakwa: 1. Bersyukur ciptaan Tuhan. 2. Menjaga alam sekitar.
+* **Cari Elemen di Canva:** `praying kid, nature love, thankful expression`
+* **Ucapan:** "Wah, gajah itu hebat ya! Adik bersyukur bisa melihat hewan ciptaan Tuhan yang sangat luar biasa ini."
+
+#### Adegan 9 (Menit `01:16`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Sayang Hewan: 1. Tugas mulia kita. 2. Melindungi makhluk hidup.
+* **Cari Elemen di Canva:** `kids saving animals, cute animals vector, friendly kids`
+* **Ucapan:** "Benar kata Adik. Menjaga dan menyayangi hewan ciptaan Tuhan adalah tugas mulia kita semua di bumi."
+
+#### Adegan 10 (Menit `01:26`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Misi Selesai: 1. Berhasil belajar suku kata. 2. Sampai jumpa lagi.
+KATA_KUNci_CANVA: goodbye kids, happy ending cartoon, success celebration
+* **Cari Elemen di Canva:** `flat vector kids learning`
+* **Ucapan:** "Misi rahasia suku kata kita sudah selesai! Sampai jumpa di petualangan seru berikutnya, teman-teman semua!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Hewan: Menirukan Bunyi Unik di Kebun Binatang Ria
 *Kurikulum Merdeka | Dibuat: 19-12-2026 19:33 WIB | Durasi Audio: ±1.4 Menit*
 
