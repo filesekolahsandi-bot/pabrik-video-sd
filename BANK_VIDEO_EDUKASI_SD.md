@@ -1,3 +1,104 @@
+## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf: Menemukan Bunyi Unik Hewan di Kebun Binatang Nusantara
+*Kurikulum Merdeka | Dibuat: 20-12-2026 11:47 WIB | Durasi Audio: ±1.8 Menit*
+
+* 🎧 **Download Audio Dialog (.mp3):** [`20261220_1147_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3`](./audio_siap_canva/20261220_1147_Fase_A_Kelas_1_Bahasa_Indonesia_Petualangan_Suara_Huruf.mp3)
+
+### 📋 Tujuan Pembelajaran, Deskripsi YouTube & Panduan Guru/Orang Tua
+Berikut adalah draf deskripsi YouTube untuk video pembelajaran Kurikulum Merdeka Fase A (Kelas 1) Bahasa Indonesia:
+
+***
+
+**Judul Video:** Petualangan Suara Huruf: Menemukan Bunyi Unik Hewan di Kebun Binatang Nusantara
+
+**Deskripsi:**
+
+Halo, Ayah, Bunda, dan Sahabat Belajar! 🐾✨ 
+Selamat datang di petualangan seru mengenal bunyi bahasa bersama Kurikulum Merdeka! Di video ini, siswa Fase A (Kelas 1) akan diajak berkunjung ke "Kebun Binatang Nusantara" untuk mengenali berbagai bunyi unik hewan, lalu menghubungkannya dengan bentuk huruf dan bunyi fonemnya (fonik). Belajar membaca jadi terasa seperti sedang bermain!
+
+🎯 **Tujuan Pembelajaran:**
+Peserta didik mampu mengenali, melafalkan, dan mengaitkan bunyi huruf (fonem) awal pada nama-nama hewan khas Nusantara dengan benar, serta melatih kemampuan menyimak secara aktif.
+
+💡 **Ide Aktivitas Proyek & Pendampingan (Untuk Guru & Orang Tua):**
+1. **"Safari Bunyi di Rumah" (Aktivitas Orang Tua & Anak):** Ajak anak berkeliling rumah atau halaman untuk mencari benda-benda yang namanya berawalan dari huruf tertentu (misalnya huruf "M" untuk Meja atau "K" untuk Kucing). Minta anak menirukan bunyi awal huruf tersebut sebelum menyebutkan nama bendanya.
+2. **"Kebun Binatang Mini Kelas" (Aktivitas Guru di Sekolah):** Buat proyek kelompok di mana setiap siswa memilih satu hewan Nusantara, menggambarnya di karton, lalu menuliskan huruf awal hewan tersebut di bawahnya. Tempelkan di dinding kelas sebagai "Peta Kebun Binatang Nusantara" buatan murid.
+
+Jangan lupa untuk *Like*, *Subscribe*, dan nyalakan lonceng notifikasinya agar tidak ketinggalan video pembelajaran seru lainnya! Tulis di kolom komentar, hewan apa yang paling disukai si Kecil hari ini? 🦁🦜
+
+#KurikulumMerdeka #BahasaIndonesiaKelas1 #BelajarMembaca #FaseA #PendidikanAnak
+
+### 🎬 Panduan Merakit Animasi di Canva (10 Adegan)
+#### Adegan 1 (Menit `00:00`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Petualangan Suara Huruf
+- Jalan-jalan ke kebun binatang
+- Mendengarkan suara hewan Nusantara
+* **Cari Elemen di Canva:** `zoo animals cute kids`
+* **Ucapan:** "Halo Adik manis! Hari ini kita jalan-jalan ke kebun binatang yuk! Kita mau mendengarkan suara unik hewan Nusantara bersama teman-teman."
+
+#### Adegan 2 (Menit `00:13`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Hewan Nusantara
+- Bersiap masuk kebun binatang
+- Mencari suara hewan unik
+* **Cari Elemen di Canva:** `happy boy girl zoo`
+* **Ucapan:** "Asyik sekali! Adik sudah tidak sabar mendengar suara hewan di sana! Hewan apa saja yang akan kita temui hari ini Kakak?"
+
+#### Adegan 3 (Menit `00:22`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara Bebek
+- Bebek bersuara nyaring di kolam
+- Huruf awal kata bebek
+* **Cari Elemen di Canva:** `cute duck pond`
+* **Ucapan:** "Dengar itu! Ada suara kuak bebek yang sangat nyaring di dekat kolam air! Huruf apa ya yang ada di awal kata bebek?"
+
+#### Adegan 4 (Menit `00:34`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Huruf B
+- Huruf awal kata bebek
+- Meniru suara bebek lucu
+* **Cari Elemen di Canva:** `letter b alphabet duck`
+* **Ucapan:** "Wah, itu huruf B! B untuk bebek yang suka berenang di air! Suaranya kwek kwek kwek lucu sekali!"
+
+#### Adegan 5 (Menit `00:43`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara Burung Merpati
+- Merpati bersuara kuk kuuuuk
+- Hewan ciptaan Tuhan yang indah
+* **Cari Elemen di Canva:** `white dove tree`
+* **Ucapan:** "Pintar sekali Adikku! Sekarang kita berjalan lagi menuju kandang burung merpati putih. Coba dengar bunyi kuk kuuuuk dari atas pohon tinggi!"
+
+#### Adegan 6 (Menit `00:56`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Profil Pancasila
+- Beriman dan bertakwa kepada Tuhan
+- Mensyukuri ciptaan alam semesta
+* **Cari Elemen di Canva:** `grateful kids praying`
+* **Ucapan:** "Huruf M untuk merpati! Kita harus bersyukur kepada Tuhan karena menciptakan banyak hewan hebat. Itu adalah wujud sikap beriman dan bertakwa!"
+
+#### Adegan 7 (Menit `01:07`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Suara Ular
+- Ular hijau mendesis di rumput
+- Hati-hati saat melihat ular
+* **Cari Elemen di Canva:** `cute snake grass`
+* **Ucapan:** "Hebat sekali kamu mengingat nilai mulia itu! Lihat ke sana, ada ular hijau besar yang mendesis pelan di atas rumput!"
+
+#### Adegan 8 (Menit `01:18`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Huruf U
+- Huruf awal kata ular
+- Belajar dengan rasa gembira
+* **Cari Elemen di Canva:** `letter u alphabet snake`
+* **Ucapan:** "Huruf U untuk ular! Suaranya mendesis ssssss yang panjang dan menyeramkan! Adik sedikit takut tapi tetap gembira belajar bersama Kakak!"
+
+#### Adegan 9 (Menit `01:29`) — Suara: **KAKAK**
+* **Teks Kotak Biru Canva:** Gotong Royong
+- Merapikan sampah bersama
+- Menjaga kebersihan kebun binatang
+* **Cari Elemen di Canva:** `kids cleaning trash`
+* **Ucapan:** "Kamu anak yang berani dan hebat! Sebelum pulang, mari kita rapikan sampah sisa makanan ini ke tempat sampah bersama-sama ya."
+
+#### Adegan 10 (Menit `01:40`) — Suara: **ADIK**
+* **Teks Kotak Biru Canva:** Penutup Petualangan
+- Menjaga kebersihan lingkungan
+- Sampai jumpa di video berikutnya
+* **Cari Elemen di Canva:** `kids waving goodbye`
+* **Ucapan:** "Siap Kakak! Menjaga kebersihan adalah tanda anak yang hebat dan cinta lingkungan. Sampai jumpa di petualangan seru berikutnya ya teman-teman!"
+
+---
+
 ## Fase A (Kelas 1) - Bahasa Indonesia: Petualangan Suara Huruf Ajaib: Menjelajah Hutan Bunyi Hewan Bersama Kancil
 *Kurikulum Merdeka | Dibuat: 20-12-2026 03:23 WIB | Durasi Audio: ±1.5 Menit*
 
